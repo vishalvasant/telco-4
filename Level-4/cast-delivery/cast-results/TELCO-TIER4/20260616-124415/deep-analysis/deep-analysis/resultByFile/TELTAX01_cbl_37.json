@@ -1,0 +1,138 @@
+{
+    "file": "/home/carl/extras/source/BATCH/TELTAX01.cbl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid Programs with a very low comment/code ratio (COBOL)",
+            "ViolationId": 5110,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 508,
+                    "violator": 1097,
+                    "violatorAipId": 1523,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Programs (COBOL)",
+            "ViolationId": 5114,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 520,
+                    "violator": 1097,
+                    "violatorAipId": 1523,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Paragraphs",
+            "ViolationId": 5116,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 329,
+                    "violator": 1097,
+                    "violatorAipId": 1523,
+                    "bookmarks": [
+                        {
+                            "lineStart": 52,
+                            "colStart": 8,
+                            "lineEnd": 72,
+                            "colEnd": 51
+                        }
+                    ]
+                },
+                {
+                    "ID": 330,
+                    "violator": 1097,
+                    "violatorAipId": 1523,
+                    "bookmarks": [
+                        {
+                            "lineStart": 48,
+                            "colStart": 8,
+                            "lineEnd": 50,
+                            "colEnd": 19
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 549,
+                    "violator": 1097,
+                    "violatorAipId": 1523,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 252,
+                    "violator": 1097,
+                    "violatorAipId": 1523,
+                    "bookmarks": [
+                        {
+                            "lineStart": 42,
+                            "colStart": 12,
+                            "lineEnd": 42,
+                            "colEnd": 54
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid using COMPUTE statement for elementary arithmetic operation",
+            "ViolationId": 7754,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 171,
+                    "violator": 1097,
+                    "violatorAipId": 1523,
+                    "bookmarks": [
+                        {
+                            "lineStart": 53,
+                            "colStart": 12,
+                            "lineEnd": 54,
+                            "colEnd": 41
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

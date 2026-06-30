@@ -1,0 +1,4547 @@
+{
+    "objects": [
+        {
+            "id": -1,
+            "AipId": 71,
+            "techno": "SQLScript",
+            "sourceLink": [
+                -1
+            ],
+            "ptyReference": [
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                },
+                {
+                    "ptyId": 129,
+                    "value": 3
+                }
+            ]
+        },
+        {
+            "id": 0,
+            "AipId": 72,
+            "techno": "SQLScript",
+            "projectDependency": {
+                "callee": 0,
+                "dependencyKind": 0
+            }
+        },
+        {
+            "id": 1,
+            "AipId": 1,
+            "fullname": "source-Database",
+            "name": "source-Database",
+            "techno": "SQLScript",
+            "type": 1000001,
+            "typeStr": "universalProject",
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1036,
+                    "value": ""
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "AipId": 2,
+            "fullname": "source-Database_SQLScript",
+            "name": "source-Database_SQLScript",
+            "techno": "SQLScript",
+            "type": 1101005,
+            "typeStr": "SQLScriptProject",
+            "projectDependency": {
+                "callee": 1,
+                "dependencyKind": 0
+            },
+            "project": [
+                {
+                    "id": 3,
+                    "external": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1036,
+                    "value": ""
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "AipId": 3,
+            "fullname": "/home/carl/extras/source",
+            "name": "source",
+            "techno": "SQLScript",
+            "type": 1000003,
+            "typeStr": "universalDirectory",
+            "parent": [
+                1
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source",
+            "ptyString": [
+                {
+                    "ptyId": 104,
+                    "value": "/home/carl/extras/source"
+                },
+                {
+                    "ptyId": 103,
+                    "value": "/home/carl/extras/source"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "AipId": 4,
+            "fullname": "/home/carl/extras/source/DB2",
+            "name": "DB2",
+            "techno": "SQLScript",
+            "type": 1000003,
+            "typeStr": "universalDirectory",
+            "parent": [
+                6
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2",
+            "ptyString": [
+                {
+                    "ptyId": 104,
+                    "value": "/home/carl/extras/source/DB2"
+                },
+                {
+                    "ptyId": 103,
+                    "value": "/home/carl/extras/source/DB2"
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "AipId": 5,
+            "fullname": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "name": "TELDDL01.sql",
+            "techno": "SQLScript",
+            "type": 1000007,
+            "typeStr": "sourceFile",
+            "parent": [
+                7
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ]
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1100,
+                    "value": 150
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1101,
+                    "value": 24
+                },
+                {
+                    "ptyId": 1105,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1104,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1101038,
+                    "value": "Db2"
+                },
+                {
+                    "ptyId": 113,
+                    "value": "/home/carl/extras/source/DB2/TELDDL01.sql"
+                },
+                {
+                    "ptyId": 103,
+                    "value": "/home/carl/extras/source/DB2/TELDDL01.sql"
+                }
+            ]
+        },
+        {
+            "id": 17,
+            "AipId": 6,
+            "fullname": "source-Database_SQLScript_com.castsoftware.sqlanalyzer",
+            "name": "source-Database_SQLScript_com.castsoftware.sqlanalyzer",
+            "techno": "SQLScript",
+            "type": 141813,
+            "typeStr": "CAST_PluginProject",
+            "projectDependency": {
+                "callee": 1,
+                "dependencyKind": 0
+            },
+            "project": [
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 140379,
+                    "value": "com.castsoftware.sqlanalyzer"
+                },
+                {
+                    "ptyId": 140567,
+                    "value": "com.castsoftware.sqlanalyzer"
+                },
+                {
+                    "ptyId": 140568,
+                    "value": "3.8.0-funcrel"
+                }
+            ]
+        },
+        {
+            "id": 20,
+            "AipId": 7,
+            "fullname": "TELDB",
+            "name": "TELDB",
+            "techno": "SQLScript",
+            "type": 1101061,
+            "typeStr": "SQLScriptDatabase",
+            "parent": [
+                1,
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                }
+            ]
+        },
+        {
+            "id": 25,
+            "AipId": 73,
+            "techno": "SQLScript",
+            "ptyReference": [
+                {
+                    "ptyId": 129,
+                    "value": 17
+                }
+            ]
+        },
+        {
+            "id": 26,
+            "AipId": 8,
+            "fullname": "TELDB.TELDB",
+            "name": "TELDB",
+            "techno": "SQLScript",
+            "type": 1101011,
+            "typeStr": "SQLScriptSchema",
+            "parent": [
+                20
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                }
+            ]
+        },
+        {
+            "id": 31,
+            "AipId": 9,
+            "fullname": "TELDB.TELDB.BILLS",
+            "name": "BILLS",
+            "techno": "SQLScript",
+            "type": 1101006,
+            "typeStr": "SQLScriptTable",
+            "parent": [
+                26
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        79,
+                        1,
+                        111,
+                        16
+                    ]
+                },
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        104,
+                        4,
+                        105,
+                        63
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 231,
+                    "project": 17,
+                    "linkType": 2608,
+                    "linkTypeStr": "referLink",
+                    "fileId": 12,
+                    "pos": [
+                        104,
+                        4,
+                        105,
+                        63
+                    ]
+                },
+                {
+                    "id": 231,
+                    "project": 17,
+                    "linkType": 2663,
+                    "linkTypeStr": "referDeleteLink",
+                    "fileId": 12,
+                    "pos": [
+                        104,
+                        4,
+                        105,
+                        63
+                    ],
+                    "ptyString": [
+                        {
+                            "ptyId": 1101060,
+                            "value": "Restrict for Delete"
+                        }
+                    ]
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101014,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1101,
+                    "value": 3
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 30
+                },
+                {
+                    "ptyId": 1105,
+                    "value": -853380440
+                },
+                {
+                    "ptyId": 1101082,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 116,
+                    "value": "--*================================================================*\n--* TABLE: TELDB.BILLS                                             *\n--*================================================================*\n"
+                }
+            ]
+        },
+        {
+            "id": 37,
+            "AipId": 10,
+            "fullname": "TELDB.TELDB.BILLS.BILL_ID",
+            "name": "BILL_ID",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(12)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(12)"
+                }
+            ]
+        },
+        {
+            "id": 42,
+            "AipId": 11,
+            "fullname": "TELDB.TELDB.BILLS.MSISDN",
+            "name": "MSISDN",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "callees": [
+                {
+                    "id": 237,
+                    "project": 17,
+                    "linkType": 2608,
+                    "linkTypeStr": "referLink",
+                    "fileId": 12,
+                    "pos": [
+                        104,
+                        4,
+                        105,
+                        63
+                    ]
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 2
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(15)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(15)"
+                }
+            ]
+        },
+        {
+            "id": 47,
+            "AipId": 12,
+            "fullname": "TELDB.TELDB.BILLS.ACCOUNT_NUM",
+            "name": "ACCOUNT_NUM",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 3
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(10)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(10)"
+                }
+            ]
+        },
+        {
+            "id": 52,
+            "AipId": 13,
+            "fullname": "TELDB.TELDB.BILLS.PERIOD_START",
+            "name": "PERIOD_START",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 4
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DATE"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DATE"
+                }
+            ]
+        },
+        {
+            "id": 57,
+            "AipId": 14,
+            "fullname": "TELDB.TELDB.BILLS.PERIOD_END",
+            "name": "PERIOD_END",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 5
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DATE"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DATE"
+                }
+            ]
+        },
+        {
+            "id": 62,
+            "AipId": 15,
+            "fullname": "TELDB.TELDB.BILLS.ISSUE_DATE",
+            "name": "ISSUE_DATE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 6
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DATE"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DATE"
+                }
+            ]
+        },
+        {
+            "id": 67,
+            "AipId": 16,
+            "fullname": "TELDB.TELDB.BILLS.DUE_DATE",
+            "name": "DUE_DATE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 7
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DATE"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DATE"
+                }
+            ]
+        },
+        {
+            "id": 72,
+            "AipId": 17,
+            "fullname": "TELDB.TELDB.BILLS.STATUS_CODE",
+            "name": "STATUS_CODE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 8
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(2)"
+                }
+            ]
+        },
+        {
+            "id": 77,
+            "AipId": 18,
+            "fullname": "TELDB.TELDB.BILLS.BASE_CHARGE",
+            "name": "BASE_CHARGE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 9
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 82,
+            "AipId": 19,
+            "fullname": "TELDB.TELDB.BILLS.VOICE_CHARGE",
+            "name": "VOICE_CHARGE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 10
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 87,
+            "AipId": 20,
+            "fullname": "TELDB.TELDB.BILLS.DATA_CHARGE",
+            "name": "DATA_CHARGE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 11
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 92,
+            "AipId": 21,
+            "fullname": "TELDB.TELDB.BILLS.SMS_CHARGE",
+            "name": "SMS_CHARGE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 12
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(7,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(7,2)"
+                }
+            ]
+        },
+        {
+            "id": 97,
+            "AipId": 22,
+            "fullname": "TELDB.TELDB.BILLS.ROAMING_CHARGE",
+            "name": "ROAMING_CHARGE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 13
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 102,
+            "AipId": 23,
+            "fullname": "TELDB.TELDB.BILLS.DISCOUNT_AMT",
+            "name": "DISCOUNT_AMT",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 14
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 107,
+            "AipId": 24,
+            "fullname": "TELDB.TELDB.BILLS.TAX_AMOUNT",
+            "name": "TAX_AMOUNT",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 15
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(7,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(7,2)"
+                }
+            ]
+        },
+        {
+            "id": 112,
+            "AipId": 25,
+            "fullname": "TELDB.TELDB.BILLS.TOTAL_AMOUNT",
+            "name": "TOTAL_AMOUNT",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 16
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 117,
+            "AipId": 26,
+            "fullname": "TELDB.TELDB.BILLS.AMOUNT_PAID",
+            "name": "AMOUNT_PAID",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 17
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 122,
+            "AipId": 27,
+            "fullname": "TELDB.TELDB.BILLS.AMOUNT_DUE",
+            "name": "AMOUNT_DUE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 18
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 127,
+            "AipId": 28,
+            "fullname": "TELDB.TELDB.BILLS.CDR_COUNT",
+            "name": "CDR_COUNT",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 19
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "INTEGER"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "INTEGER"
+                }
+            ]
+        },
+        {
+            "id": 132,
+            "AipId": 29,
+            "fullname": "TELDB.TELDB.BILLS.CREATED_TS",
+            "name": "CREATED_TS",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                31
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 20
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "TIMESTAMP"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "TIMESTAMP"
+                }
+            ]
+        },
+        {
+            "id": 137,
+            "AipId": 30,
+            "fullname": "TELDB.TELDB.BILLS.BILLS_PK",
+            "name": "BILLS_PK",
+            "techno": "SQLScript",
+            "type": 1101020,
+            "typeStr": "SQLScriptUniqueConstraint",
+            "parent": [
+                31
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        103,
+                        4,
+                        103,
+                        47
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 31,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink",
+                    "fileId": 12,
+                    "pos": [
+                        103,
+                        4,
+                        103,
+                        47
+                    ]
+                },
+                {
+                    "id": 37,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink"
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1105,
+                    "value": 1515913822
+                },
+                {
+                    "ptyId": 1101070,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1101005,
+                    "value": "BILL_ID"
+                }
+            ]
+        },
+        {
+            "id": 143,
+            "AipId": 31,
+            "fullname": "TELDB.TELDB.BILLS.BILLS_SUB_FK",
+            "name": "BILLS_SUB_FK",
+            "techno": "SQLScript",
+            "type": 1101016,
+            "typeStr": "SQLScriptForeignKey",
+            "parent": [
+                31
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        104,
+                        4,
+                        105,
+                        63
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 231,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink",
+                    "fileId": 12,
+                    "pos": [
+                        105,
+                        17,
+                        105,
+                        34
+                    ]
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 2
+                },
+                {
+                    "ptyId": 1105,
+                    "value": 1982667720
+                }
+            ]
+        },
+        {
+            "id": 149,
+            "AipId": 32,
+            "fullname": "TELDB.TELDB.RATE_PLANS",
+            "name": "RATE_PLANS",
+            "techno": "SQLScript",
+            "type": 1101006,
+            "typeStr": "SQLScriptTable",
+            "parent": [
+                26
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        113,
+                        1,
+                        134,
+                        16
+                    ]
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101014,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1101,
+                    "value": 3
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 19
+                },
+                {
+                    "ptyId": 1105,
+                    "value": -1352037669
+                },
+                {
+                    "ptyId": 1101084,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 116,
+                    "value": "--*================================================================*\n--* TABLE: TELDB.RATE_PLANS                                        *\n--*================================================================*\n"
+                }
+            ]
+        },
+        {
+            "id": 155,
+            "AipId": 33,
+            "fullname": "TELDB.TELDB.RATE_PLANS.PLAN_CODE",
+            "name": "PLAN_CODE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(8)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(8)"
+                }
+            ]
+        },
+        {
+            "id": 160,
+            "AipId": 34,
+            "fullname": "TELDB.TELDB.RATE_PLANS.PLAN_DESC",
+            "name": "PLAN_DESC",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 2
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "VARCHAR(40)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "VARCHAR(40)"
+                }
+            ]
+        },
+        {
+            "id": 165,
+            "AipId": 35,
+            "fullname": "TELDB.TELDB.RATE_PLANS.MONTHLY_FEE",
+            "name": "MONTHLY_FEE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 3
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(7,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(7,2)"
+                }
+            ]
+        },
+        {
+            "id": 170,
+            "AipId": 36,
+            "fullname": "TELDB.TELDB.RATE_PLANS.VOICE_LOCAL_RATE",
+            "name": "VOICE_LOCAL_RATE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 4
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(5,4)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(5,4)"
+                }
+            ]
+        },
+        {
+            "id": 175,
+            "AipId": 37,
+            "fullname": "TELDB.TELDB.RATE_PLANS.VOICE_LD_RATE",
+            "name": "VOICE_LD_RATE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 5
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(5,4)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(5,4)"
+                }
+            ]
+        },
+        {
+            "id": 180,
+            "AipId": 38,
+            "fullname": "TELDB.TELDB.RATE_PLANS.VOICE_INTL_RATE",
+            "name": "VOICE_INTL_RATE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 6
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(5,4)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(5,4)"
+                }
+            ]
+        },
+        {
+            "id": 185,
+            "AipId": 39,
+            "fullname": "TELDB.TELDB.RATE_PLANS.VOICE_INCL_MINS",
+            "name": "VOICE_INCL_MINS",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 7
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "INTEGER"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "INTEGER"
+                }
+            ]
+        },
+        {
+            "id": 190,
+            "AipId": 40,
+            "fullname": "TELDB.TELDB.RATE_PLANS.DATA_INCL_MB",
+            "name": "DATA_INCL_MB",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 8
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "INTEGER"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "INTEGER"
+                }
+            ]
+        },
+        {
+            "id": 195,
+            "AipId": 41,
+            "fullname": "TELDB.TELDB.RATE_PLANS.DATA_OVERAGE_RT",
+            "name": "DATA_OVERAGE_RT",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 9
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(7,5)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(7,5)"
+                }
+            ]
+        },
+        {
+            "id": 200,
+            "AipId": 42,
+            "fullname": "TELDB.TELDB.RATE_PLANS.SMS_INCLUDED",
+            "name": "SMS_INCLUDED",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 10
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "INTEGER"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "INTEGER"
+                }
+            ]
+        },
+        {
+            "id": 205,
+            "AipId": 43,
+            "fullname": "TELDB.TELDB.RATE_PLANS.DISCOUNT_PCT",
+            "name": "DISCOUNT_PCT",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 11
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(5,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(5,2)"
+                }
+            ]
+        },
+        {
+            "id": 210,
+            "AipId": 44,
+            "fullname": "TELDB.TELDB.RATE_PLANS.TAX_CODE",
+            "name": "TAX_CODE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 12
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(4)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(4)"
+                }
+            ]
+        },
+        {
+            "id": 215,
+            "AipId": 45,
+            "fullname": "TELDB.TELDB.RATE_PLANS.EFFECTIVE_DATE",
+            "name": "EFFECTIVE_DATE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 13
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DATE"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DATE"
+                }
+            ]
+        },
+        {
+            "id": 220,
+            "AipId": 46,
+            "fullname": "TELDB.TELDB.RATE_PLANS.STATUS_CODE",
+            "name": "STATUS_CODE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                149
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 14
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(2)"
+                }
+            ]
+        },
+        {
+            "id": 225,
+            "AipId": 47,
+            "fullname": "TELDB.TELDB.RATE_PLANS.PLANS_PK",
+            "name": "PLANS_PK",
+            "techno": "SQLScript",
+            "type": 1101020,
+            "typeStr": "SQLScriptUniqueConstraint",
+            "parent": [
+                149
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        131,
+                        4,
+                        131,
+                        47
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 149,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink",
+                    "fileId": 12,
+                    "pos": [
+                        131,
+                        4,
+                        131,
+                        47
+                    ]
+                },
+                {
+                    "id": 155,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink"
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1105,
+                    "value": 265194634
+                },
+                {
+                    "ptyId": 1101070,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1101005,
+                    "value": "PLAN_CODE"
+                }
+            ]
+        },
+        {
+            "id": 231,
+            "AipId": 48,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS",
+            "name": "SUBSCRIBERS",
+            "techno": "SQLScript",
+            "type": 1101006,
+            "typeStr": "SQLScriptTable",
+            "parent": [
+                26
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        50,
+                        1,
+                        77,
+                        16
+                    ]
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101014,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1101,
+                    "value": 3
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 25
+                },
+                {
+                    "ptyId": 1105,
+                    "value": 154595617
+                },
+                {
+                    "ptyId": 1101082,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 116,
+                    "value": "--*================================================================*\n--* TABLE: TELDB.SUBSCRIBERS                                       *\n--*================================================================*\n"
+                }
+            ]
+        },
+        {
+            "id": 237,
+            "AipId": 49,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.MSISDN",
+            "name": "MSISDN",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(15)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(15)"
+                }
+            ]
+        },
+        {
+            "id": 242,
+            "AipId": 50,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.ACCOUNT_NUM",
+            "name": "ACCOUNT_NUM",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 2
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(10)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(10)"
+                }
+            ]
+        },
+        {
+            "id": 247,
+            "AipId": 51,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.LAST_NAME",
+            "name": "LAST_NAME",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 3
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "VARCHAR(25)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "VARCHAR(25)"
+                }
+            ]
+        },
+        {
+            "id": 252,
+            "AipId": 52,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.FIRST_NAME",
+            "name": "FIRST_NAME",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 4
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "VARCHAR(20)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "VARCHAR(20)"
+                }
+            ]
+        },
+        {
+            "id": 257,
+            "AipId": 53,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.PLAN_CODE",
+            "name": "PLAN_CODE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 5
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(8)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(8)"
+                }
+            ]
+        },
+        {
+            "id": 262,
+            "AipId": 54,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.STATUS_CODE",
+            "name": "STATUS_CODE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 6
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(2)"
+                }
+            ]
+        },
+        {
+            "id": 267,
+            "AipId": 55,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.ACTIVATION_DATE",
+            "name": "ACTIVATION_DATE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 7
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DATE"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DATE"
+                }
+            ]
+        },
+        {
+            "id": 272,
+            "AipId": 56,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.EXPIRY_DATE",
+            "name": "EXPIRY_DATE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 8
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DATE"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DATE"
+                }
+            ]
+        },
+        {
+            "id": 277,
+            "AipId": 57,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.CREDIT_LIMIT",
+            "name": "CREDIT_LIMIT",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 9
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 282,
+            "AipId": 58,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.CURRENT_BALANCE",
+            "name": "CURRENT_BALANCE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 10
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "DECIMAL(9,2)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "DECIMAL(9,2)"
+                }
+            ]
+        },
+        {
+            "id": 287,
+            "AipId": 59,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.BILLING_DAY",
+            "name": "BILLING_DAY",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 11
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "SMALLINT"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "SMALLINT"
+                }
+            ]
+        },
+        {
+            "id": 292,
+            "AipId": 60,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.TAX_EXEMPT_FLAG",
+            "name": "TAX_EXEMPT_FLAG",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 12
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "CHAR(1)"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "CHAR(1)"
+                }
+            ]
+        },
+        {
+            "id": 297,
+            "AipId": 61,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.DATA_ALLOWANCE",
+            "name": "DATA_ALLOWANCE",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 13
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "INTEGER"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "INTEGER"
+                }
+            ]
+        },
+        {
+            "id": 302,
+            "AipId": 62,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.DATA_USED",
+            "name": "DATA_USED",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 14
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "INTEGER"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "INTEGER"
+                }
+            ]
+        },
+        {
+            "id": 307,
+            "AipId": 63,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.VOICE_ALLOW",
+            "name": "VOICE_ALLOW",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 15
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "INTEGER"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "INTEGER"
+                }
+            ]
+        },
+        {
+            "id": 312,
+            "AipId": 64,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.VOICE_USED",
+            "name": "VOICE_USED",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 16
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "INTEGER"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "INTEGER"
+                }
+            ]
+        },
+        {
+            "id": 317,
+            "AipId": 65,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.LAST_UPDATED",
+            "name": "LAST_UPDATED",
+            "techno": "SQLScript",
+            "type": 1101007,
+            "typeStr": "SQLScriptTableColumn",
+            "parent": [
+                231
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137626,
+                    "value": 17
+                },
+                {
+                    "ptyId": 1101068,
+                    "value": 0
+                },
+                {
+                    "ptyId": 137627,
+                    "value": 0
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 137672,
+                    "value": "TIMESTAMP"
+                },
+                {
+                    "ptyId": 137873,
+                    "value": "TIMESTAMP"
+                }
+            ]
+        },
+        {
+            "id": 322,
+            "AipId": 66,
+            "fullname": "TELDB.TELDB.SUBSCRIBERS.SUBS_PK",
+            "name": "SUBS_PK",
+            "techno": "SQLScript",
+            "type": 1101020,
+            "typeStr": "SQLScriptUniqueConstraint",
+            "parent": [
+                231
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        71,
+                        4,
+                        71,
+                        44
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 231,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink",
+                    "fileId": 12,
+                    "pos": [
+                        71,
+                        4,
+                        71,
+                        44
+                    ]
+                },
+                {
+                    "id": 237,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink"
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1105,
+                    "value": -1039178175
+                },
+                {
+                    "ptyId": 1101070,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1101005,
+                    "value": "MSISDN"
+                }
+            ]
+        },
+        {
+            "id": 328,
+            "AipId": 67,
+            "fullname": "TELDB.TELDB.XBILLS1",
+            "name": "XBILLS1",
+            "techno": "SQLScript",
+            "type": 1101008,
+            "typeStr": "SQLScriptIndex",
+            "parent": [
+                26
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        152,
+                        1,
+                        156,
+                        28
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 31,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink",
+                    "fileId": 12,
+                    "pos": [
+                        152,
+                        1,
+                        156,
+                        28
+                    ]
+                },
+                {
+                    "id": 37,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink"
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 5
+                },
+                {
+                    "ptyId": 1105,
+                    "value": -1506060561
+                },
+                {
+                    "ptyId": 1101083,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1101080,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1101005,
+                    "value": "BILL_ID"
+                }
+            ]
+        },
+        {
+            "id": 334,
+            "AipId": 68,
+            "fullname": "TELDB.TELDB.XBILLS2",
+            "name": "XBILLS2",
+            "techno": "SQLScript",
+            "type": 1101008,
+            "typeStr": "SQLScriptIndex",
+            "parent": [
+                26
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        158,
+                        1,
+                        162,
+                        20
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 31,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink",
+                    "fileId": 12,
+                    "pos": [
+                        158,
+                        1,
+                        162,
+                        20
+                    ]
+                },
+                {
+                    "id": 42,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink"
+                },
+                {
+                    "id": 52,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink"
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 5
+                },
+                {
+                    "ptyId": 1105,
+                    "value": 92241835
+                },
+                {
+                    "ptyId": 1101100,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1101005,
+                    "value": "MSISDN;PERIOD_START"
+                }
+            ]
+        },
+        {
+            "id": 340,
+            "AipId": 69,
+            "fullname": "TELDB.TELDB.XSUBS1",
+            "name": "XSUBS1",
+            "techno": "SQLScript",
+            "type": 1101008,
+            "typeStr": "SQLScriptIndex",
+            "parent": [
+                26
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        136,
+                        1,
+                        144,
+                        26
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 231,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink",
+                    "fileId": 12,
+                    "pos": [
+                        136,
+                        1,
+                        144,
+                        26
+                    ]
+                },
+                {
+                    "id": 237,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink"
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 3
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 6
+                },
+                {
+                    "ptyId": 1105,
+                    "value": 1792165719
+                },
+                {
+                    "ptyId": 1101083,
+                    "value": 1
+                },
+                {
+                    "ptyId": 1101080,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 116,
+                    "value": "--*================================================================*\n--* INDEXES                                                        *\n--*================================================================*\n"
+                },
+                {
+                    "ptyId": 1101005,
+                    "value": "MSISDN"
+                }
+            ]
+        },
+        {
+            "id": 346,
+            "AipId": 70,
+            "fullname": "TELDB.TELDB.XSUBS2",
+            "name": "XSUBS2",
+            "techno": "SQLScript",
+            "type": 1101008,
+            "typeStr": "SQLScriptIndex",
+            "parent": [
+                26
+            ],
+            "sourceLink": [
+                12
+            ],
+            "project": [
+                {
+                    "id": 1,
+                    "external": 0
+                },
+                {
+                    "id": 3,
+                    "external": 0
+                },
+                {
+                    "id": 17,
+                    "external": 0
+                }
+            ],
+            "path": "/home/carl/extras/source/DB2/TELDDL01.sql",
+            "bookmarks": [
+                {
+                    "fileId": 12,
+                    "filePath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "pos": [
+                        146,
+                        1,
+                        150,
+                        18
+                    ]
+                }
+            ],
+            "callees": [
+                {
+                    "id": 231,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink",
+                    "fileId": 12,
+                    "pos": [
+                        146,
+                        1,
+                        150,
+                        18
+                    ]
+                },
+                {
+                    "id": 242,
+                    "project": 17,
+                    "linkType": 2609,
+                    "linkTypeStr": "relyonLink"
+                }
+            ],
+            "ptyNumeric": [
+                {
+                    "ptyId": 1101,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1102,
+                    "value": 0
+                },
+                {
+                    "ptyId": 1100,
+                    "value": 5
+                },
+                {
+                    "ptyId": 1105,
+                    "value": 1899075305
+                },
+                {
+                    "ptyId": 1101100,
+                    "value": 1
+                }
+            ],
+            "ptyString": [
+                {
+                    "ptyId": 1101005,
+                    "value": "ACCOUNT_NUM"
+                }
+            ]
+        }
+    ]
+}

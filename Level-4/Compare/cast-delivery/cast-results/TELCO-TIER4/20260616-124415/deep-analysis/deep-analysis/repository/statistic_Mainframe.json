@@ -1,0 +1,831 @@
+{
+    "QR Computed by Carl": [
+        {
+            "id": 5100,
+            "name": "Avoid large Sections - too many Lines of Code"
+        },
+        {
+            "id": 5104,
+            "name": "Avoid large Programs - too many Sections"
+        },
+        {
+            "id": 5108,
+            "name": "Avoid Sections with a very low comment/code ratio (COBOL)"
+        },
+        {
+            "id": 5110,
+            "name": "Avoid Programs with a very low comment/code ratio (COBOL)"
+        },
+        {
+            "id": 5114,
+            "name": "Avoid undocumented Programs (COBOL)"
+        },
+        {
+            "id": 5138,
+            "name": "Avoid Programs with lines of more than 80 characters"
+        },
+        {
+            "id": 7126,
+            "name": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio"
+        },
+        {
+            "id": 7204,
+            "name": "Avoid method invocation in a loop termination expression"
+        },
+        {
+            "id": 7300,
+            "name": "Avoid large Paragraphs - too many Lines of Code"
+        },
+        {
+            "id": 7344,
+            "name": "Avoid SELECT all queries"
+        },
+        {
+            "id": 7388,
+            "name": "Avoid artifacts having recursive calls"
+        },
+        {
+            "id": 7424,
+            "name": "Avoid using SQL queries inside a loop"
+        },
+        {
+            "id": 7436,
+            "name": "Prefer UNION ALL to UNION"
+        },
+        {
+            "id": 7766,
+            "name": "Avoid Artifacts with High Cyclomatic Complexity"
+        },
+        {
+            "id": 7768,
+            "name": "Avoid Artifacts with High Depth of Code"
+        },
+        {
+            "id": 7772,
+            "name": "Avoid Artifacts with High Essential Complexity"
+        },
+        {
+            "id": 7774,
+            "name": "Avoid Artifacts with High Integration Complexity"
+        },
+        {
+            "id": 7776,
+            "name": "Avoid Artifacts with High Fan-In"
+        },
+        {
+            "id": 7778,
+            "name": "Avoid Artifacts with High Fan-Out"
+        },
+        {
+            "id": 7806,
+            "name": "Avoid Artifacts with Group By"
+        },
+        {
+            "id": 7808,
+            "name": "Avoid Artifacts with SQL statement including subqueries"
+        },
+        {
+            "id": 7810,
+            "name": "Avoid Artifacts with a Complex SELECT Clause"
+        },
+        {
+            "id": 7822,
+            "name": "Avoid Artifacts with queries on more than 4 Tables"
+        },
+        {
+            "id": 7828,
+            "name": "Avoid Artifacts with High RAW SQL Complexity"
+        },
+        {
+            "id": 7842,
+            "name": "Avoid large Artifacts - too many Lines of Code"
+        }
+    ],
+    "StatFiles": [
+        {
+            "file": "/home/carl/extras/source/ONLINE/BMS/TELBMS04.bms",
+            "loc": 51,
+            "idFile": 56,
+            "bodyComment": 28,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/ONLINE/BMS/TELBMS03.bms",
+            "loc": 79,
+            "idFile": 73,
+            "bodyComment": 44,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/ONLINE/BMS/TELBMS02.bms",
+            "loc": 85,
+            "idFile": 85,
+            "bodyComment": 46,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/ONLINE/BMS/TELBMS01.bms",
+            "loc": 88,
+            "idFile": 97,
+            "bodyComment": 48,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/VSAM/TELVSM05.jcl",
+            "loc": 22,
+            "idFile": 109,
+            "bodyComment": 5,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/VSAM/TELVSM04.jcl",
+            "loc": 14,
+            "idFile": 143,
+            "bodyComment": 6,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/VSAM/TELVSM03.jcl",
+            "loc": 42,
+            "idFile": 182,
+            "bodyComment": 4,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/VSAM/TELVSM02.jcl",
+            "loc": 43,
+            "idFile": 211,
+            "bodyComment": 7,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/VSAM/TELVSM01.jcl",
+            "loc": 39,
+            "idFile": 228,
+            "bodyComment": 6,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELSRT01.jcl",
+            "loc": 20,
+            "idFile": 254,
+            "bodyComment": 5,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELRST01.jcl",
+            "loc": 17,
+            "idFile": 276,
+            "bodyComment": 9,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELRAT01.jcl",
+            "loc": 31,
+            "idFile": 328,
+            "bodyComment": 22,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELRACF.jcl",
+            "loc": 38,
+            "idFile": 364,
+            "bodyComment": 5,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELPAY01.jcl",
+            "loc": 24,
+            "idFile": 380,
+            "bodyComment": 10,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELMTH01.jcl",
+            "loc": 53,
+            "idFile": 422,
+            "bodyComment": 34,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELHLASM.jcl",
+            "loc": 21,
+            "idFile": 513,
+            "bodyComment": 5,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELGDG01.jcl",
+            "loc": 22,
+            "idFile": 559,
+            "bodyComment": 8,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELDISP01.jcl",
+            "loc": 14,
+            "idFile": 577,
+            "bodyComment": 8,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELDAY01.jcl",
+            "loc": 56,
+            "idFile": 591,
+            "bodyComment": 28,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELCICS.jcl",
+            "loc": 61,
+            "idFile": 661,
+            "bodyComment": 6,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/TELBIL01.jcl",
+            "loc": 33,
+            "idFile": 691,
+            "bodyComment": 15,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/PROCS/TELRATPR.jcl",
+            "loc": 14,
+            "idFile": 728,
+            "bodyComment": 10,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/JCL/PROCS/TELBILPR.jcl",
+            "loc": 12,
+            "idFile": 734,
+            "bodyComment": 12,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/DB2/TELBND01.jcl",
+            "loc": 61,
+            "idFile": 737,
+            "bodyComment": 16,
+            "leadingComment": 0,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy",
+            "loc": 32,
+            "idFile": 1026,
+            "bodyComment": 7,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy",
+            "loc": 44,
+            "idFile": 1038,
+            "bodyComment": 4,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/PLANREC.cpy",
+            "loc": 30,
+            "idFile": 1042,
+            "bodyComment": 3,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/ERRCODES.cpy",
+            "loc": 26,
+            "idFile": 1046,
+            "bodyComment": 3,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/DCLSUBS.cpy",
+            "loc": 41,
+            "idFile": 1050,
+            "bodyComment": 10,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy",
+            "loc": 35,
+            "idFile": 1062,
+            "bodyComment": 2,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/COMMAREA.cpy",
+            "loc": 48,
+            "idFile": 1066,
+            "bodyComment": 5,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy",
+            "loc": 58,
+            "idFile": 1070,
+            "bodyComment": 4,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/COPYBOOKS/BILLREC.cpy",
+            "loc": 43,
+            "idFile": 1074,
+            "bodyComment": 3,
+            "leadingComment": -1,
+            "cyclomatic": -1,
+            "evg": -1,
+            "ivg": -1
+        },
+        {
+            "file": "/home/carl/extras/source/ONLINE/TELCMEN.cbl",
+            "loc": 72,
+            "idFile": 1078,
+            "bodyComment": -1,
+            "leadingComment": 4,
+            "cyclomatic": 6,
+            "evg": 1,
+            "ivg": 5
+        },
+        {
+            "file": "/home/carl/extras/source/ONLINE/TELCICS3.cbl",
+            "loc": 58,
+            "idFile": 1085,
+            "bodyComment": -1,
+            "leadingComment": 4,
+            "cyclomatic": 3,
+            "evg": 1,
+            "ivg": 2
+        },
+        {
+            "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+            "loc": 146,
+            "idFile": 1089,
+            "bodyComment": -1,
+            "leadingComment": 6,
+            "cyclomatic": 11,
+            "evg": 1,
+            "ivg": 3
+        },
+        {
+            "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+            "loc": 175,
+            "idFile": 1093,
+            "bodyComment": -1,
+            "leadingComment": 5,
+            "cyclomatic": 9,
+            "evg": 1,
+            "ivg": 3
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELTAX01.cbl",
+            "loc": 59,
+            "idFile": 1097,
+            "bodyComment": -1,
+            "leadingComment": 4,
+            "cyclomatic": 4,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+            "loc": 160,
+            "idFile": 1104,
+            "bodyComment": 7,
+            "leadingComment": 13,
+            "cyclomatic": 11,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELPAY01.cbl",
+            "loc": 133,
+            "idFile": 1108,
+            "bodyComment": -1,
+            "leadingComment": 10,
+            "cyclomatic": 7,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELMTH01.cbl",
+            "loc": 61,
+            "idFile": 1112,
+            "bodyComment": -1,
+            "leadingComment": 4,
+            "cyclomatic": 2,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+            "loc": 80,
+            "idFile": 1116,
+            "bodyComment": 2,
+            "leadingComment": 9,
+            "cyclomatic": 8,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELGDG01.cbl",
+            "loc": 88,
+            "idFile": 1120,
+            "bodyComment": 1,
+            "leadingComment": 4,
+            "cyclomatic": 9,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELEXT01.cbl",
+            "loc": 87,
+            "idFile": 1124,
+            "bodyComment": 1,
+            "leadingComment": 4,
+            "cyclomatic": 5,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELDSC01.cbl",
+            "loc": 60,
+            "idFile": 1128,
+            "bodyComment": 9,
+            "leadingComment": 12,
+            "cyclomatic": 6,
+            "evg": 1,
+            "ivg": 3
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELDISP01.cbl",
+            "loc": 126,
+            "idFile": 1132,
+            "bodyComment": -1,
+            "leadingComment": 12,
+            "cyclomatic": 8,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+            "loc": 107,
+            "idFile": 1136,
+            "bodyComment": 5,
+            "leadingComment": 9,
+            "cyclomatic": 9,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELDEAD2.cbl",
+            "loc": 111,
+            "idFile": 1140,
+            "bodyComment": -1,
+            "leadingComment": 10,
+            "cyclomatic": 10,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELDEAD1.cbl",
+            "loc": 100,
+            "idFile": 1144,
+            "bodyComment": 6,
+            "leadingComment": 10,
+            "cyclomatic": 12,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+            "loc": 151,
+            "idFile": 1148,
+            "bodyComment": 12,
+            "leadingComment": 10,
+            "cyclomatic": 18,
+            "evg": 9,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+            "loc": 174,
+            "idFile": 1152,
+            "bodyComment": 6,
+            "leadingComment": 11,
+            "cyclomatic": 12,
+            "evg": 1,
+            "ivg": 1
+        },
+        {
+            "file": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+            "loc": 135,
+            "idFile": 1156,
+            "bodyComment": 11,
+            "leadingComment": 9,
+            "cyclomatic": 25,
+            "evg": 1,
+            "ivg": 1
+        }
+    ],
+    "StatExternalFiles": [],
+    "StatByObjectType": [
+        {
+            "TypeId": 543,
+            "TypeName": "COBOL_PROJECT",
+            "Number": 1
+        },
+        {
+            "TypeId": 544,
+            "TypeName": "CAST_COBOL_Copybook",
+            "Number": 10
+        },
+        {
+            "TypeId": 545,
+            "TypeName": "CAST_COBOL_SavedProgram",
+            "Number": 19
+        },
+        {
+            "TypeId": 548,
+            "TypeName": "CAST_COBOL_SavedSection",
+            "Number": 1
+        },
+        {
+            "TypeId": 549,
+            "TypeName": "CAST_COBOL_Directory",
+            "Number": 7
+        },
+        {
+            "TypeId": 550,
+            "TypeName": "COBOL_ROOTDIRECTORY",
+            "Number": 2
+        },
+        {
+            "TypeId": 570,
+            "TypeName": "CAST_JCL_Project",
+            "Number": 1
+        },
+        {
+            "TypeId": 571,
+            "TypeName": "CAST_JCL_CatalogedJob",
+            "Number": 19
+        },
+        {
+            "TypeId": 572,
+            "TypeName": "CAST_JCL_CatalogedProcedure",
+            "Number": 2
+        },
+        {
+            "TypeId": 575,
+            "TypeName": "CAST_JCL_Step",
+            "Number": 39
+        },
+        {
+            "TypeId": 576,
+            "TypeName": "CAST_JCL_Directory",
+            "Number": 6
+        },
+        {
+            "TypeId": 577,
+            "TypeName": "CAST_JCL_RootDirectory",
+            "Number": 4
+        },
+        {
+            "TypeId": 606,
+            "TypeName": "CAST_COBOL_SavedParagraph",
+            "Number": 110
+        },
+        {
+            "TypeId": 617,
+            "TypeName": "CAST_JCL_Index",
+            "Number": 41
+        },
+        {
+            "TypeId": 619,
+            "TypeName": "CAST_COBOL_SavedFileDescription",
+            "Number": 29
+        },
+        {
+            "TypeId": 114004,
+            "TypeName": "CICS_PROJECT",
+            "Number": 1
+        },
+        {
+            "TypeId": 114005,
+            "TypeName": "CICS_FOLDER",
+            "Number": 1
+        },
+        {
+            "TypeId": 114006,
+            "TypeName": "CICS_BMS",
+            "Number": 4
+        },
+        {
+            "TypeId": 114014,
+            "TypeName": "CICS_MAPSET",
+            "Number": 4
+        },
+        {
+            "TypeId": 114015,
+            "TypeName": "CICS_MAP",
+            "Number": 4
+        },
+        {
+            "TypeId": 114018,
+            "TypeName": "CAST_CICS_TransactionPrototype",
+            "Number": 3
+        },
+        {
+            "TypeId": 139088,
+            "TypeName": "CAST_COBOL_ProgramPrototype",
+            "Number": 6
+        },
+        {
+            "TypeId": 139145,
+            "TypeName": "CAST_COBOL_UtilityProgram",
+            "Number": 6
+        },
+        {
+            "TypeId": 140667,
+            "TypeName": "CAST_CICS_TDQueuePrototype",
+            "Number": 1
+        },
+        {
+            "TypeId": 141021,
+            "TypeName": "CAST_CICS_DatasetPrototype",
+            "Number": 3
+        },
+        {
+            "TypeId": 142417,
+            "TypeName": "CAST_JCL_SQLQuery",
+            "Number": 3
+        },
+        {
+            "TypeId": 142634,
+            "TypeName": "CAST_JCL_ResolvedDataset",
+            "Number": 35
+        },
+        {
+            "TypeId": 142842,
+            "TypeName": "CAST_Cobol_SQLQuery",
+            "Number": 7
+        },
+        {
+            "TypeId": 143226,
+            "TypeName": "CAST_JCL_CTLCodePrototype",
+            "Number": 2
+        }
+    ],
+    "StatGlobalInventory": [
+        {
+            "name": "Inventory Methods",
+            "number": 0,
+            "id": 10051
+        },
+        {
+            "name": "Inventory Functions",
+            "number": 0,
+            "id": 10052
+        },
+        {
+            "name": "Inventory Triggers",
+            "number": 0,
+            "id": 10053
+        },
+        {
+            "name": "Inventory Events",
+            "number": 0,
+            "id": 10054
+        },
+        {
+            "name": "Inventory Macros",
+            "number": 0,
+            "id": 10055
+        },
+        {
+            "name": "Inventory Functions and Procedures",
+            "number": 0,
+            "id": 10056
+        },
+        {
+            "name": "Inventory Modules",
+            "number": 0,
+            "id": 10057
+        },
+        {
+            "name": "Inventory Files",
+            "number": 64,
+            "id": 10058
+        },
+        {
+            "name": "Inventory Programs",
+            "number": 31,
+            "id": 10059
+        },
+        {
+            "name": "Inventory Includes",
+            "number": 0,
+            "id": 10063
+        },
+        {
+            "name": "Inventory Packages",
+            "number": 0,
+            "id": 10064
+        }
+    ]
+}

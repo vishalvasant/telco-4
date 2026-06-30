@@ -1,0 +1,103 @@
+{
+    "file": "/home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy",
+    "ViolationList": [
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 7,
+            "Violations": [
+                {
+                    "ID": 206,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 49,
+                            "colStart": 12,
+                            "lineEnd": 49,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 207,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 46,
+                            "colStart": 12,
+                            "lineEnd": 46,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 208,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 45,
+                            "colStart": 12,
+                            "lineEnd": 45,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 209,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 44,
+                            "colStart": 12,
+                            "lineEnd": 44,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 210,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 43,
+                            "colStart": 12,
+                            "lineEnd": 43,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 211,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 42,
+                            "colStart": 12,
+                            "lineEnd": 42,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 212,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 41,
+                            "colStart": 12,
+                            "lineEnd": 41,
+                            "colEnd": 58
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

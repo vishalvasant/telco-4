@@ -1,0 +1,8 @@
+2026-06-16_12:47:23; list; 0; 0; listname; Assembly
+2026-06-16_12:47:23; list; 0; 0; nbfiles; 1
+2026-06-16_12:47:23; file; 0; 0; filename; HLASM/TELPKDEC.asm
+2026-06-16_12:47:23; file; 0; 0; lines; 84
+2026-06-16_12:47:23; file; 0; 0; basename; TELPKDEC.asm
+2026-06-16_12:47:23; file; 0; 0; size; 3101
+2026-06-16_12:47:23; file; 0; 0; abort; 1_0
+2026-06-16_12:47:23; list; 0; 0; info; 0

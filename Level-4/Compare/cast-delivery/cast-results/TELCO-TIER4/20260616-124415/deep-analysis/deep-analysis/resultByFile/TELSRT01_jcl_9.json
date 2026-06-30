@@ -1,0 +1,25 @@
+{
+    "file": "/home/carl/extras/source/JCL/TELSRT01.jcl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 530,
+                    "violator": 254,
+                    "violatorAipId": 1398,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

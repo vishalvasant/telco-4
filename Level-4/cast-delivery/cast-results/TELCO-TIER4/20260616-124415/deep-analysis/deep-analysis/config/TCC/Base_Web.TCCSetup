@@ -1,0 +1,65 @@
+<setup version="1.0.0.0" encoding="UTF-8">
+<associations package="Base_Web" version="1.0.0.1" encoding="UTF-8" date="Tue Apr 03 16:11:19 IST 2018" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="CAST-Sets.xsd">
+<association>
+ <set name = "Standard End Point - Web - External URL" type = "Transaction end points">
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+    <value>CAST_Web_ExternalUrlDirectory</value>
+   </property>
+  </selection-criteria>
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+    <value>URL</value>
+   </property>
+  </selection-criteria>
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+    <value>CAST_Web_URLDirectory</value>
+   </property>
+  </selection-criteria>
+ </set>
+ <attribute name="Contribute">
+  <value>0</value>
+ </attribute>
+ <attribute name="DET">
+  <value>0</value>
+ </attribute>
+</association>
+<association>
+ <set name = "Standard Entry Point - Web" type = "Transaction entry points">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+    <value>CAST_Web_File</value>
+   </property>
+   <property name = "name" operator = "notlike" >
+    <value>%.rc</value>
+    <value>%.ico</value>
+    <value>%.cur</value>
+    <value>%.bmp</value>
+    <value>%.dlg</value>
+    <value>%.rc2</value>
+    <value>%.bin</value>
+    <value>%.rct</value>
+    <value>%.rgs</value>
+    <value>%.gif</value>
+    <value>%.jpg</value>
+    <value>%.jpeg</value>
+    <value>%.jpe</value>
+    <value>%.resx</value>
+    <value>%.tiff</value>
+    <value>%.tif</value>
+    <value>%.png</value>
+    <value>%.wav</value>
+    <value>%.error</value>
+    <value>%.inc</value>
+    <value>%.svg</value>
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+</associations>
+<prefixes version="1.0.0.0" encoding="UTF-8">
+</prefixes>
+<ignoredtables version="1.0.0.0" encoding="UTF-8">
+</ignoredtables>
+</setup>

@@ -1,0 +1,25 @@
+{
+    "PropertyName": "CAST_MetricAssistant_numberOfParagraphWithNoStatement.numberOfParagraphWithNoStatement",
+    "PropertyId": 139222,
+    "ViolationName": "Avoid Procedure Paragraphs that contains no statements",
+    "ViolationId": 5080,
+    "Violations": [
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 261,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1536,
+                    "lineStart": 157,
+                    "colStart": 7,
+                    "lineEnd": 162,
+                    "colEnd": 20
+                }
+            ]
+        }
+    ]
+}

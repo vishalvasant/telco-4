@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<METRIC PACKAGE_NAME="Cyclomatic Complexity_HTML5_LANGUAGE">
+  <ACTION_LIST>
+    <ACTION NAME="MATCH">
+      <INTERNAL_UID>1E981836-A530-4185-BA82-56E92E784545</INTERNAL_UID>
+    </ACTION>
+    <ACTION NAME="PERSISTENCE">
+      <INTERNAL_UID>1AE3873E-AE59-4813-8914-18CF33125148</INTERNAL_UID>
+    </ACTION>
+  </ACTION_LIST>
+  <CATEGORY_LIST>
+    <CATEGORY NAME="Category_Cyclomatic Complexity_HTML5_LANGUAGE">
+      <PROPERTY NAME="VALUE" TYPE="integer"/>
+      <PROPERTY NAME="PTY_Cyclomatic Complexity_HTML5_LANGUAGE" TYPE="regexp_pattern">
+        <LANGUAGE>HTML5-LANGUAGE</LANGUAGE>
+        <INIT>1</INIT>
+        <SEARCH_IN_CODE>Yes</SEARCH_IN_CODE>
+        <SEARCH_IN_COMMENT>No</SEARCH_IN_COMMENT>
+        <SEARCH_IN_STRING>No</SEARCH_IN_STRING>
+        <SEARCH_IN_EMBEDDEDSQL>No</SEARCH_IN_EMBEDDEDSQL>
+        <SEARCH_CASE_SENSITIVE>NO</SEARCH_CASE_SENSITIVE>
+        <REGEXP><![CDATA[if\b]]></REGEXP>
+        <REGEXP><![CDATA[else\b]]></REGEXP>
+        <REGEXP><![CDATA[and\b]]></REGEXP>
+        <REGEXP><![CDATA[or\b]]></REGEXP>
+        <REGEXP><![CDATA[break\b]]></REGEXP>
+        <REGEXP><![CDATA[continue\b]]></REGEXP>
+        <REGEXP><![CDATA[try\b]]></REGEXP>
+        <REGEXP><![CDATA[except\b]]></REGEXP>
+        <REGEXP><![CDATA[while\b]]></REGEXP>
+        <REGEXP><![CDATA[for\b]]></REGEXP>
+        <REGEXP><![CDATA[throw\b]]></REGEXP>
+        <REGEXP><![CDATA[return\b]]></REGEXP>
+      </PROPERTY>
+      <ADD_ACTION NAME="MATCH">
+        <MATCH>PTY_Cyclomatic Complexity_HTML5_LANGUAGE</MATCH>
+        <LANGUAGE_UA>OBJECT.LANGUAGE_UA</LANGUAGE_UA>
+        <SOURCE_CODE>OBJECT.SOURCECODE</SOURCE_CODE>
+        <VALUE_OUTPUT>VALUE</VALUE_OUTPUT>
+      </ADD_ACTION>
+      <ADD_ACTION NAME="PERSISTENCE">
+        <SAVE>VALUE</SAVE>
+        <NAME>Cyclomatic Complexity</NAME>
+      </ADD_ACTION>
+    </CATEGORY>
+  </CATEGORY_LIST>
+</METRIC>

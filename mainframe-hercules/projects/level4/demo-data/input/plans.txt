@@ -1,0 +1,6 @@
+# Rate plan master (maps to TELCO.PLAN.MASTER — TELRAT01)
+# plan|monthly_fee|voice_rate_per_min|data_rate_per_mb
+BASIC-00|9.99|0.0500|0.0100
+SILV-100|29.99|0.0300|0.0050
+GOLD-200|49.99|0.0200|0.0030
+ENT-UNLT|149.99|0.0000|0.0000

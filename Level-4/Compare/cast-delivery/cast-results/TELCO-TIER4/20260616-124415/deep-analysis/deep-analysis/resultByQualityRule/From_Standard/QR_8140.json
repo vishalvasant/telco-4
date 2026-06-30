@@ -1,0 +1,76 @@
+{
+    "PropertyName": "AST_COBOL_Metric_BinaryUsageForSubscriptAndIterator.number",
+    "PropertyId": 140692,
+    "ViolationName": "Subscripts and iterators must be defined with BINARY usage",
+    "ViolationId": 8140,
+    "Violations": [
+        {
+            "violator": 1136,
+            "violatorAipId": 1533,
+            "bookmarks": [
+                {
+                    "ID": 396,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+                    "fileId": 1136,
+                    "fileAipId": 1533,
+                    "objectAipId": 1533,
+                    "lineStart": 116,
+                    "colStart": 12,
+                    "lineEnd": 129,
+                    "colEnd": 18
+                }
+            ]
+        },
+        {
+            "violator": 1136,
+            "violatorAipId": 1533,
+            "bookmarks": [
+                {
+                    "ID": 397,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+                    "fileId": 1136,
+                    "fileAipId": 1533,
+                    "objectAipId": 1533,
+                    "lineStart": 119,
+                    "colStart": 25,
+                    "lineEnd": 119,
+                    "colEnd": 52
+                }
+            ]
+        },
+        {
+            "violator": 1116,
+            "violatorAipId": 1528,
+            "bookmarks": [
+                {
+                    "ID": 398,
+                    "file": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+                    "fileId": 1116,
+                    "fileAipId": 1528,
+                    "objectAipId": 1528,
+                    "lineStart": 86,
+                    "colStart": 12,
+                    "lineEnd": 90,
+                    "colEnd": 23
+                }
+            ]
+        },
+        {
+            "violator": 1116,
+            "violatorAipId": 1528,
+            "bookmarks": [
+                {
+                    "ID": 399,
+                    "file": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+                    "fileId": 1116,
+                    "fileAipId": 1528,
+                    "objectAipId": 1528,
+                    "lineStart": 68,
+                    "colStart": 12,
+                    "lineEnd": 77,
+                    "colEnd": 23
+                }
+            ]
+        }
+    ]
+}

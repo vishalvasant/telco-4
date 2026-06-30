@@ -1,0 +1,361 @@
+{
+    "file": "/home/carl/extras/source/BATCH/TELPAY01.cbl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid Programs with a very low comment/code ratio (COBOL)",
+            "ViolationId": 5110,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 509,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Programs (COBOL)",
+            "ViolationId": 5114,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 521,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Paragraphs",
+            "ViolationId": 5116,
+            "ViolationsCount": 5,
+            "Violations": [
+                {
+                    "ID": 317,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 155,
+                            "colStart": 8,
+                            "lineEnd": 160,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 318,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 129,
+                            "colStart": 8,
+                            "lineEnd": 153,
+                            "colEnd": 35
+                        }
+                    ]
+                },
+                {
+                    "ID": 319,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 120,
+                            "colStart": 8,
+                            "lineEnd": 127,
+                            "colEnd": 19
+                        }
+                    ]
+                },
+                {
+                    "ID": 320,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 110,
+                            "colStart": 8,
+                            "lineEnd": 118,
+                            "colEnd": 56
+                        }
+                    ]
+                },
+                {
+                    "ID": 321,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 104,
+                            "colStart": 8,
+                            "lineEnd": 108,
+                            "colEnd": 21
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 551,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "IF statements must be closed by END-IF",
+            "ViolationId": 7304,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 131,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 122,
+                            "colStart": 12,
+                            "lineEnd": 127,
+                            "colEnd": 18
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "File descriptor block must be defined with 0 record",
+            "ViolationId": 7366,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 150,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 47,
+                            "colStart": 8,
+                            "lineEnd": 49,
+                            "colEnd": 51
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 3,
+            "Violations": [
+                {
+                    "ID": 240,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 76,
+                            "colStart": 8,
+                            "lineEnd": 76,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 241,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 75,
+                            "colStart": 8,
+                            "lineEnd": 75,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 242,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 74,
+                            "colStart": 8,
+                            "lineEnd": 74,
+                            "colEnd": 54
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid executing multiple OPEN statements",
+            "ViolationId": 7644,
+            "ViolationsCount": 4,
+            "Violations": [
+                {
+                    "ID": 66,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 117,
+                            "colStart": 12,
+                            "lineEnd": 117,
+                            "colEnd": 41
+                        }
+                    ]
+                },
+                {
+                    "ID": 67,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 116,
+                            "colStart": 12,
+                            "lineEnd": 116,
+                            "colEnd": 33
+                        }
+                    ]
+                },
+                {
+                    "ID": 68,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 115,
+                            "colStart": 12,
+                            "lineEnd": 115,
+                            "colEnd": 39
+                        }
+                    ]
+                },
+                {
+                    "ID": 69,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 114,
+                            "colStart": 12,
+                            "lineEnd": 114,
+                            "colEnd": 42
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+            "ViolationId": 7756,
+            "ViolationsCount": 3,
+            "Violations": [
+                {
+                    "ID": 112,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 142,
+                            "colStart": 12,
+                            "lineEnd": 143,
+                            "colEnd": 45
+                        }
+                    ]
+                },
+                {
+                    "ID": 113,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 131,
+                            "colStart": 12,
+                            "lineEnd": 132,
+                            "colEnd": 47
+                        }
+                    ]
+                },
+                {
+                    "ID": 114,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 121,
+                            "colStart": 12,
+                            "lineEnd": 121,
+                            "colEnd": 57
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+            "ViolationId": 8478,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 500,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 125,
+                            "colStart": 16,
+                            "lineEnd": 125,
+                            "colEnd": 44
+                        }
+                    ]
+                },
+                {
+                    "ID": 501,
+                    "violator": 1108,
+                    "violatorAipId": 1526,
+                    "bookmarks": [
+                        {
+                            "lineStart": 106,
+                            "colStart": 12,
+                            "lineEnd": 106,
+                            "colEnd": 49
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

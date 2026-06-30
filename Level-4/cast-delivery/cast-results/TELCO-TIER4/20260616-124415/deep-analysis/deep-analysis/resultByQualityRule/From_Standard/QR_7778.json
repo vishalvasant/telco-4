@@ -1,0 +1,23 @@
+{
+    "ViolationName": "Avoid Artifacts with High Fan-Out",
+    "ViolationId": 7778,
+    "Violations": [
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 566,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1152,
+                    "objectAipId": 1537,
+                    "lineStart": 1,
+                    "colStart": 1,
+                    "lineEnd": 2,
+                    "colEnd": 1
+                }
+            ]
+        }
+    ]
+}

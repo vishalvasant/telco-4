@@ -1,0 +1,34 @@
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:54,606 	INFO	MODULMSG ; Body	Start pushing links from synonyms to aliased objects
+ 2026-06-16 12:49:54,609 	INFO	MODULMSG ; Body	End pushing links from synonyms to aliased objects. No new link have been pushed.
+ 2026-06-16 12:49:54,609 	INFO	MODULMSG ; Body	Start removing temporary objects
+ 2026-06-16 12:49:54,610 	INFO	MODULMSG ; Body	End removing temporary objects
+ 2026-06-16 12:49:54,610 	INFO	MODULMSG ; Body	Start adding missing links between SQL embedded queries and SQL Tables / Views / Procedures / Functions for the application TELCO-TIER4
+ 2026-06-16 12:49:54,611 	INFO	MODULMSG ; Body	1. Loading database
+ 2026-06-16 12:49:54,626 	INFO	MODULMSG ; Body	Start loading SQL Named and Java Property Mapping Queries for the application TELCO-TIER4
+ 2026-06-16 12:49:54,632 	INFO	MODULMSG ; Body	Loaded 9 query object(s).
+ 2026-06-16 12:49:54,640 	INFO	MODULMSG ; Body	There are 9 SQL queries to be processed.
+ 2026-06-16 12:49:55,551 	INFO	MODULMSG ; Body	End adding missing links between SQL embedded queries and SQL Tables / Views / Procedures / Functions for the application TELCO-TIER4. Added 3 new links.
+ 2026-06-16 12:49:55,552 	INFO	MODULMSG ; Body	Start loading Inference Engine Queries for the application TELCO-TIER4
+ 2026-06-16 12:49:55,554 	INFO	MODULMSG ; Body	Loaded 0 Inference Engine Queries.
+ 2026-06-16 12:49:55,554 	INFO	MODULMSG ; Body	End loading Inference Engine Queries for the application TELCO-TIER4
+ 2026-06-16 12:49:55,555 	INFO	MODULMSG ; Body	Start calculating client server quality rules for the application TELCO-TIER4
+ 2026-06-16 12:49:55,556 	INFO	MODULMSG ; Body	Data Column Access is activated
+ 2026-06-16 12:49:55,556 	INFO	MODULMSG ; Body	Quality Rules for Embedded SQL queries in Cobol are activated
+ 2026-06-16 12:49:55,557 	INFO	MODULMSG ; Body	Avoid database parameter tampering rule is activated
+ 2026-06-16 12:49:55,557 	INFO	MODULMSG ; Body	Specific set of checks before moving to Cloud are activated
+ 2026-06-16 12:49:55,561 	INFO	MODULMSG ; Body	2. Scanning Cobol Queries (7).
+ 2026-06-16 12:49:55,561 	INFO	MODULMSG ; Body	Access links between Cobol Data and SQL Columns is activated
+ 2026-06-16 12:49:55,562 	INFO	MODULMSG ; Body	2.1. Start scanning Embedded SQL queries in Cobol
+ 2026-06-16 12:49:56,320 	INFO	MODULMSG ; Body	2.1. End scanning Embedded SQL queries in Cobol
+ 2026-06-16 12:49:56,321 	INFO	MODULMSG ; Body	End calculating client server quality rules for the application TELCO-TIER4
+ 2026-06-16 12:49:56,321 	INFO	MODULMSG ; Body	Start linking CRUD to SQL
+ 2026-06-16 12:49:56,322 	INFO	MODULMSG ; Body	No CRUD operation to link: nothing to do
+ 2026-06-16 12:49:56,322 	INFO	MODULMSG ; Body	Start adding call links between Client code and SQL Tables / Views for application TELCO-TIER4
+ 2026-06-16 12:49:56,324 	INFO	MODULMSG ; Body	End adding call links between Client code and SQL Tables / Views for application TELCO-TIER4. No new link have been added.
+ 2026-06-16 12:49:56,326 	INFO	MODULMSG ; Body	Database subset strategy is None.
+ 2026-06-16 12:49:56,327 	INFO	MODULMSG ; Body	Start database subset calculation for application TELCO-TIER4. Database strategy is None.
+ 2026-06-16 12:49:56,327 	INFO	MODULMSG ; Body	End database subset calculations for application TELCO-TIER4. There is no client-server links to be considered for database subset calculation.
+ 2026-06-16 12:49:56,328 	INFO	MODULMSG ; Body	Start adding missing links between IMS embedded queries and IMS Segments for the application TELCO-TIER4
+ 2026-06-16 12:49:56,328 	INFO	MODULMSG ; Body	1. Loading IMS
+ 2026-06-16 12:49:56,329 	INFO	MODULMSG ; Body	End adding missing links between IMS embedded queries and IMS Segments for the application TELCO-TIER4. No new link have been added.

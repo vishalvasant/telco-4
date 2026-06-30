@@ -1,0 +1,21 @@
+{
+    "appName": "TELCO-TIER4",
+    "nbLocs": 4574,
+    "languages": [
+        "Cobol",
+        "IBM z/OS JCL",
+        "Cobol Copybook",
+        "IBM CICS (BMS)",
+        "SQL",
+        "REXX",
+        "Assembler Mainframe",
+        "IBM PL/1"
+    ],
+    "frameworks": [],
+    "profilerGuid": "139ebfa2-dd3a-41e4-9966-b545246e0aa0",
+    "os": "linux",
+    "origin": "docker",
+    "originalOrigin": "docker",
+    "profilerPattenrs": {},
+    "appGuid": "0e230784-0695-4852-90a3-ace709bd54ba"
+}

@@ -1,0 +1,25 @@
+{
+    "file": "/home/carl/extras/source/DB2/TELBND01.jcl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 544,
+                    "violator": 737,
+                    "violatorAipId": 1498,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

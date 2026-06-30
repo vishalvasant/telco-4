@@ -1,0 +1,50 @@
+//TELVSM02 JOB (TELCO,VSAM),'DEFINE SUBSCRIBER VSAM + AIX',
+//             CLASS=A,MSGCLASS=X,MSGLEVEL=(1,1)
+//*
+//* JOB:     TELVSM02
+//* PURPOSE: DEFINE SUBSCRIBER MASTER KSDS AND ALTERNATE INDEX
+//*          TELSUBFN - SUBSCRIBER KSDS (KEY=MSISDN)
+//*          TELSUBAIX - ALTERNATE INDEX (KEY=ACCOUNT_NUM)
+//*          TELSUBPTH - PATH FOR ALTERNATE INDEX ACCESS
+//*
+//STEP010  EXEC PGM=IDCAMS
+//SYSPRINT DD SYSOUT=*
+//SYSIN    DD *
+  DELETE TELCO.SUBSCRIBER.MASTER.KSDS CLUSTER PURGE
+  SET MAXCC = 0
+
+  DEFINE CLUSTER -
+    (NAME(TELCO.SUBSCRIBER.MASTER.KSDS) -
+     INDEXED                             -
+     KEYS(15 0)                          -  /* MSISDN AT OFFSET 0 */
+     RECORDSIZE(250 250)                 -
+     CYLINDERS(100 20)                   -
+     FREESPACE(15 5)                     -
+     SHAREOPTIONS(2 3)                   -
+     OWNER(TELCO)                        -
+     CATALOG(TELCO.UCAT))                -
+   DATA -
+    (NAME(TELCO.SUBSCRIBER.MASTER.KSDS.DATA)) -
+   INDEX -
+    (NAME(TELCO.SUBSCRIBER.MASTER.KSDS.INDEX) -
+     CYLINDERS(5 1))
+
+  DEFINE AIX -
+    (NAME(TELCO.SUBSCRIBER.ACCT.AIX)     -  /* ALTERNATE INDEX CLUSTER */
+     RELATE(TELCO.SUBSCRIBER.MASTER.KSDS) -
+     KEYS(10 15)                          -  /* ACCOUNT_NUM 10 BYTES AT OFFSET 15 */
+     RECORDSIZE(60 60)                    -
+     CYLINDERS(20 5)                      -
+     UNIQUEKEY                            -
+     UPGRADE                              -  /* AUTO-UPDATE WHEN BASE UPDATED */
+     SHAREOPTIONS(2 3)                    -
+     CATALOG(TELCO.UCAT))                 -
+   DATA -
+    (NAME(TELCO.SUBSCRIBER.ACCT.AIX.DATA)) -
+   INDEX -
+    (NAME(TELCO.SUBSCRIBER.ACCT.AIX.INDEX))
+
+  DEFINE PATH -
+    (NAME(TELCO.SUBSCRIBER.PATH)          -  /* PATH NAME FOR PROGRAM DD */
+     PATHENTRY(TELCO.SUBSCRIBER.ACCT.AIX) -
+     CATALOG(TELCO.UCAT))

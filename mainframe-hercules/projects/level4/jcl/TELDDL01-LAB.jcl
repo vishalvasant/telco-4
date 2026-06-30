@@ -1,0 +1,5 @@
+//TELDDL01 JOB (ACCT),'DB2 DDL LAB TK5',CLASS=A,MSGCLASS=X,
+//             NOTIFY=HERC01
+//* TK5 LAB — Playbook step 2 (maps to DB2/TELDDL01.sql — reference only on TK5)
+//STEP010  EXEC PGM=IEFBR14
+//SYSOUT   DD SYSOUT=*

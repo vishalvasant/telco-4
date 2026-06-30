@@ -1,0 +1,776 @@
+{
+    "dictionnary": [
+        {
+            "id": 1,
+            "name": "source-Database"
+        },
+        {
+            "id": 3,
+            "name": "source-Database_SQLScript"
+        },
+        {
+            "id": 6,
+            "name": "universalDirectory.?{source}?/"
+        },
+        {
+            "id": 7,
+            "name": "universalDirectory.?{source}?/DB2"
+        },
+        {
+            "id": 12,
+            "name": "?{source}?/DB2/TELDDL01.sql"
+        },
+        {
+            "id": 17,
+            "name": "source-Database_SQLScript_com.castsoftware.sqlanalyzer"
+        },
+        {
+            "id": 20,
+            "name": "SQLScriptDatabase?source-Database.TELDB"
+        },
+        {
+            "id": 26,
+            "name": "SQLScriptSchema?source-Database.TELDB.TELDB"
+        },
+        {
+            "id": 31,
+            "name": "SQLScriptTable?source-Database.TELDB.TELDB.BILLS"
+        },
+        {
+            "id": 37,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.BILL_ID"
+        },
+        {
+            "id": 42,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.MSISDN"
+        },
+        {
+            "id": 47,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.ACCOUNT_NUM"
+        },
+        {
+            "id": 52,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.PERIOD_START"
+        },
+        {
+            "id": 57,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.PERIOD_END"
+        },
+        {
+            "id": 62,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.ISSUE_DATE"
+        },
+        {
+            "id": 67,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.DUE_DATE"
+        },
+        {
+            "id": 72,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.STATUS_CODE"
+        },
+        {
+            "id": 77,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.BASE_CHARGE"
+        },
+        {
+            "id": 82,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.VOICE_CHARGE"
+        },
+        {
+            "id": 87,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.DATA_CHARGE"
+        },
+        {
+            "id": 92,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.SMS_CHARGE"
+        },
+        {
+            "id": 97,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.ROAMING_CHARGE"
+        },
+        {
+            "id": 102,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.DISCOUNT_AMT"
+        },
+        {
+            "id": 107,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.TAX_AMOUNT"
+        },
+        {
+            "id": 112,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.TOTAL_AMOUNT"
+        },
+        {
+            "id": 117,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.AMOUNT_PAID"
+        },
+        {
+            "id": 122,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.AMOUNT_DUE"
+        },
+        {
+            "id": 127,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.CDR_COUNT"
+        },
+        {
+            "id": 132,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.BILLS.CREATED_TS"
+        },
+        {
+            "id": 137,
+            "name": "SQLScriptUniqueConstraint?source-Database.TELDB.TELDB.BILLS.BILLS_PK"
+        },
+        {
+            "id": 143,
+            "name": "SQLScriptForeignKey?source-Database.TELDB.TELDB.BILLS.BILLS_SUB_FK"
+        },
+        {
+            "id": 149,
+            "name": "SQLScriptTable?source-Database.TELDB.TELDB.RATE_PLANS"
+        },
+        {
+            "id": 155,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.PLAN_CODE"
+        },
+        {
+            "id": 160,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.PLAN_DESC"
+        },
+        {
+            "id": 165,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.MONTHLY_FEE"
+        },
+        {
+            "id": 170,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.VOICE_LOCAL_RATE"
+        },
+        {
+            "id": 175,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.VOICE_LD_RATE"
+        },
+        {
+            "id": 180,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.VOICE_INTL_RATE"
+        },
+        {
+            "id": 185,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.VOICE_INCL_MINS"
+        },
+        {
+            "id": 190,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.DATA_INCL_MB"
+        },
+        {
+            "id": 195,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.DATA_OVERAGE_RT"
+        },
+        {
+            "id": 200,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.SMS_INCLUDED"
+        },
+        {
+            "id": 205,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.DISCOUNT_PCT"
+        },
+        {
+            "id": 210,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.TAX_CODE"
+        },
+        {
+            "id": 215,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.EFFECTIVE_DATE"
+        },
+        {
+            "id": 220,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.RATE_PLANS.STATUS_CODE"
+        },
+        {
+            "id": 225,
+            "name": "SQLScriptUniqueConstraint?source-Database.TELDB.TELDB.RATE_PLANS.PLANS_PK"
+        },
+        {
+            "id": 231,
+            "name": "SQLScriptTable?source-Database.TELDB.TELDB.SUBSCRIBERS"
+        },
+        {
+            "id": 237,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.MSISDN"
+        },
+        {
+            "id": 242,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.ACCOUNT_NUM"
+        },
+        {
+            "id": 247,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.LAST_NAME"
+        },
+        {
+            "id": 252,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.FIRST_NAME"
+        },
+        {
+            "id": 257,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.PLAN_CODE"
+        },
+        {
+            "id": 262,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.STATUS_CODE"
+        },
+        {
+            "id": 267,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.ACTIVATION_DATE"
+        },
+        {
+            "id": 272,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.EXPIRY_DATE"
+        },
+        {
+            "id": 277,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.CREDIT_LIMIT"
+        },
+        {
+            "id": 282,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.CURRENT_BALANCE"
+        },
+        {
+            "id": 287,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.BILLING_DAY"
+        },
+        {
+            "id": 292,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.TAX_EXEMPT_FLAG"
+        },
+        {
+            "id": 297,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.DATA_ALLOWANCE"
+        },
+        {
+            "id": 302,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.DATA_USED"
+        },
+        {
+            "id": 307,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.VOICE_ALLOW"
+        },
+        {
+            "id": 312,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.VOICE_USED"
+        },
+        {
+            "id": 317,
+            "name": "SQLScriptTableColumn?source-Database.TELDB.TELDB.SUBSCRIBERS.LAST_UPDATED"
+        },
+        {
+            "id": 322,
+            "name": "SQLScriptUniqueConstraint?source-Database.TELDB.TELDB.SUBSCRIBERS.SUBS_PK"
+        },
+        {
+            "id": 328,
+            "name": "SQLScriptIndex?source-Database.TELDB.TELDB.XBILLS1"
+        },
+        {
+            "id": 334,
+            "name": "SQLScriptIndex?source-Database.TELDB.TELDB.XBILLS2"
+        },
+        {
+            "id": 340,
+            "name": "SQLScriptIndex?source-Database.TELDB.TELDB.XSUBS1"
+        },
+        {
+            "id": 346,
+            "name": "SQLScriptIndex?source-Database.TELDB.TELDB.XSUBS2"
+        }
+    ],
+    "guids": [
+        {
+            "id": 1,
+            "AipId": 0,
+            "guid": [
+                1
+            ]
+        },
+        {
+            "id": 3,
+            "AipId": 1,
+            "guid": [
+                3
+            ]
+        },
+        {
+            "id": 6,
+            "AipId": 2,
+            "guid": [
+                6
+            ]
+        },
+        {
+            "id": 7,
+            "AipId": 3,
+            "guid": [
+                7
+            ]
+        },
+        {
+            "id": 12,
+            "AipId": 4,
+            "guid": [
+                12
+            ]
+        },
+        {
+            "id": 17,
+            "AipId": 5,
+            "guid": [
+                17
+            ]
+        },
+        {
+            "id": 20,
+            "AipId": 6,
+            "guid": [
+                20
+            ]
+        },
+        {
+            "id": 26,
+            "AipId": 7,
+            "guid": [
+                26
+            ]
+        },
+        {
+            "id": 31,
+            "AipId": 8,
+            "guid": [
+                31
+            ]
+        },
+        {
+            "id": 37,
+            "AipId": 9,
+            "guid": [
+                37
+            ]
+        },
+        {
+            "id": 42,
+            "AipId": 10,
+            "guid": [
+                42
+            ]
+        },
+        {
+            "id": 47,
+            "AipId": 11,
+            "guid": [
+                47
+            ]
+        },
+        {
+            "id": 52,
+            "AipId": 12,
+            "guid": [
+                52
+            ]
+        },
+        {
+            "id": 57,
+            "AipId": 13,
+            "guid": [
+                57
+            ]
+        },
+        {
+            "id": 62,
+            "AipId": 14,
+            "guid": [
+                62
+            ]
+        },
+        {
+            "id": 67,
+            "AipId": 15,
+            "guid": [
+                67
+            ]
+        },
+        {
+            "id": 72,
+            "AipId": 16,
+            "guid": [
+                72
+            ]
+        },
+        {
+            "id": 77,
+            "AipId": 17,
+            "guid": [
+                77
+            ]
+        },
+        {
+            "id": 82,
+            "AipId": 18,
+            "guid": [
+                82
+            ]
+        },
+        {
+            "id": 87,
+            "AipId": 19,
+            "guid": [
+                87
+            ]
+        },
+        {
+            "id": 92,
+            "AipId": 20,
+            "guid": [
+                92
+            ]
+        },
+        {
+            "id": 97,
+            "AipId": 21,
+            "guid": [
+                97
+            ]
+        },
+        {
+            "id": 102,
+            "AipId": 22,
+            "guid": [
+                102
+            ]
+        },
+        {
+            "id": 107,
+            "AipId": 23,
+            "guid": [
+                107
+            ]
+        },
+        {
+            "id": 112,
+            "AipId": 24,
+            "guid": [
+                112
+            ]
+        },
+        {
+            "id": 117,
+            "AipId": 25,
+            "guid": [
+                117
+            ]
+        },
+        {
+            "id": 122,
+            "AipId": 26,
+            "guid": [
+                122
+            ]
+        },
+        {
+            "id": 127,
+            "AipId": 27,
+            "guid": [
+                127
+            ]
+        },
+        {
+            "id": 132,
+            "AipId": 28,
+            "guid": [
+                132
+            ]
+        },
+        {
+            "id": 137,
+            "AipId": 29,
+            "guid": [
+                137
+            ]
+        },
+        {
+            "id": 143,
+            "AipId": 30,
+            "guid": [
+                143
+            ]
+        },
+        {
+            "id": 149,
+            "AipId": 31,
+            "guid": [
+                149
+            ]
+        },
+        {
+            "id": 155,
+            "AipId": 32,
+            "guid": [
+                155
+            ]
+        },
+        {
+            "id": 160,
+            "AipId": 33,
+            "guid": [
+                160
+            ]
+        },
+        {
+            "id": 165,
+            "AipId": 34,
+            "guid": [
+                165
+            ]
+        },
+        {
+            "id": 170,
+            "AipId": 35,
+            "guid": [
+                170
+            ]
+        },
+        {
+            "id": 175,
+            "AipId": 36,
+            "guid": [
+                175
+            ]
+        },
+        {
+            "id": 180,
+            "AipId": 37,
+            "guid": [
+                180
+            ]
+        },
+        {
+            "id": 185,
+            "AipId": 38,
+            "guid": [
+                185
+            ]
+        },
+        {
+            "id": 190,
+            "AipId": 39,
+            "guid": [
+                190
+            ]
+        },
+        {
+            "id": 195,
+            "AipId": 40,
+            "guid": [
+                195
+            ]
+        },
+        {
+            "id": 200,
+            "AipId": 41,
+            "guid": [
+                200
+            ]
+        },
+        {
+            "id": 205,
+            "AipId": 42,
+            "guid": [
+                205
+            ]
+        },
+        {
+            "id": 210,
+            "AipId": 43,
+            "guid": [
+                210
+            ]
+        },
+        {
+            "id": 215,
+            "AipId": 44,
+            "guid": [
+                215
+            ]
+        },
+        {
+            "id": 220,
+            "AipId": 45,
+            "guid": [
+                220
+            ]
+        },
+        {
+            "id": 225,
+            "AipId": 46,
+            "guid": [
+                225
+            ]
+        },
+        {
+            "id": 231,
+            "AipId": 47,
+            "guid": [
+                231
+            ]
+        },
+        {
+            "id": 237,
+            "AipId": 48,
+            "guid": [
+                237
+            ]
+        },
+        {
+            "id": 242,
+            "AipId": 49,
+            "guid": [
+                242
+            ]
+        },
+        {
+            "id": 247,
+            "AipId": 50,
+            "guid": [
+                247
+            ]
+        },
+        {
+            "id": 252,
+            "AipId": 51,
+            "guid": [
+                252
+            ]
+        },
+        {
+            "id": 257,
+            "AipId": 52,
+            "guid": [
+                257
+            ]
+        },
+        {
+            "id": 262,
+            "AipId": 53,
+            "guid": [
+                262
+            ]
+        },
+        {
+            "id": 267,
+            "AipId": 54,
+            "guid": [
+                267
+            ]
+        },
+        {
+            "id": 272,
+            "AipId": 55,
+            "guid": [
+                272
+            ]
+        },
+        {
+            "id": 277,
+            "AipId": 56,
+            "guid": [
+                277
+            ]
+        },
+        {
+            "id": 282,
+            "AipId": 57,
+            "guid": [
+                282
+            ]
+        },
+        {
+            "id": 287,
+            "AipId": 58,
+            "guid": [
+                287
+            ]
+        },
+        {
+            "id": 292,
+            "AipId": 59,
+            "guid": [
+                292
+            ]
+        },
+        {
+            "id": 297,
+            "AipId": 60,
+            "guid": [
+                297
+            ]
+        },
+        {
+            "id": 302,
+            "AipId": 61,
+            "guid": [
+                302
+            ]
+        },
+        {
+            "id": 307,
+            "AipId": 62,
+            "guid": [
+                307
+            ]
+        },
+        {
+            "id": 312,
+            "AipId": 63,
+            "guid": [
+                312
+            ]
+        },
+        {
+            "id": 317,
+            "AipId": 64,
+            "guid": [
+                317
+            ]
+        },
+        {
+            "id": 322,
+            "AipId": 65,
+            "guid": [
+                322
+            ]
+        },
+        {
+            "id": 328,
+            "AipId": 66,
+            "guid": [
+                328
+            ]
+        },
+        {
+            "id": 334,
+            "AipId": 67,
+            "guid": [
+                334
+            ]
+        },
+        {
+            "id": 340,
+            "AipId": 68,
+            "guid": [
+                340
+            ]
+        },
+        {
+            "id": 346,
+            "AipId": 69,
+            "guid": [
+                346
+            ]
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+2026-06-16 12:49:35.122 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:35.123 - Current Configuration:
+2026-06-16 12:49:35.124 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:49:35.124 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:49:35.125 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:49:35.125 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:49:35.126 - LSA Relative Folder: <none>
+2026-06-16 12:49:35.126 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:49:35.127 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:49:35.127 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:49:35.128 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:35.128 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:35.129 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:49:35.129 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:49:35.130 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:35.131 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:35.131 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:49:35.132 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:49:35.132 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:49:35.133 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:49:35.133 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:49:35.134 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:35.134 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:35.134 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:49:35.135 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:35.136 - [START] Compute Quality Rules
+2026-06-16 12:49:36.164 - Loading MetaModel from cache.
+2026-06-16 12:49:37.210 - [START] load object, links and properties
+2026-06-16 12:49:37.247 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:37.261 -   Total loaded: 
+2026-06-16 12:49:37.262 -     371 objects
+2026-06-16 12:49:37.262 -     516 links
+2026-06-16 12:49:37.263 -     992 properties
+2026-06-16 12:49:37.265 - [END] [Duration=54ms] load object, links and properties
+2026-06-16 12:49:37.265 - [START] Process Quality Rules
+2026-06-16 12:49:37.266 -   -> processing quality rule: Avoid large Sections - too many Lines of Code
+2026-06-16 12:49:37.267 -   -> processing quality rule: Avoid large Programs - too many Sections
+2026-06-16 12:49:37.269 -   -> processing quality rule: Avoid Sections with a very low comment/code ratio (COBOL)
+2026-06-16 12:49:37.270 -   -> processing quality rule: Avoid Programs with a very low comment/code ratio (COBOL)
+2026-06-16 12:49:37.271 -   -> processing quality rule: Avoid undocumented Programs (COBOL)
+2026-06-16 12:49:37.272 -   -> processing quality rule: Avoid Programs with lines of more than 80 characters
+2026-06-16 12:49:37.273 -   -> processing quality rule: Avoid Artifacts with high Commented-out Code Lines Code Lines ratio
+2026-06-16 12:49:37.275 -   -> processing quality rule: Avoid method invocation in a loop termination expression
+2026-06-16 12:49:37.277 -   -> processing quality rule: Avoid large Paragraphs - too many Lines of Code
+2026-06-16 12:49:37.278 -   -> processing quality rule: Avoid SELECT all queries
+2026-06-16 12:49:37.279 -   -> processing quality rule: Avoid artifacts having recursive calls
+2026-06-16 12:49:37.279 -   -> processing quality rule: Avoid using SQL queries inside a loop
+2026-06-16 12:49:37.280 -   -> processing quality rule: Prefer UNION ALL to UNION
+2026-06-16 12:49:37.280 -   -> processing quality rule: Avoid Artifacts with High Cyclomatic Complexity
+2026-06-16 12:49:37.281 -   -> processing quality rule: Avoid Artifacts with High Depth of Code
+2026-06-16 12:49:37.281 -   -> processing quality rule: Avoid Artifacts with High Essential Complexity
+2026-06-16 12:49:37.282 -   -> processing quality rule: Avoid Artifacts with High Integration Complexity
+2026-06-16 12:49:37.283 -   -> processing quality rule: Avoid Artifacts with High Fan-In
+2026-06-16 12:49:37.283 -   -> processing quality rule: Avoid Artifacts with High Fan-Out
+2026-06-16 12:49:37.284 -   -> processing quality rule: Avoid Artifacts with Group By
+2026-06-16 12:49:37.284 -   -> processing quality rule: Avoid Artifacts with SQL statement including subqueries
+2026-06-16 12:49:37.285 -   -> processing quality rule: Avoid Artifacts with a Complex SELECT Clause
+2026-06-16 12:49:37.285 -   -> processing quality rule: Avoid Artifacts with queries on more than 4 Tables
+2026-06-16 12:49:37.286 -   -> processing quality rule: Avoid Artifacts with High RAW SQL Complexity
+2026-06-16 12:49:37.286 -   -> processing quality rule: Avoid large Artifacts - too many Lines of Code
+2026-06-16 12:49:37.293 - [END] [Duration=27ms] Process Quality Rules
+2026-06-16 12:49:37.294 - [END] [Duration=2157ms] Compute Quality Rules

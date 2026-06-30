@@ -1,0 +1,106 @@
+      *================================================================*
+      * PROGRAM:  TELEXT01                                             *
+      * PURPOSE:  SUBSCRIBER EXTRACT - READS SUBSCRIBER VSAM BY ALT   *
+      *           KEY (ACCOUNT_NUM) AND PRODUCES BILLING EXTRACT FILE  *
+      * COMPLEXITY: VSAM ALTERNATE INDEX PATH ACCESS (TELSUBFN.AIX)   *
+      *================================================================*
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. TELEXT01.
+       AUTHOR. MAINFRAME-BILLING-TEAM.
+       DATE-WRITTEN. 2003-04-01.
+
+       ENVIRONMENT DIVISION.
+       INPUT-OUTPUT SECTION.
+       FILE-CONTROL.
+      *    ACCESS VIA PATH (ALTERNATE INDEX BY ACCOUNT_NUM)           *
+           SELECT SUBSCRIBER-ALT-FILE
+               ASSIGN TO TELSUBPTH
+               ORGANIZATION IS INDEXED
+               ACCESS MODE IS SEQUENTIAL
+               RECORD KEY IS SUB-ACCOUNT-NUM OF WS-SUB-REC
+               FILE STATUS IS WS-SUB-STATUS.
+           SELECT EXTRACT-OUTPUT-FILE
+               ASSIGN TO EXTOUTPT
+               ORGANIZATION IS SEQUENTIAL
+               FILE STATUS IS WS-EXT-STATUS.
+
+       DATA DIVISION.
+       FILE SECTION.
+       FD  SUBSCRIBER-ALT-FILE
+           RECORD CONTAINS 250 CHARACTERS.
+       01  SUB-VSAM-REC                PIC X(250).
+
+       FD  EXTRACT-OUTPUT-FILE
+           RECORD CONTAINS 150 CHARACTERS.
+       01  EXTRACT-OUTPUT-REC          PIC X(150).
+
+       WORKING-STORAGE SECTION.
+           COPY ERRCODES.
+           COPY SUBRECRD.
+
+       01  WS-SUB-STATUS               PIC X(2).
+       01  WS-EXT-STATUS               PIC X(2).
+       01  WS-EOF-FLAG                 PIC X VALUE 'N'.
+           88  WS-EOF                  VALUE 'Y'.
+       01  WS-RECORDS-READ             PIC 9(9) COMP.
+       01  WS-RECORDS-WRITTEN          PIC 9(9) COMP.
+       01  WS-SUB-REC.
+           COPY SUBRECRD.
+
+       01  WS-EXTRACT-REC.
+           05  EX-ACCOUNT-NUM          PIC X(10).
+           05  EX-MSISDN               PIC X(15).
+           05  EX-PLAN-CODE            PIC X(8).
+           05  EX-BILLING-DAY          PIC 9(2).
+           05  EX-STATUS               PIC X(2).
+           05  EX-CURRENT-BALANCE      PIC S9(7)V99 COMP-3.
+           05  EX-CREDIT-LIMIT         PIC S9(7)V99 COMP-3.
+           05  EX-ACTIVATION-DATE      PIC 9(8).
+           05  FILLER                  PIC X(88).
+
+       PROCEDURE DIVISION.
+       MAIN-CONTROL.
+           PERFORM INITIALIZE-PROGRAM
+           PERFORM PROCESS-SUBSCRIBERS UNTIL WS-EOF
+           PERFORM TERMINATE-PROGRAM
+           STOP RUN.
+
+       INITIALIZE-PROGRAM.
+           MOVE 'N'  TO WS-EOF-FLAG
+           MOVE ZERO TO WS-RECORDS-READ WS-RECORDS-WRITTEN
+           OPEN INPUT  SUBSCRIBER-ALT-FILE
+           OPEN OUTPUT EXTRACT-OUTPUT-FILE.
+
+       PROCESS-SUBSCRIBERS.
+           READ SUBSCRIBER-ALT-FILE INTO WS-SUB-REC
+           IF WS-SUB-STATUS = '10'
+               SET WS-EOF TO TRUE
+           ELSE IF WS-SUB-STATUS = '00'
+               ADD 1 TO WS-RECORDS-READ
+               IF SUB-ACTIVE OF WS-SUB-REC
+                   PERFORM BUILD-EXTRACT-RECORD
+                   PERFORM WRITE-EXTRACT-RECORD
+               END-IF
+           ELSE
+               DISPLAY 'TELEXT01: READ ERR ' WS-SUB-STATUS
+           END-IF.
+
+       BUILD-EXTRACT-RECORD.
+           INITIALIZE WS-EXTRACT-REC
+           MOVE SUB-ACCOUNT-NUM     OF WS-SUB-REC TO EX-ACCOUNT-NUM
+           MOVE SUB-MSISDN          OF WS-SUB-REC TO EX-MSISDN
+           MOVE SUB-PLAN-CODE       OF WS-SUB-REC TO EX-PLAN-CODE
+           MOVE SUB-BILLING-DAY     OF WS-SUB-REC TO EX-BILLING-DAY
+           MOVE SUB-STATUS-CODE     OF WS-SUB-REC TO EX-STATUS
+           MOVE SUB-CURRENT-BALANCE OF WS-SUB-REC TO EX-CURRENT-BALANCE
+           MOVE SUB-CREDIT-LIMIT    OF WS-SUB-REC TO EX-CREDIT-LIMIT
+           MOVE SUB-ACTIVATION-DATE OF WS-SUB-REC TO EX-ACTIVATION-DATE.
+
+       WRITE-EXTRACT-RECORD.
+           WRITE EXTRACT-OUTPUT-REC FROM WS-EXTRACT-REC
+           ADD 1 TO WS-RECORDS-WRITTEN.
+
+       TERMINATE-PROGRAM.
+           CLOSE SUBSCRIBER-ALT-FILE EXTRACT-OUTPUT-FILE
+           DISPLAY 'TELEXT01: READ='    WS-RECORDS-READ
+           DISPLAY 'TELEXT01: WRITTEN=' WS-RECORDS-WRITTEN.

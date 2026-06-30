@@ -1,0 +1,16 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: telco-api-gateway
+telco:
+  subscriber-service-url: ${SUBSCRIBER_SERVICE_URL:http://localhost:8081}
+  cdr-service-url: ${CDR_SERVICE_URL:http://localhost:8082}
+  rating-service-url: ${RATING_SERVICE_URL:http://localhost:8083}
+  billing-service-url: ${BILLING_SERVICE_URL:http://localhost:8084}
+  payment-service-url: ${PAYMENT_SERVICE_URL:http://localhost:8085}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

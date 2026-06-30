@@ -1,0 +1,260 @@
+2026-06-16 12:49:56.563 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:56.564 - Current Configuration:
+2026-06-16 12:49:56.564 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:49:56.566 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:49:56.567 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:49:56.570 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:49:56.572 - LSA Relative Folder: com.castsoftware.wbslinker.1.7.51/
+2026-06-16 12:49:56.577 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:49:56.580 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:49:56.583 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:49:56.584 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:56.585 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:56.586 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:49:56.589 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:49:56.590 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:56.595 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:56.596 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:49:56.599 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:49:56.600 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:49:56.601 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:49:56.603 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:49:56.604 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:56.605 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:56.607 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:49:56.611 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:58.286 - Loading MetaModel from cache.
+2026-06-16 12:49:58.286 -     -> MetaModel cached file: '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/MetaModelStore.json'.
+2026-06-16 12:49:58.628 - [START] load python
+2026-06-16 12:49:58.658 - [END] load python
+2026-06-16 12:49:58.659 - [START] register callback
+2026-06-16 12:49:58.919 - [END] register callback
+2026-06-16 12:49:58.919 - ----------------------------------------------------------
+2026-06-16 12:49:58.920 - [START] end_application of module activemq_linking of class ExtensionApplication
+2026-06-16 12:49:58.956 - [START] load object, links and properties
+2026-06-16 12:49:58.967 -   -> loading objects from file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:58.971 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:58.985 -   -> loading objects from file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:59.001 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:59.013 -   Total loaded: 
+2026-06-16 12:49:59.014 -     441 objects
+2026-06-16 12:49:59.014 -     535 links
+2026-06-16 12:49:59.014 -     4126 properties
+2026-06-16 12:49:59.015 - [END] [Duration=53ms] load object, links and properties
+2026-06-16 12:49:59.018 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:59.019 - [END] end_application of module activemq_linking of class ExtensionApplication
+2026-06-16 12:49:59.019 - ----------------------------------------------------------
+2026-06-16 12:49:59.020 - [START] end_application of module aws_linking of class ExtensionApplication
+2026-06-16 12:49:59.045 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,029 	INFO	MODULMSG ; Body	Linking lambdas
+ 2026-06-16 12:49:59,031 	INFO	MODULMSG ; Body	No call to lambdas : nothing to do
+ 2026-06-16 12:49:59,031 	INFO	MODULMSG ; Body	Linking SQS senders to receivers
+ 2026-06-16 12:49:59,032 	INFO	MODULMSG ; Body	Linking S3 to lambdas
+ 2026-06-16 12:49:59,032 	INFO	MODULMSG ; Body	There are 0 lambdas having an S3 event out of 0 lambdas.
+ 2026-06-16 12:49:59,033 	INFO	MODULMSG ; Body	
+ 2026-06-16 12:49:59,034 	INFO	MODULMSG ; Body	Linking SNS publishers to subscribers
+ 2026-06-16 12:49:59,035 	INFO	MODULMSG ; Body	Linking Kinesis producers to consumers
+ 2026-06-16 12:49:59,036 	INFO	MODULMSG ; Body	Linking Firehose producers to stream deliveries
+
+2026-06-16 12:49:59.046 - [END] end_application of module aws_linking of class ExtensionApplication
+2026-06-16 12:49:59.046 - ----------------------------------------------------------
+2026-06-16 12:49:59.047 - [START] end_application of module azure_linking of class ExtensionApplication
+2026-06-16 12:49:59.061 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,052 	INFO	MODULMSG ; Body	Linking event hub publishers to receivers
+ 2026-06-16 12:49:59,054 	INFO	MODULMSG ; Body	Linking SNS publishers to receivers
+ 2026-06-16 12:49:59,054 	INFO	MODULMSG ; Body	Linking Azure Functions
+ 2026-06-16 12:49:59,055 	INFO	MODULMSG ; Body	No call to Azure functions : nothing to do
+ 2026-06-16 12:49:59,055 	INFO	MODULMSG ; Body	Linking Azure WebJobs
+ 2026-06-16 12:49:59,056 	INFO	MODULMSG ; Body	No call to Azure webjobs : nothing to do
+ 2026-06-16 12:49:59,056 	INFO	MODULMSG ; Body	Linking Azure signalR
+
+2026-06-16 12:49:59.061 - [END] end_application of module azure_linking of class ExtensionApplication
+2026-06-16 12:49:59.062 - ----------------------------------------------------------
+2026-06-16 12:49:59.063 - [START] end_application of module bean_linking of class ExtensionApplication
+2026-06-16 12:49:59.707 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,704 	INFO	MODULMSG ; Body	Linking EL expressions
+ 2026-06-16 12:49:59,705 	INFO	MODULMSG ; Body	No EL expressions : nothing to do
+
+2026-06-16 12:49:59.708 - [END] end_application of module bean_linking of class ExtensionApplication
+2026-06-16 12:49:59.709 - ----------------------------------------------------------
+2026-06-16 12:49:59.710 - [START] end_application of module c_cpp_function_linking of class LinkToCCppFunctions
+2026-06-16 12:49:59.717 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,713 	INFO	MODULMSG ; Body	Linking calls to C/C++ Functions
+ 2026-06-16 12:49:59,714 	INFO	MODULMSG ; Body	No call to C/C++ function : nothing to do
+
+2026-06-16 12:49:59.718 - [END] end_application of module c_cpp_function_linking of class LinkToCCppFunctions
+2026-06-16 12:49:59.718 - ----------------------------------------------------------
+2026-06-16 12:49:59.719 - [START] end_application of module cics_linking of class ExtensionApplication
+2026-06-16 12:49:59.727 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,722 	INFO	MODULMSG ; Body	Linking CICS commands
+ 2026-06-16 12:49:59,723 	INFO	MODULMSG ; Body	No CICS TD Queue elements: skipping TD Queue linking
+ 2026-06-16 12:49:59,723 	INFO	MODULMSG ; Body	No CICS Dataset elements: skipping Dataset linking
+ 2026-06-16 12:49:59,723 	INFO	MODULMSG ; Body	No CICS Transaction elements: skipping Transaction linking
+
+2026-06-16 12:49:59.728 - [END] end_application of module cics_linking of class ExtensionApplication
+2026-06-16 12:49:59.728 - ----------------------------------------------------------
+2026-06-16 12:49:59.729 - [START] end_application of module dwr_linking of class ExtensionApplication
+2026-06-16 12:49:59.738 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,732 	INFO	MODULMSG ; Body	[end_application] Starting DWR Linking
+ 2026-06-16 12:49:59,734 	INFO	MODULMSG ; Body	0 new callLinks from DWR framework
+ 2026-06-16 12:49:59,734 	INFO	MODULMSG ; Body	[end_application] DWR Linking Done
+
+2026-06-16 12:49:59.738 - [END] end_application of module dwr_linking of class ExtensionApplication
+2026-06-16 12:49:59.739 - ----------------------------------------------------------
+2026-06-16 12:49:59.739 - [START] end_application of module gcp_linking of class ExtensionApplication
+2026-06-16 12:49:59.750 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,745 	INFO	MODULMSG ; Body	Linking PubSub Publishers to Receivers
+
+2026-06-16 12:49:59.752 - [END] end_application of module gcp_linking of class ExtensionApplication
+2026-06-16 12:49:59.753 - ----------------------------------------------------------
+2026-06-16 12:49:59.753 - [START] end_application of module generic_rpc_linking of class ExtensionApplication
+2026-06-16 12:49:59.790 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,772 	INFO	MODULMSG ; Body	Linking generic RPC
+ 2026-06-16 12:49:59,778 	INFO	MODULMSG ; Body	No call using generic RPC : nothing to do
+
+2026-06-16 12:49:59.796 - [END] end_application of module generic_rpc_linking of class ExtensionApplication
+2026-06-16 12:49:59.798 - ----------------------------------------------------------
+2026-06-16 12:49:59.799 - [START] end_application of module grpc_linking of class ExtensionApplication
+2026-06-16 12:49:59.825 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,809 	INFO	MODULMSG ; Body	Linking grpcs
+ 2026-06-16 12:49:59,815 	INFO	MODULMSG ; Body	No call using gRPC : nothing to do
+
+2026-06-16 12:49:59.828 - [END] end_application of module grpc_linking of class ExtensionApplication
+2026-06-16 12:49:59.834 - ----------------------------------------------------------
+2026-06-16 12:49:59.835 - [START] end_application of module ibmmq_linking of class ExtensionApplication
+2026-06-16 12:49:59.852 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:59.853 - [END] end_application of module ibmmq_linking of class ExtensionApplication
+2026-06-16 12:49:59.854 - ----------------------------------------------------------
+2026-06-16 12:49:59.855 - [START] end_application of module ims_linking of class ExtensionApplication
+2026-06-16 12:49:59.882 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,868 	INFO	MODULMSG ; Body	Linking IMS commands
+ 2026-06-16 12:49:59,877 	INFO	MODULMSG ; Body	No IMS ProgramControlBlock elements: skipping PCB linking
+ 2026-06-16 12:49:59,877 	INFO	MODULMSG ; Body	No IMS Transaction elements: skipping Transaction linking
+
+2026-06-16 12:49:59.883 - [END] end_application of module ims_linking of class ExtensionApplication
+2026-06-16 12:49:59.884 - ----------------------------------------------------------
+2026-06-16 12:49:59.885 - [START] end_application of module java_main_linking of class ExtensionApplication
+2026-06-16 12:49:59.909 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,897 	INFO	MODULMSG ; Body	Linking calls to java programs
+ 2026-06-16 12:49:59,903 	INFO	MODULMSG ; Body	No call to java programs : nothing to do
+
+2026-06-16 12:49:59.914 - [END] end_application of module java_main_linking of class ExtensionApplication
+2026-06-16 12:49:59.916 - ----------------------------------------------------------
+2026-06-16 12:49:59.917 - [START] end_application of module java_method_linking of class ExtensionApplication
+2026-06-16 12:49:59.947 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,935 	INFO	MODULMSG ; Body	Linking calls to Java Methods
+ 2026-06-16 12:49:59,937 	INFO	MODULMSG ; Body	No call to Java Method : nothing to do
+
+2026-06-16 12:49:59.947 - [END] end_application of module java_method_linking of class ExtensionApplication
+2026-06-16 12:49:59.948 - ----------------------------------------------------------
+2026-06-16 12:49:59.949 - [START] end_application of module mainframe_linking of class ExtensionApplication
+2026-06-16 12:49:59.979 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:59,957 	INFO	MODULMSG ; Body	Linking Cobol file link to RPG Physical/Logical/Display File
+
+2026-06-16 12:49:59.979 - [END] end_application of module mainframe_linking of class ExtensionApplication
+2026-06-16 12:49:59.980 - ----------------------------------------------------------
+2026-06-16 12:49:59.982 - [START] end_application of module msmq_linking of class ExtensionApplication
+2026-06-16 12:50:00.019 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:50:00.021 - [END] end_application of module msmq_linking of class ExtensionApplication
+2026-06-16 12:50:00.022 - ----------------------------------------------------------
+2026-06-16 12:50:00.023 - [START] end_application of module object_linking of class ExtensionApplication
+2026-06-16 12:50:00.074 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:50:00.089 - [END] end_application of module object_linking of class ExtensionApplication
+2026-06-16 12:50:00.091 - ----------------------------------------------------------
+2026-06-16 12:50:00.094 - [START] end_application of module program_linking of class LinkToProgram
+2026-06-16 12:50:00.188 - [WARNING] problem in python script
+2026-06-16 12:50:00.227 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:50:00,146 	INFO	MODULMSG ; Body	Linking calls to programs
+ 2026-06-16 12:50:00,170 	INFO	MODULMSG ; Body	Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/cast/application/carlapplevel.py", line 104, in runAppLevelExtension
+    clsObject.end_application(application)
+  File "/home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/program_linking.py", line 77, in end_application
+    programs[program.get_name().lower()].append(Program(program.get_name(),
+  File "/home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/program_linking.py", line 34, in __init__
+    self.language_name = language.get_name().lower()
+AttributeError: 'str' object has no attribute 'get_name'
+
+
+2026-06-16 12:50:00.228 - [END] end_application of module program_linking of class LinkToProgram
+2026-06-16 12:50:00.231 - ----------------------------------------------------------
+2026-06-16 12:50:00.243 - [START] end_application of module rabbitmq_full_linking of class ExtensionApplication
+2026-06-16 12:50:00.271 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:50:00,264 	INFO	MODULMSG ; Body	Nothing to link... NO publisher_calls
+
+2026-06-16 12:50:00.272 - [END] end_application of module rabbitmq_full_linking of class ExtensionApplication
+2026-06-16 12:50:00.273 - ----------------------------------------------------------
+2026-06-16 12:50:00.274 - [START] end_application of module rabbitmq_linking of class ExtensionApplication
+2026-06-16 12:50:00.285 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:50:00.286 - [END] end_application of module rabbitmq_linking of class ExtensionApplication
+2026-06-16 12:50:00.287 - ----------------------------------------------------------
+2026-06-16 12:50:00.288 - [START] end_application of module razor_linking of class ExtensionApplication
+2026-06-16 12:50:00.302 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:50:00,296 	INFO	MODULMSG ; Body	Linking razor services
+
+2026-06-16 12:50:00.302 - [END] end_application of module razor_linking of class ExtensionApplication
+2026-06-16 12:50:00.303 - ----------------------------------------------------------
+2026-06-16 12:50:00.304 - [START] end_application of module rest_linking of class RestLinker
+2026-06-16 12:50:00.333 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:50:00,315 	INFO	MODULMSG ; Body	Linking REST calls
+ 2026-06-16 12:50:00,316 	INFO	MODULMSG ; Body	Loading REST operations
+ 2026-06-16 12:50:00,317 	INFO	MODULMSG ; Body	No REST operations : nothing to do
+ 2026-06-16 12:50:00,317 	INFO	MODULMSG ; Body	0 REST operations loaded
+ 2026-06-16 12:50:00,318 	INFO	MODULMSG ; Body	Scanning REST calls
+ 2026-06-16 12:50:00,319 	INFO	MODULMSG ; Body	No REST calls : nothing to do
+ 2026-06-16 12:50:00,321 	INFO	MODULMSG ; Body	0 violations found
+ 2026-06-16 12:50:00,321 	INFO	MODULMSG ; Body	Deleting unused operations
+
+2026-06-16 12:50:00.334 - [END] end_application of module rest_linking of class RestLinker
+2026-06-16 12:50:00.334 - ----------------------------------------------------------
+2026-06-16 12:50:00.336 - [START] end_application of module soap_linking of class ExtensionApplication
+2026-06-16 12:50:00.349 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:50:00,342 	INFO	MODULMSG ; Body	Linking SOAP services
+
+2026-06-16 12:50:00.349 - [END] end_application of module soap_linking of class ExtensionApplication
+2026-06-16 12:50:00.350 - ----------------------------------------------------------
+2026-06-16 12:50:00.351 - [START] end_application of module sql_file_script_linking of class ExtensionApplication
+2026-06-16 12:50:00.362 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:50:00,356 	INFO	MODULMSG ; Body	Starting Sql file script Linking
+ 2026-06-16 12:50:00,357 	INFO	MODULMSG ; Body	Starting query #1 Collecting Objects CAST_CallTo_Sql_File_Query
+ 2026-06-16 12:50:00,357 	INFO	MODULMSG ; Body	Query #1 Initialized
+ 2026-06-16 12:50:00,358 	INFO	MODULMSG ; Body	Query #1 consumed once
+ 2026-06-16 12:50:00,358 	INFO	MODULMSG ; Body	Sql file script Linking Done
+
+2026-06-16 12:50:00.363 - [END] end_application of module sql_file_script_linking of class ExtensionApplication
+2026-06-16 12:50:00.363 - ----------------------------------------------------------
+2026-06-16 12:50:00.363 - [START] end_application of module sql_linking of class ExtensionApplication
+2026-06-16 12:50:00.375 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:50:00,370 	INFO	MODULMSG ; Body	Start linking CRUD to SQL
+ 2026-06-16 12:50:00,372 	INFO	MODULMSG ; Body	No CRUD operation : nothing to do
+
+2026-06-16 12:50:00.376 - [END] end_application of module sql_linking of class ExtensionApplication

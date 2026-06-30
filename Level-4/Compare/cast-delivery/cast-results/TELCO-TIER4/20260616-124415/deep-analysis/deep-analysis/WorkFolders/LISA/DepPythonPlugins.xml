@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Plugins>
+  <MasterPlugin>
+    <Plugin fullname="com.castsoftware.html5.2.3.20-funcrel" name="com.castsoftware.html5" version="2.3.20-funcrel">
+      <Module name="analyser" />
+    </Plugin>
+    <Plugin fullname="com.castsoftware.jee.2.0.17-funcrel" name="com.castsoftware.jee" version="2.0.17-funcrel" />
+    <Plugin fullname="com.castsoftware.mainframe.2.2.9-funcrel" name="com.castsoftware.mainframe" version="2.2.9-funcrel" />
+    <Plugin fullname="com.castsoftware.sqlanalyzer.3.8.0-funcrel" name="com.castsoftware.sqlanalyzer" version="3.8.0-funcrel">
+      <Module name="analyser" />
+    </Plugin>
+  </MasterPlugin>
+  <SecondPlugin>
+    <Plugin fullname="com.castsoftware.html5.2.3.20-funcrel" name="com.castsoftware.html5" version="2.3.20-funcrel">
+      <Parent name="com.castsoftware.jee">
+        <Module name="analyser_jee" />
+      </Parent>
+      <Parent name="com.castsoftware.typescript">
+        <Module name="analyser" />
+      </Parent>
+    </Plugin>
+    <Plugin fullname="com.castsoftware.java.internal.grep.1.0.1-funcrel" name="com.castsoftware.java.internal.grep" version="1.0.1-funcrel">
+      <Parent name="com.castsoftware.jee">
+        <Module name="main" />
+      </Parent>
+    </Plugin>
+    <Plugin fullname="com.castsoftware.jeerules.2.1.6-funcrel" name="com.castsoftware.jeerules" version="2.1.6-funcrel">
+      <Parent name="com.castsoftware.html5">
+        <Module name="jsp_analyzer" />
+      </Parent>
+      <Parent name="com.castsoftware.jee">
+        <Module name="jee_analyzer" />
+      </Parent>
+    </Plugin>
+    <Plugin fullname="com.castsoftware.mainframe.missingtable.1.0.4-funcrel" name="com.castsoftware.mainframe.missingtable" version="1.0.4-funcrel">
+      <Parent name="com.castsoftware.sqlanalyzer">
+        <Module name="missing_objects" />
+      </Parent>
+    </Plugin>
+    <Plugin fullname="com.castsoftware.sqlanalyzer.3.8.0-funcrel" name="com.castsoftware.sqlanalyzer" version="3.8.0-funcrel">
+      <Parent name="com.castsoftware.dotnet">
+        <Module name="analyser" />
+      </Parent>
+      <Parent name="com.castsoftware.jee">
+        <Module name="analyser" />
+      </Parent>
+      <Parent name="com.castsoftware.sap">
+        <Module name="sap_sqlscript_analyzer" />
+      </Parent>
+    </Plugin>
+    <Plugin fullname="com.castsoftware.wbslinker.1.7.51" name="com.castsoftware.wbslinker" version="1.7.51">
+      <Parent name="com.castsoftware.dotnet">
+        <Module name="dotnet_exe" />
+      </Parent>
+      <Parent name="com.castsoftware.jee">
+        <Module name="servlets_services" />
+      </Parent>
+    </Plugin>
+  </SecondPlugin>
+  <NoMasterNoSecond>
+    <Plugin name="com.castsoftware.automaticlinksvalidator.1.0.19-funcrel" />
+    <Plugin name="com.castsoftware.datacolumnaccess.2.2.4-funcrel" />
+    <Plugin name="com.castsoftware.highlight2mri.1.1.3-funcrel" />
+    <Plugin name="com.castsoftware.java.config.tcc.1.3.1-funcrel" />
+    <Plugin name="com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel" />
+    <Plugin name="com.castsoftware.perl.runtime.1.1.2" />
+    <Plugin name="com.castsoftware.qualitystandards.20260615.0.0-funcrel" />
+    <Plugin name="com.castsoftware.securityanalyzer.1.2.0-funcrel" />
+  </NoMasterNoSecond>
+</Plugins>

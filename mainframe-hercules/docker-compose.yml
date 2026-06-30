@@ -1,0 +1,28 @@
+# Hercules + MVS TK5 (MVS 3.8j) — one active project at a time.
+# Start via: ./scripts/mfherc.sh start <project>
+name: mainframe-hercules
+
+services:
+  mvs:
+    image: ${MFHERC_MVS_IMAGE}
+    container_name: mainframe-hercules
+    stdin_open: true
+    tty: true
+    cap_add:
+      - SYS_NICE
+    ports:
+      - "${MFHERC_PORT_3270}:3270"
+      - "${MFHERC_PORT_HTTP}:8038"
+      - "${MFHERC_PORT_MVSHTTP}:8080"
+      - "${MFHERC_PORT_JESRDR:-3505}:3505"
+    volumes:
+      - ./data/tk5/dasd:/dasd
+      - ./data/tk5/log:/log
+      - ./data/tk5/printers:/app/mvs/prt
+      - ./data/tk5/punchcards:/app/mvs/pch
+      - ./data/tk5/config:/conf
+      - ./data/tk5/doc:/doc
+      - ${MFHERC_PROJECT_MOUNT}:/project:ro
+    environment:
+      MFHERC_PROJECT: ${MFHERC_PROJECT}
+    restart: unless-stopped

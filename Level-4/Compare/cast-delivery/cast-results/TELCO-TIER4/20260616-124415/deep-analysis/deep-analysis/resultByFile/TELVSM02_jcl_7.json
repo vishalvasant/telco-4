@@ -1,0 +1,25 @@
+{
+    "file": "/home/carl/extras/source/VSAM/TELVSM02.jcl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 528,
+                    "violator": 211,
+                    "violatorAipId": 1387,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

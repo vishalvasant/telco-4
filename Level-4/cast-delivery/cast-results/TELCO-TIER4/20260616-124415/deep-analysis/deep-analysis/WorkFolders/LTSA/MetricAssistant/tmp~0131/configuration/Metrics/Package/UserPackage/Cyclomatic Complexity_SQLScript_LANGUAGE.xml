@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<METRIC PACKAGE_NAME="Cyclomatic Complexity_SQLScript_LANGUAGE">
+  <ACTION_LIST>
+    <ACTION NAME="MATCH">
+      <INTERNAL_UID>1E981836-A530-4185-BA82-56E92E784545</INTERNAL_UID>
+    </ACTION>
+    <ACTION NAME="PERSISTENCE">
+      <INTERNAL_UID>1AE3873E-AE59-4813-8914-18CF33125148</INTERNAL_UID>
+    </ACTION>
+  </ACTION_LIST>
+  <CATEGORY_LIST>
+    <CATEGORY NAME="Category_Cyclomatic Complexity_SQLScript_LANGUAGE">
+      <PROPERTY NAME="VALUE" TYPE="integer"/>
+      <PROPERTY NAME="PTY_Cyclomatic Complexity_SQLScript_LANGUAGE" TYPE="regexp_pattern">
+        <LANGUAGE>SQLScript-LANGUAGE</LANGUAGE>
+        <INIT>1</INIT>
+        <SEARCH_IN_CODE>Yes</SEARCH_IN_CODE>
+        <SEARCH_IN_COMMENT>No</SEARCH_IN_COMMENT>
+        <SEARCH_IN_STRING>No</SEARCH_IN_STRING>
+        <SEARCH_IN_EMBEDDEDSQL>No</SEARCH_IN_EMBEDDEDSQL>
+        <SEARCH_CASE_SENSITIVE>No</SEARCH_CASE_SENSITIVE>
+        <REGEXP><![CDATA[ElseIf\b]]></REGEXP>
+        <REGEXP><![CDATA[Else\b[ \r\n\t]+If\b]]></REGEXP>
+        <REGEXP><![CDATA[ElsIf\b]]></REGEXP>
+        <REGEXP><![CDATA[EndIf\b]]></REGEXP>
+        <REGEXP><![CDATA[EndLoop\b]]></REGEXP>
+        <REGEXP><![CDATA[EndWhile\b]]></REGEXP>
+        <REGEXP><![CDATA[EndRepeat\b]]></REGEXP>
+        <REGEXP>EndFor</REGEXP>
+        <REGEXP><![CDATA[End\b[ \r\n\t]+If\b]]></REGEXP>
+        <REGEXP><![CDATA[End\b[ \r\n\t]+Loop\b]]></REGEXP>
+        <REGEXP><![CDATA[End\b[ \r\n\t]+While\b]]></REGEXP>
+        <REGEXP><![CDATA[End\b[ \r\n\t]+Repeat\b]]></REGEXP>
+        <REGEXP><![CDATA[End\b[ \r\n\t]+For\b]]></REGEXP>
+        <REGEXP><![CDATA[When\b]]></REGEXP>
+        <REGEXP><![CDATA[Catch\b]]></REGEXP>
+        <REGEXP><![CDATA[Try\b]]></REGEXP>
+        <REGEXP><![CDATA[Exception\b]]></REGEXP>
+        <REGEXP><![CDATA[Continue\b]]></REGEXP>
+        <REGEXP><![CDATA[Iterate\b]]></REGEXP>
+        <REGEXP><![CDATA[Return\b]]></REGEXP>
+        <REGEXP><![CDATA[Case\b]]></REGEXP>
+      </PROPERTY>
+      <ADD_ACTION NAME="MATCH">
+        <MATCH>PTY_Cyclomatic Complexity_SQLScript_LANGUAGE</MATCH>
+        <LANGUAGE_UA>OBJECT.LANGUAGE_UA</LANGUAGE_UA>
+        <SOURCE_CODE>OBJECT.SOURCECODE</SOURCE_CODE>
+        <VALUE_OUTPUT>VALUE</VALUE_OUTPUT>
+      </ADD_ACTION>
+      <ADD_ACTION NAME="PERSISTENCE">
+        <SAVE>VALUE</SAVE>
+        <NAME>Cyclomatic Complexity</NAME>
+      </ADD_ACTION>
+    </CATEGORY>
+  </CATEGORY_LIST>
+</METRIC>

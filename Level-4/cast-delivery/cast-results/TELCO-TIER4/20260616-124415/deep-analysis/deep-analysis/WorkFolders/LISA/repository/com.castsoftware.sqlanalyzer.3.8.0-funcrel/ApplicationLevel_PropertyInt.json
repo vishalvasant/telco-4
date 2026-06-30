@@ -1,0 +1,30 @@
+{
+    "PropertyList": [
+        {
+            "ObjectId": 1537,
+            "Values": [
+                {
+                    "id": 1101021,
+                    "value": 1
+                },
+                {
+                    "id": 1101055,
+                    "value": 1
+                },
+                {
+                    "id": 1101097,
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "ObjectId": 1570,
+            "Values": [
+                {
+                    "id": 137287,
+                    "value": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+//TELMTH01 JOB (ACCT),'MONTH END LAB TK5',CLASS=A,MSGCLASS=X,
+//             NOTIFY=HERC01
+//* TK5 LAB — Playbook step 10 (maps to JCL/TELMTH01.jcl month-end close)
+//STEP010  EXEC PGM=IEFBR14
+//SYSOUT   DD SYSOUT=*

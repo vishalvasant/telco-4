@@ -1,0 +1,394 @@
+{
+    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid Procedure Paragraphs that contains no statements",
+            "ViolationId": 5080,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 261,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 157,
+                            "colStart": 7,
+                            "lineEnd": 162,
+                            "colEnd": 20
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Paragraphs",
+            "ViolationId": 5116,
+            "ViolationsCount": 5,
+            "Violations": [
+                {
+                    "ID": 274,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 189,
+                            "colStart": 8,
+                            "lineEnd": 197,
+                            "colEnd": 19
+                        }
+                    ]
+                },
+                {
+                    "ID": 275,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 181,
+                            "colStart": 8,
+                            "lineEnd": 187,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 276,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 108,
+                            "colStart": 8,
+                            "lineEnd": 120,
+                            "colEnd": 19
+                        }
+                    ]
+                },
+                {
+                    "ID": 277,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 86,
+                            "colStart": 8,
+                            "lineEnd": 106,
+                            "colEnd": 71
+                        }
+                    ]
+                },
+                {
+                    "ID": 278,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 80,
+                            "colStart": 8,
+                            "lineEnd": 84,
+                            "colEnd": 21
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid using GOTO statement",
+            "ViolationId": 5144,
+            "ViolationsCount": 3,
+            "Violations": [
+                {
+                    "ID": 41,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 152,
+                            "colStart": 16,
+                            "lineEnd": 152,
+                            "colEnd": 33
+                        }
+                    ]
+                },
+                {
+                    "ID": 42,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 146,
+                            "colStart": 16,
+                            "lineEnd": 146,
+                            "colEnd": 33
+                        }
+                    ]
+                },
+                {
+                    "ID": 43,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 136,
+                            "colStart": 16,
+                            "lineEnd": 136,
+                            "colEnd": 33
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 561,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid GOTO jumps out of PERFORM range",
+            "ViolationId": 7274,
+            "ViolationsCount": 6,
+            "Violations": [
+                {
+                    "ID": 1,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 115,
+                            "colStart": 16,
+                            "lineEnd": 115,
+                            "colEnd": 43
+                        }
+                    ]
+                },
+                {
+                    "ID": 2,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 152,
+                            "colStart": 16,
+                            "lineEnd": 152,
+                            "colEnd": 33
+                        }
+                    ]
+                },
+                {
+                    "ID": 4,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 146,
+                            "colStart": 16,
+                            "lineEnd": 146,
+                            "colEnd": 33
+                        }
+                    ]
+                },
+                {
+                    "ID": 6,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 136,
+                            "colStart": 16,
+                            "lineEnd": 136,
+                            "colEnd": 33
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "IF statements must be closed by END-IF",
+            "ViolationId": 7304,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 121,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 110,
+                            "colStart": 12,
+                            "lineEnd": 120,
+                            "colEnd": 18
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid executing multiple OPEN statements",
+            "ViolationId": 7644,
+            "ViolationsCount": 3,
+            "Violations": [
+                {
+                    "ID": 50,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 95,
+                            "colStart": 12,
+                            "lineEnd": 95,
+                            "colEnd": 38
+                        }
+                    ]
+                },
+                {
+                    "ID": 51,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 94,
+                            "colStart": 12,
+                            "lineEnd": 94,
+                            "colEnd": 39
+                        }
+                    ]
+                },
+                {
+                    "ID": 52,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 93,
+                            "colStart": 12,
+                            "lineEnd": 93,
+                            "colEnd": 38
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+            "ViolationId": 7756,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 103,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 109,
+                            "colStart": 12,
+                            "lineEnd": 109,
+                            "colEnd": 48
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Artifacts with High Essential Complexity",
+            "ViolationId": 7772,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 565,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid using STRING without overflow check",
+            "ViolationId": 8470,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 450,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 182,
+                            "colStart": 12,
+                            "lineEnd": 186,
+                            "colEnd": 34
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+            "ViolationId": 8478,
+            "ViolationsCount": 4,
+            "Violations": [
+                {
+                    "ID": 468,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 118,
+                            "colStart": 16,
+                            "lineEnd": 118,
+                            "colEnd": 43
+                        }
+                    ]
+                },
+                {
+                    "ID": 469,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 82,
+                            "colStart": 12,
+                            "lineEnd": 82,
+                            "colEnd": 60
+                        }
+                    ]
+                },
+                {
+                    "ID": 470,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 113,
+                            "colStart": 16,
+                            "lineEnd": 113,
+                            "colEnd": 53
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

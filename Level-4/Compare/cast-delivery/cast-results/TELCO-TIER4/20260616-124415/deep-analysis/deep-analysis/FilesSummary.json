@@ -1,0 +1,5454 @@
+[
+    {
+        "id": 51,
+        "filepath": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+        "filename": "TELAGG01.cbl",
+        "href": "resultByFile/TELAGG01_cbl_51.json",
+        "number of violations": 53,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 11
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7766,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 11
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7766,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 11
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7766,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 12
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 12
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 11
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7766,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 12
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 11
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7766,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 12
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 135,
+        "number of comment line": 11,
+        "number of heading comment line": 9,
+        "cyclomatic": 25,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 50,
+        "filepath": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+        "filename": "TELBIL01.cbl",
+        "href": "resultByFile/TELBIL01_cbl_50.json",
+        "number of violations": 27,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7778,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7778,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7778,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8472,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7778,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 8472,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8472,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66032,
+                "qualityRules": [
+                    {
+                        "ruleId": 7778,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 174,
+        "number of comment line": 6,
+        "number of heading comment line": 11,
+        "cyclomatic": 12,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 49,
+        "filepath": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+        "filename": "TELCDR01.cbl",
+        "href": "resultByFile/TELCDR01_cbl_49.json",
+        "number of violations": 27,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5080,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7274,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7772,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5080,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7274,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7772,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7274,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7772,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5080,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7274,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7772,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 5080,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7274,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7772,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 151,
+        "number of comment line": 12,
+        "number of heading comment line": 10,
+        "cyclomatic": 18,
+        "Essential complexity": 9,
+        "Integration complexity": 1
+    },
+    {
+        "id": 48,
+        "filepath": "/home/carl/extras/source/BATCH/TELDEAD1.cbl",
+        "filename": "TELDEAD1.cbl",
+        "href": "resultByFile/TELDEAD1_cbl_48.json",
+        "number of violations": 22,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 100,
+        "number of comment line": 6,
+        "number of heading comment line": 10,
+        "cyclomatic": 12,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 47,
+        "filepath": "/home/carl/extras/source/BATCH/TELDEAD2.cbl",
+        "filename": "TELDEAD2.cbl",
+        "href": "resultByFile/TELDEAD2_cbl_47.json",
+        "number of violations": 22,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 111,
+        "number of comment line": "nop",
+        "number of heading comment line": 10,
+        "cyclomatic": 10,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 46,
+        "filepath": "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+        "filename": "TELDEAD3.cbl",
+        "href": "resultByFile/TELDEAD3_cbl_46.json",
+        "number of violations": 30,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 6
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8140,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8142,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 6
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8140,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8142,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 6
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8140,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8142,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 6
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 107,
+        "number of comment line": 5,
+        "number of heading comment line": 9,
+        "cyclomatic": 9,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 45,
+        "filepath": "/home/carl/extras/source/BATCH/TELDISP01.cbl",
+        "filename": "TELDISP01.cbl",
+        "href": "resultByFile/TELDISP01_cbl_45.json",
+        "number of violations": 21,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 126,
+        "number of comment line": "nop",
+        "number of heading comment line": 12,
+        "cyclomatic": 8,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 44,
+        "filepath": "/home/carl/extras/source/BATCH/TELDSC01.cbl",
+        "filename": "TELDSC01.cbl",
+        "href": "resultByFile/TELDSC01_cbl_44.json",
+        "number of violations": 8,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8146,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8146,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8146,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8146,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 60,
+        "number of comment line": 9,
+        "number of heading comment line": 12,
+        "cyclomatic": 6,
+        "Essential complexity": 1,
+        "Integration complexity": 3
+    },
+    {
+        "id": 43,
+        "filepath": "/home/carl/extras/source/BATCH/TELEXT01.cbl",
+        "filename": "TELEXT01.cbl",
+        "href": "resultByFile/TELEXT01_cbl_43.json",
+        "number of violations": 19,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 87,
+        "number of comment line": 1,
+        "number of heading comment line": 4,
+        "cyclomatic": 5,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 42,
+        "filepath": "/home/carl/extras/source/BATCH/TELGDG01.cbl",
+        "filename": "TELGDG01.cbl",
+        "href": "resultByFile/TELGDG01_cbl_42.json",
+        "number of violations": 29,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 10
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 10
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 10
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 10
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 88,
+        "number of comment line": 1,
+        "number of heading comment line": 4,
+        "cyclomatic": 9,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 41,
+        "filepath": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+        "filename": "TELJUL01.cbl",
+        "href": "resultByFile/TELJUL01_cbl_41.json",
+        "number of violations": 28,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 12
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 12
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 12
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 8140,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8142,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 12
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8140,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8142,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 5092,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 12
+                    },
+                    {
+                        "ruleId": 8140,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8142,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 80,
+        "number of comment line": 2,
+        "number of heading comment line": 9,
+        "cyclomatic": 8,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 40,
+        "filepath": "/home/carl/extras/source/BATCH/TELMTH01.cbl",
+        "filename": "TELMTH01.cbl",
+        "href": "resultByFile/TELMTH01_cbl_40.json",
+        "number of violations": 13,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8146,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8146,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8146,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8146,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 61,
+        "number of comment line": "nop",
+        "number of heading comment line": 4,
+        "cyclomatic": 2,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 39,
+        "filepath": "/home/carl/extras/source/BATCH/TELPAY01.cbl",
+        "filename": "TELPAY01.cbl",
+        "href": "resultByFile/TELPAY01_cbl_39.json",
+        "number of violations": 22,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 133,
+        "number of comment line": "nop",
+        "number of heading comment line": 10,
+        "cyclomatic": 7,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 38,
+        "filepath": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+        "filename": "TELRAT01.cbl",
+        "href": "resultByFile/TELRAT01_cbl_38.json",
+        "number of violations": 36,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5062,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7290,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5062,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7290,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 5062,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7290,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 9
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 9
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5062,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7290,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 9
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 5062,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7290,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7304,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7366,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 9
+                    },
+                    {
+                        "ruleId": 7644,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7756,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8478,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 160,
+        "number of comment line": 7,
+        "number of heading comment line": 13,
+        "cyclomatic": 11,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 37,
+        "filepath": "/home/carl/extras/source/BATCH/TELTAX01.cbl",
+        "filename": "TELTAX01.cbl",
+        "href": "resultByFile/TELTAX01_cbl_37.json",
+        "number of violations": 7,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 59,
+        "number of comment line": "nop",
+        "number of heading comment line": 4,
+        "cyclomatic": 4,
+        "Essential complexity": 1,
+        "Integration complexity": 1
+    },
+    {
+        "id": 32,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/BILLREC.cpy",
+        "filename": "BILLREC.cpy",
+        "href": "resultByFile/BILLREC_cpy_32.json",
+        "number of violations": 4,
+        "violations": [
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    }
+                ]
+            }
+        ],
+        "loc": 43,
+        "number of comment line": 3,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 31,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy",
+        "filename": "CDRRECRD.cpy",
+        "href": "resultByFile/CDRRECRD_cpy_31.json",
+        "number of violations": 7,
+        "violations": [
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 5
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 5
+                    }
+                ]
+            }
+        ],
+        "loc": 58,
+        "number of comment line": 4,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 30,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/COMMAREA.cpy",
+        "filename": "COMMAREA.cpy",
+        "href": "resultByFile/COMMAREA_cpy_30.json",
+        "number of violations": 10,
+        "violations": [
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 8
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 8
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 8
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    }
+                ]
+            }
+        ],
+        "loc": 48,
+        "number of comment line": 5,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 29,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy",
+        "filename": "DCLBILLS.cpy",
+        "href": "resultByFile/DCLBILLS_cpy_29.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 35,
+        "number of comment line": 2,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 28,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/DCLSUBS.cpy",
+        "filename": "DCLSUBS.cpy",
+        "href": "resultByFile/DCLSUBS_cpy_28.json",
+        "number of violations": 7,
+        "violations": [
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 7
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 7
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 7
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 7
+                    }
+                ]
+            }
+        ],
+        "loc": 41,
+        "number of comment line": 10,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 27,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/ERRCODES.cpy",
+        "filename": "ERRCODES.cpy",
+        "href": "resultByFile/ERRCODES_cpy_27.json",
+        "number of violations": 2,
+        "violations": [
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    }
+                ]
+            }
+        ],
+        "loc": 26,
+        "number of comment line": 3,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 26,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/PLANREC.cpy",
+        "filename": "PLANREC.cpy",
+        "href": "resultByFile/PLANREC_cpy_26.json",
+        "number of violations": 4,
+        "violations": [
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 4
+                    }
+                ]
+            }
+        ],
+        "loc": 30,
+        "number of comment line": 3,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 25,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy",
+        "filename": "SUBRECRD.cpy",
+        "href": "resultByFile/SUBRECRD_cpy_25.json",
+        "number of violations": 7,
+        "violations": [
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 7
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 7
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 7
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 7
+                    }
+                ]
+            }
+        ],
+        "loc": 44,
+        "number of comment line": 4,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 24,
+        "filepath": "/home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy",
+        "filename": "WRKSTORE.cpy",
+        "href": "resultByFile/WRKSTORE_cpy_24.json",
+        "number of violations": 10,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7696,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 8
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 8
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 8
+                    },
+                    {
+                        "ruleId": 7696,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 8
+                    },
+                    {
+                        "ruleId": 7696,
+                        "violationCount": 2
+                    }
+                ]
+            }
+        ],
+        "loc": 32,
+        "number of comment line": 7,
+        "number of heading comment line": "nop",
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 23,
+        "filepath": "/home/carl/extras/source/DB2/TELBND01.jcl",
+        "filename": "TELBND01.jcl",
+        "href": "resultByFile/TELBND01_jcl_23.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 61,
+        "number of comment line": 16,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 52,
+        "filepath": "/home/carl/extras/source/DB2/TELDDL01.sql",
+        "filename": "TELDDL01.sql",
+        "href": "resultByFile/TELDDL01_sql_52.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 1101090,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 1101090,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 1101090,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 150,
+        "number of comment line": 0,
+        "number of heading comment line": 24,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 22,
+        "filepath": "/home/carl/extras/source/JCL/PROCS/TELBILPR.jcl",
+        "filename": "TELBILPR.jcl",
+        "href": "resultByFile/TELBILPR_jcl_22.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 12,
+        "number of comment line": 12,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 21,
+        "filepath": "/home/carl/extras/source/JCL/PROCS/TELRATPR.jcl",
+        "filename": "TELRATPR.jcl",
+        "href": "resultByFile/TELRATPR_jcl_21.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 14,
+        "number of comment line": 10,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 20,
+        "filepath": "/home/carl/extras/source/JCL/TELBIL01.jcl",
+        "filename": "TELBIL01.jcl",
+        "href": "resultByFile/TELBIL01_jcl_20.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 33,
+        "number of comment line": 15,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 19,
+        "filepath": "/home/carl/extras/source/JCL/TELCICS.jcl",
+        "filename": "TELCICS.jcl",
+        "href": "resultByFile/TELCICS_jcl_19.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 61,
+        "number of comment line": 6,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 18,
+        "filepath": "/home/carl/extras/source/JCL/TELDAY01.jcl",
+        "filename": "TELDAY01.jcl",
+        "href": "resultByFile/TELDAY01_jcl_18.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 56,
+        "number of comment line": 28,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 17,
+        "filepath": "/home/carl/extras/source/JCL/TELDISP01.jcl",
+        "filename": "TELDISP01.jcl",
+        "href": "resultByFile/TELDISP01_jcl_17.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 14,
+        "number of comment line": 8,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 16,
+        "filepath": "/home/carl/extras/source/JCL/TELGDG01.jcl",
+        "filename": "TELGDG01.jcl",
+        "href": "resultByFile/TELGDG01_jcl_16.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 22,
+        "number of comment line": 8,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 15,
+        "filepath": "/home/carl/extras/source/JCL/TELHLASM.jcl",
+        "filename": "TELHLASM.jcl",
+        "href": "resultByFile/TELHLASM_jcl_15.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 21,
+        "number of comment line": 5,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 14,
+        "filepath": "/home/carl/extras/source/JCL/TELMTH01.jcl",
+        "filename": "TELMTH01.jcl",
+        "href": "resultByFile/TELMTH01_jcl_14.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 53,
+        "number of comment line": 34,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 13,
+        "filepath": "/home/carl/extras/source/JCL/TELPAY01.jcl",
+        "filename": "TELPAY01.jcl",
+        "href": "resultByFile/TELPAY01_jcl_13.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 24,
+        "number of comment line": 10,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 12,
+        "filepath": "/home/carl/extras/source/JCL/TELRACF.jcl",
+        "filename": "TELRACF.jcl",
+        "href": "resultByFile/TELRACF_jcl_12.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 38,
+        "number of comment line": 5,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 11,
+        "filepath": "/home/carl/extras/source/JCL/TELRAT01.jcl",
+        "filename": "TELRAT01.jcl",
+        "href": "resultByFile/TELRAT01_jcl_11.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 31,
+        "number of comment line": 22,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 10,
+        "filepath": "/home/carl/extras/source/JCL/TELRST01.jcl",
+        "filename": "TELRST01.jcl",
+        "href": "resultByFile/TELRST01_jcl_10.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 17,
+        "number of comment line": 9,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 9,
+        "filepath": "/home/carl/extras/source/JCL/TELSRT01.jcl",
+        "filename": "TELSRT01.jcl",
+        "href": "resultByFile/TELSRT01_jcl_9.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 20,
+        "number of comment line": 5,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 3,
+        "filepath": "/home/carl/extras/source/ONLINE/BMS/TELBMS01.bms",
+        "filename": "TELBMS01.bms",
+        "href": "nop",
+        "loc": 88,
+        "number of comment line": 48,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 2,
+        "filepath": "/home/carl/extras/source/ONLINE/BMS/TELBMS02.bms",
+        "filename": "TELBMS02.bms",
+        "href": "nop",
+        "loc": 85,
+        "number of comment line": 46,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 1,
+        "filepath": "/home/carl/extras/source/ONLINE/BMS/TELBMS03.bms",
+        "filename": "TELBMS03.bms",
+        "href": "nop",
+        "loc": 79,
+        "number of comment line": 44,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 0,
+        "filepath": "/home/carl/extras/source/ONLINE/BMS/TELBMS04.bms",
+        "filename": "TELBMS04.bms",
+        "href": "nop",
+        "loc": 51,
+        "number of comment line": 28,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 36,
+        "filepath": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+        "filename": "TELCICS1.cbl",
+        "href": "resultByFile/TELCICS1_cbl_36.json",
+        "number of violations": 47,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 11
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 7
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 11
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 5
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 11
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7558,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 8470,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 175,
+        "number of comment line": "nop",
+        "number of heading comment line": 5,
+        "cyclomatic": 9,
+        "Essential complexity": 1,
+        "Integration complexity": 3
+    },
+    {
+        "id": 35,
+        "filepath": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+        "filename": "TELCICS2.cbl",
+        "href": "resultByFile/TELCICS2_cbl_35.json",
+        "number of violations": 39,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 15
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 15
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 6
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 15
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 15
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 7
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 146,
+        "number of comment line": "nop",
+        "number of heading comment line": 6,
+        "cyclomatic": 11,
+        "Essential complexity": 1,
+        "Integration complexity": 3
+    },
+    {
+        "id": 34,
+        "filepath": "/home/carl/extras/source/ONLINE/TELCICS3.cbl",
+        "filename": "TELCICS3.cbl",
+        "href": "resultByFile/TELCICS3_cbl_34.json",
+        "number of violations": 21,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7754,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 4
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 58,
+        "number of comment line": "nop",
+        "number of heading comment line": 4,
+        "cyclomatic": 3,
+        "Essential complexity": 1,
+        "Integration complexity": 2
+    },
+    {
+        "id": 33,
+        "filepath": "/home/carl/extras/source/ONLINE/TELCMEN.cbl",
+        "filename": "TELCMEN.cbl",
+        "href": "resultByFile/TELCMEN_cbl_33.json",
+        "number of violations": 23,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60012,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 3
+                    }
+                ]
+            },
+            {
+                "categoryId": 60013,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 8
+                    }
+                ]
+            },
+            {
+                "categoryId": 60014,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    }
+                ]
+            },
+            {
+                "categoryId": 60016,
+                "qualityRules": [
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 8
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 7548,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7688,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8034,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8144,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 8
+                    }
+                ]
+            },
+            {
+                "categoryId": 66031,
+                "qualityRules": [
+                    {
+                        "ruleId": 5068,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 7368,
+                        "violationCount": 2
+                    },
+                    {
+                        "ruleId": 8162,
+                        "violationCount": 8
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 5110,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5114,
+                        "violationCount": 1
+                    },
+                    {
+                        "ruleId": 5116,
+                        "violationCount": 3
+                    },
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 72,
+        "number of comment line": "nop",
+        "number of heading comment line": 4,
+        "cyclomatic": 6,
+        "Essential complexity": 1,
+        "Integration complexity": 5
+    },
+    {
+        "id": 8,
+        "filepath": "/home/carl/extras/source/VSAM/TELVSM01.jcl",
+        "filename": "TELVSM01.jcl",
+        "href": "resultByFile/TELVSM01_jcl_8.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 39,
+        "number of comment line": 6,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 7,
+        "filepath": "/home/carl/extras/source/VSAM/TELVSM02.jcl",
+        "filename": "TELVSM02.jcl",
+        "href": "resultByFile/TELVSM02_jcl_7.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 43,
+        "number of comment line": 7,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 6,
+        "filepath": "/home/carl/extras/source/VSAM/TELVSM03.jcl",
+        "filename": "TELVSM03.jcl",
+        "href": "resultByFile/TELVSM03_jcl_6.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 42,
+        "number of comment line": 4,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 5,
+        "filepath": "/home/carl/extras/source/VSAM/TELVSM04.jcl",
+        "filename": "TELVSM04.jcl",
+        "href": "resultByFile/TELVSM04_jcl_5.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 14,
+        "number of comment line": 6,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    },
+    {
+        "id": 4,
+        "filepath": "/home/carl/extras/source/VSAM/TELVSM05.jcl",
+        "filename": "TELVSM05.jcl",
+        "href": "resultByFile/TELVSM05_jcl_4.json",
+        "number of violations": 1,
+        "violations": [
+            {
+                "categoryId": 60011,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 60017,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            },
+            {
+                "categoryId": 66033,
+                "qualityRules": [
+                    {
+                        "ruleId": 7126,
+                        "violationCount": 1
+                    }
+                ]
+            }
+        ],
+        "loc": 22,
+        "number of comment line": 5,
+        "number of heading comment line": 0,
+        "cyclomatic": "nop",
+        "Essential complexity": "nop",
+        "Integration complexity": "nop"
+    }
+]

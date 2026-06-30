@@ -1,0 +1,346 @@
+2026-06-16 12:44:16,668 [INFO] - IMAGING-Service - Fetching info from server...
+2026-06-16 12:44:16,669 [INFO] - IMAGING-Service - Loading server info...
+2026-06-16 12:44:18,857 [INFO] - IMAGING-Service - Validating organisation license...
+2026-06-16 12:44:18,857 [INFO] - IMAGING-Service - Successfully validated license.
+2026-06-16 12:44:18,858 [INFO] - IMAGING-Service - Running IMAGING service...
+2026-06-16 12:44:18,865 [INFO] - IMAGING-Service - Running profiler...
+2026-06-16 12:44:18,866 [INFO] - IMAGING-Service - Running FASTSCAN service...
+2026-06-16 12:44:26,050 [INFO] - IMAGING-Service - CAST-Profiler v1.9.4
+2026-06-16 12:44:26,051 [INFO] - IMAGING-Service - [93mUserAlert: Skipping version check... [0m
+2026-06-16 12:44:26,052 [INFO] - IMAGING-Service - Collecting file list...
+2026-06-16 12:44:26,056 [INFO] - IMAGING-Service - 
+2026-06-16 12:44:26,057 [INFO] - IMAGING-Service - Collected 61 files in 0.03 s. (#internal = 61, #external = 0)
+2026-06-16 12:44:26,058 [INFO] - IMAGING-Service - Running Framework detection with 4 threads...
+2026-06-16 12:44:26,059 [INFO] - IMAGING-Service - 1 of 61 files have been scanned.
+2026-06-16 12:44:26,060 [INFO] - IMAGING-Service - 2 of 61 files have been scanned.
+2026-06-16 12:44:26,062 [INFO] - IMAGING-Service - 3 of 61 files have been scanned.
+2026-06-16 12:44:26,063 [INFO] - IMAGING-Service - 4 of 61 files have been scanned.
+2026-06-16 12:44:26,063 [INFO] - IMAGING-Service - 5 of 61 files have been scanned.
+2026-06-16 12:44:26,064 [INFO] - IMAGING-Service - 6 of 61 files have been scanned.
+2026-06-16 12:44:26,064 [INFO] - IMAGING-Service - 7 of 61 files have been scanned.
+2026-06-16 12:44:26,065 [INFO] - IMAGING-Service - 8 of 61 files have been scanned.
+2026-06-16 12:44:26,066 [INFO] - IMAGING-Service - 9 of 61 files have been scanned.
+2026-06-16 12:44:26,067 [INFO] - IMAGING-Service - 10 of 61 files have been scanned.
+2026-06-16 12:44:26,068 [INFO] - IMAGING-Service - 11 of 61 files have been scanned.
+2026-06-16 12:44:26,070 [INFO] - IMAGING-Service - 12 of 61 files have been scanned.
+2026-06-16 12:44:26,072 [INFO] - IMAGING-Service - 13 of 61 files have been scanned.
+2026-06-16 12:44:26,074 [INFO] - IMAGING-Service - 14 of 61 files have been scanned.
+2026-06-16 12:44:26,075 [INFO] - IMAGING-Service - 15 of 61 files have been scanned.
+2026-06-16 12:44:26,075 [INFO] - IMAGING-Service - 16 of 61 files have been scanned.
+2026-06-16 12:44:26,076 [INFO] - IMAGING-Service - 17 of 61 files have been scanned.
+2026-06-16 12:44:26,077 [INFO] - IMAGING-Service - 18 of 61 files have been scanned.
+2026-06-16 12:44:26,078 [INFO] - IMAGING-Service - 19 of 61 files have been scanned.
+2026-06-16 12:44:26,079 [INFO] - IMAGING-Service - 20 of 61 files have been scanned.
+2026-06-16 12:44:26,079 [INFO] - IMAGING-Service - 21 of 61 files have been scanned.
+2026-06-16 12:44:26,080 [INFO] - IMAGING-Service - 22 of 61 files have been scanned.
+2026-06-16 12:44:26,081 [INFO] - IMAGING-Service - 23 of 61 files have been scanned.
+2026-06-16 12:44:26,081 [INFO] - IMAGING-Service - 24 of 61 files have been scanned.
+2026-06-16 12:44:26,082 [INFO] - IMAGING-Service - 25 of 61 files have been scanned.
+2026-06-16 12:44:26,083 [INFO] - IMAGING-Service - 26 of 61 files have been scanned.
+2026-06-16 12:44:26,083 [INFO] - IMAGING-Service - 27 of 61 files have been scanned.
+2026-06-16 12:44:26,084 [INFO] - IMAGING-Service - 28 of 61 files have been scanned.
+2026-06-16 12:44:26,085 [INFO] - IMAGING-Service - 29 of 61 files have been scanned.
+2026-06-16 12:44:26,086 [INFO] - IMAGING-Service - 30 of 61 files have been scanned.
+2026-06-16 12:44:26,089 [INFO] - IMAGING-Service - 31 of 61 files have been scanned.
+2026-06-16 12:44:26,090 [INFO] - IMAGING-Service - 32 of 61 files have been scanned.
+2026-06-16 12:44:26,091 [INFO] - IMAGING-Service - 33 of 61 files have been scanned.
+2026-06-16 12:44:26,091 [INFO] - IMAGING-Service - 34 of 61 files have been scanned.
+2026-06-16 12:44:26,092 [INFO] - IMAGING-Service - 35 of 61 files have been scanned.
+2026-06-16 12:44:26,092 [INFO] - IMAGING-Service - 36 of 61 files have been scanned.
+2026-06-16 12:44:26,093 [INFO] - IMAGING-Service - 37 of 61 files have been scanned.
+2026-06-16 12:44:26,094 [INFO] - IMAGING-Service - 38 of 61 files have been scanned.
+2026-06-16 12:44:26,095 [INFO] - IMAGING-Service - 39 of 61 files have been scanned.
+2026-06-16 12:44:26,095 [INFO] - IMAGING-Service - 40 of 61 files have been scanned.
+2026-06-16 12:44:26,096 [INFO] - IMAGING-Service - 41 of 61 files have been scanned.
+2026-06-16 12:44:26,097 [INFO] - IMAGING-Service - 42 of 61 files have been scanned.
+2026-06-16 12:44:26,098 [INFO] - IMAGING-Service - 43 of 61 files have been scanned.
+2026-06-16 12:44:26,099 [INFO] - IMAGING-Service - 44 of 61 files have been scanned.
+2026-06-16 12:44:26,102 [INFO] - IMAGING-Service - 45 of 61 files have been scanned.
+2026-06-16 12:44:26,105 [INFO] - IMAGING-Service - 46 of 61 files have been scanned.
+2026-06-16 12:44:26,106 [INFO] - IMAGING-Service - 47 of 61 files have been scanned.
+2026-06-16 12:44:26,107 [INFO] - IMAGING-Service - 48 of 61 files have been scanned.
+2026-06-16 12:44:26,108 [INFO] - IMAGING-Service - 49 of 61 files have been scanned.
+2026-06-16 12:44:26,108 [INFO] - IMAGING-Service - 50 of 61 files have been scanned.
+2026-06-16 12:44:26,109 [INFO] - IMAGING-Service - 51 of 61 files have been scanned.
+2026-06-16 12:44:26,110 [INFO] - IMAGING-Service - 52 of 61 files have been scanned.
+2026-06-16 12:44:26,112 [INFO] - IMAGING-Service - 53 of 61 files have been scanned.
+2026-06-16 12:44:26,116 [INFO] - IMAGING-Service - 54 of 61 files have been scanned.
+2026-06-16 12:44:26,117 [INFO] - IMAGING-Service - 55 of 61 files have been scanned.
+2026-06-16 12:44:26,119 [INFO] - IMAGING-Service - 56 of 61 files have been scanned.
+2026-06-16 12:44:26,123 [INFO] - IMAGING-Service - 57 of 61 files have been scanned.
+2026-06-16 12:44:26,124 [INFO] - IMAGING-Service - 58 of 61 files have been scanned.
+2026-06-16 12:44:26,124 [INFO] - IMAGING-Service - 59 of 61 files have been scanned.
+2026-06-16 12:44:26,125 [INFO] - IMAGING-Service - 60 of 61 files have been scanned.
+2026-06-16 12:44:26,126 [INFO] - IMAGING-Service - 61 of 61 files have been scanned.
+2026-06-16 12:44:26,127 [INFO] - IMAGING-Service - Linking projects...
+2026-06-16 12:44:26,127 [INFO] - IMAGING-Service - Calculating front/back...
+2026-06-16 12:44:26,128 [INFO] - IMAGING-Service - Starting CAST Profiler...
+2026-06-16 12:44:26,129 [INFO] - IMAGING-Service - 
+2026-06-16 12:44:26,130 [INFO] - IMAGING-Service - Computed composition, alerts, and 4699 LoC in 0.32 seconds
+2026-06-16 12:44:26,130 [INFO] - IMAGING-Service - Reducing Imports...
+2026-06-16 12:44:26,131 [INFO] - IMAGING-Service - Total time taken: 0.97 seconds
+2026-06-16 12:44:26,132 [INFO] - IMAGING-Service - Time taken by CAST Profiler: 0.32 seconds (32.89 %)
+2026-06-16 12:44:26,132 [INFO] - IMAGING-Service - Successfully uploaded the result to the Server https://castimaging.io/profiler.
+2026-06-16 12:44:26,133 [INFO] - IMAGING-Service - Your results can be viewed here: https://castimaging.io/profiler/results?at=139ebfa2-dd3a-41e4-9966-b545246e0aa0
+2026-06-16 12:44:26,134 [INFO] - IMAGING-Service - CAST Profiler results are stored in /home/carl/extras/results/TELCO-TIER4/20260616-124415/fastscan/profiler-results.json
+2026-06-16 12:44:26,284 [INFO] - IMAGING-Service - Generating metadata...
+2026-06-16 12:44:26,301 [INFO] - IMAGING-Service - Successfully generated metadata.
+2026-06-16 12:44:26,313 [INFO] - IMAGING-Service - Collecting telemetry data
+2026-06-16 12:44:26,328 [INFO] - IMAGING-Service - Running determinator service...
+2026-06-16 12:44:26,393 [INFO] - IMAGING-Service - telemetry data succesfully collected.
+2026-06-16 12:44:26,396 [INFO] - IMAGING-Service - Uploading Telemetry info...
+2026-06-16 12:44:27,460 [INFO] - IMAGING-Service - Updating analysis status
+2026-06-16 12:44:27,460 [INFO] - IMAGING-Service - Updating status to profiling done.
+2026-06-16 12:44:27,540 [INFO] - IMAGING-Service - Uploaded Telemetry data
+2026-06-16 12:44:27,541 [INFO] - IMAGING-Service - Saving telemetry data...
+2026-06-16 12:44:27,544 [INFO] - IMAGING-Service - Successfully saved telemetry data...
+2026-06-16 12:44:28,180 [INFO] - IMAGING-Service - Updated status to profiling done.
+2026-06-16 12:44:28,181 [INFO] - IMAGING-Service - Updating app details after profiling done.
+2026-06-16 12:44:28,869 [INFO] - IMAGING-Service - Updated app details after profiling done.
+2026-06-16 12:44:28,874 [INFO] - IMAGING-Service - Successfully Updated analysis status
+2026-06-16 12:44:28,875 [INFO] - IMAGING-Service - Validating user-license
+2026-06-16 12:44:28,877 [INFO] - IMAGING-Service - Validated user-license
+2026-06-16 12:44:28,878 [INFO] - IMAGING-Service - Running determinator service...
+2026-06-16 12:44:29,935 [INFO] - IMAGING-Service - Running EXTEND service...
+2026-06-16 12:44:32,097 [INFO] - IMAGING-Service - Configuration Variable api-key set
+2026-06-16 12:44:34,241 [INFO] - IMAGING-Service - Configuration Variable extend-url set
+2026-06-16 12:44:34,317 [INFO] - IMAGING-Service - Following extensions will be downloaded.
+2026-06-16 12:44:34,318 [INFO] - IMAGING-Service - com.castsoftware.java.internal.grep, com.castsoftware.mainframe, com.castsoftware.sqlanalyzer, com.castsoftware.jee, com.castsoftware.mainframe.missingtable, com.castsoftware.qualitystandards, com.castsoftware.securityanalyzer, com.castsoftware.jeerules, com.castsoftware.automaticlinksvalidator, com.castsoftware.highlight2mri, com.castsoftware.datacolumnaccess, com.castsoftware.mainframe.sensitivedata, com.castsoftware.mainframe, com.castsoftware.sqlanalyzer, com.castsoftware.jee, com.castsoftware.mainframe.missingtable, com.castsoftware.qualitystandards, com.castsoftware.securityanalyzer, com.castsoftware.jeerules, com.castsoftware.automaticlinksvalidator, com.castsoftware.highlight2mri, com.castsoftware.datacolumnaccess, com.castsoftware.mainframe.sensitivedata
+2026-06-16 12:44:36,276 [INFO] - IMAGING-Service - All items cleared from active bundle.
+2026-06-16 12:45:16,893 [INFO] - IMAGING-Service - Added com.castsoftware.java.internal.grep Absolute Latest version to active bundle.
+2026-06-16 12:45:16,925 [INFO] - IMAGING-Service - Added com.castsoftware.mainframe Absolute Latest version to active bundle.
+2026-06-16 12:45:16,926 [INFO] - IMAGING-Service - Added com.castsoftware.internal.platform Absolute Latest version to active bundle.
+2026-06-16 12:45:16,927 [INFO] - IMAGING-Service - Added com.castsoftware.wbslinker Absolute Latest version to active bundle.
+2026-06-16 12:45:16,927 [INFO] - IMAGING-Service - Added com.castsoftware.sqlanalyzer Absolute Latest version to active bundle.
+2026-06-16 12:45:16,928 [INFO] - IMAGING-Service - Added com.castsoftware.jee Absolute Latest version to active bundle.
+2026-06-16 12:45:16,929 [INFO] - IMAGING-Service - Added com.castsoftware.java.config.tcc Absolute Latest version to active bundle.
+2026-06-16 12:45:16,930 [INFO] - IMAGING-Service - Added com.castsoftware.mainframe.missingtable Absolute Latest version to active bundle.
+2026-06-16 12:45:16,930 [INFO] - IMAGING-Service - Added com.castsoftware.qualitystandards Absolute Latest version to active bundle.
+2026-06-16 12:45:16,931 [INFO] - IMAGING-Service - Added com.castsoftware.securityanalyzer Absolute Latest version to active bundle.
+2026-06-16 12:45:16,932 [INFO] - IMAGING-Service - Added com.castsoftware.jeerules Absolute Latest version to active bundle.
+2026-06-16 12:45:16,932 [INFO] - IMAGING-Service - Added com.castsoftware.html5 Absolute Latest version to active bundle.
+2026-06-16 12:45:16,933 [INFO] - IMAGING-Service - Added com.castsoftware.automaticlinksvalidator Absolute Latest version to active bundle.
+2026-06-16 12:45:16,934 [INFO] - IMAGING-Service - Added com.castsoftware.highlight2mri Absolute Latest version to active bundle.
+2026-06-16 12:45:16,935 [INFO] - IMAGING-Service - Added com.castsoftware.perl.runtime Absolute Latest version to active bundle.
+2026-06-16 12:45:16,936 [INFO] - IMAGING-Service - Added com.castsoftware.datacolumnaccess Absolute Latest version to active bundle.
+2026-06-16 12:45:16,937 [INFO] - IMAGING-Service - Added com.castsoftware.mainframe.sensitivedata Absolute Latest version to active bundle.
+2026-06-16 12:45:18,712 [INFO] - IMAGING-Service - Resolving extension versions (this may take a few seconds).
+2026-06-16 12:45:56,554 [INFO] - IMAGING-Service - com.castsoftware.automaticlinksvalidator @ 1.0.19-funcrel
+2026-06-16 12:45:56,555 [INFO] - IMAGING-Service - com.castsoftware.datacolumnaccess @ 2.2.4-funcrel
+2026-06-16 12:45:56,557 [INFO] - IMAGING-Service - com.castsoftware.highlight2mri @ 1.1.3-funcrel
+2026-06-16 12:45:56,558 [INFO] - IMAGING-Service - com.castsoftware.html5 @ 2.3.20-funcrel
+2026-06-16 12:45:56,559 [INFO] - IMAGING-Service - com.castsoftware.internal.platform @ 0.9.35
+2026-06-16 12:45:56,561 [INFO] - IMAGING-Service - com.castsoftware.java.config.tcc @ 1.3.1-funcrel
+2026-06-16 12:45:56,562 [INFO] - IMAGING-Service - com.castsoftware.java.internal.grep @ 1.0.1-funcrel
+2026-06-16 12:45:56,563 [INFO] - IMAGING-Service - com.castsoftware.jee @ 2.0.17-funcrel
+2026-06-16 12:45:56,564 [INFO] - IMAGING-Service - com.castsoftware.jeerules @ 2.1.6-funcrel
+2026-06-16 12:45:56,566 [INFO] - IMAGING-Service - com.castsoftware.mainframe @ 2.2.9-funcrel
+2026-06-16 12:45:56,568 [INFO] - IMAGING-Service - com.castsoftware.mainframe.missingtable @ 1.0.4-funcrel
+2026-06-16 12:45:56,569 [INFO] - IMAGING-Service - com.castsoftware.mainframe.sensitivedata @ 1.0.0-funcrel
+2026-06-16 12:45:56,570 [INFO] - IMAGING-Service - com.castsoftware.perl.runtime @ 1.1.2
+2026-06-16 12:45:56,571 [INFO] - IMAGING-Service - com.castsoftware.qualitystandards @ 20260615.0.0-funcrel
+2026-06-16 12:45:56,572 [INFO] - IMAGING-Service - com.castsoftware.securityanalyzer @ 1.2.0-funcrel
+2026-06-16 12:45:56,574 [INFO] - IMAGING-Service - com.castsoftware.sqlanalyzer @ 3.8.0-funcrel
+2026-06-16 12:45:56,575 [INFO] - IMAGING-Service - com.castsoftware.wbslinker @ 1.7.51
+2026-06-16 12:46:08,024 [INFO] - IMAGING-Service - Downloading com.castsoftware.mainframe.missingtable 1.0.4-funcrel
+2026-06-16 12:46:09,642 [INFO] - IMAGING-Service - Installing com.castsoftware.mainframe.missingtable 1.0.4-funcrel
+2026-06-16 12:46:09,874 [INFO] - IMAGING-Service - com.castsoftware.mainframe.missingtable 1.0.4-funcrel Installed Successfully
+2026-06-16 12:46:11,177 [INFO] - IMAGING-Service - Downloading com.castsoftware.qualitystandards 20260615.0.0-funcrel
+2026-06-16 12:46:13,153 [INFO] - IMAGING-Service - Installing com.castsoftware.qualitystandards 20260615.0.0-funcrel
+2026-06-16 12:46:13,264 [INFO] - IMAGING-Service - com.castsoftware.qualitystandards 20260615.0.0-funcrel Installed Successfully
+2026-06-16 12:46:15,939 [INFO] - IMAGING-Service - Downloading com.castsoftware.html5 2.3.20-funcrel
+2026-06-16 12:46:17,590 [INFO] - IMAGING-Service - Installing com.castsoftware.html5 2.3.20-funcrel
+2026-06-16 12:46:19,544 [INFO] - IMAGING-Service - com.castsoftware.html5 2.3.20-funcrel Installed Successfully
+2026-06-16 12:46:21,458 [INFO] - IMAGING-Service - Downloading com.castsoftware.highlight2mri 1.1.3-funcrel
+2026-06-16 12:46:25,986 [INFO] - IMAGING-Service - Installing com.castsoftware.highlight2mri 1.1.3-funcrel
+2026-06-16 12:46:31,014 [INFO] - IMAGING-Service - com.castsoftware.highlight2mri 1.1.3-funcrel Installed Successfully
+2026-06-16 12:46:32,172 [INFO] - IMAGING-Service - Downloading com.castsoftware.perl.runtime 1.1.2
+2026-06-16 12:46:36,879 [INFO] - IMAGING-Service - Installing com.castsoftware.perl.runtime 1.1.2
+2026-06-16 12:46:49,447 [INFO] - IMAGING-Service - com.castsoftware.perl.runtime 1.1.2 Installed Successfully
+2026-06-16 12:46:50,959 [INFO] - IMAGING-Service - Creating Carl config...
+2026-06-16 12:46:50,964 [INFO] - IMAGING-Service - Storing info about external packages
+2026-06-16 12:46:50,968 [INFO] - IMAGING-Service - Running ANALYSIS service...
+2026-06-16 12:46:51,111 [INFO] - IMAGING-Service - 
+2026-06-16 12:46:51,113 [INFO] - IMAGING-Service - Carl Client (3.1.25-funcrel)
+2026-06-16 12:46:51,114 [INFO] - IMAGING-Service - 
+2026-06-16 12:46:51,223 [INFO] - IMAGING-Service - CAST-Carl Engine (3.1.25-funcrel)
+2026-06-16 12:46:51,224 [INFO] - IMAGING-Service - 
+2026-06-16 12:46:51,281 [INFO] - IMAGING-Service - ->Logging to file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl.log
+2026-06-16 12:46:51,284 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:00,921 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:00,922 [INFO] - IMAGING-Service - Starting the analysis...
+2026-06-16 12:47:04,154 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:04,155 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:47:04,155 [INFO] - IMAGING-Service - [START] Generating Execution plan
+2026-06-16 12:47:04,156 [INFO] - IMAGING-Service - Number of Carl Agents registered: 20
+2026-06-16 12:47:04,157 [INFO] - IMAGING-Service - Registered Analyzer:
+2026-06-16 12:47:04,157 [INFO] - IMAGING-Service - -> com.castsoftware.sqlanalyzer: -Agent 4-
+2026-06-16 12:47:04,158 [INFO] - IMAGING-Service - -> com.castsoftware.mainframe: -Agent 5-
+2026-06-16 12:47:04,159 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:04,167 [INFO] - IMAGING-Service - [END] Generating Execution plan
+2026-06-16 12:47:04,167 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:47:04,168 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:04,169 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:47:04,170 [INFO] - IMAGING-Service - [START]  -Agent 1-  ApplicationLevel_START_com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:47:04,171 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_START_com.castsoftware.perl.runtime.1.1.2.log
+2026-06-16 12:47:04,177 [INFO] - IMAGING-Service - [START]  -Agent 3-  ApplicationLevel_START_com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:47:04,178 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_START_com.castsoftware.highlight2mri.1.1.3-funcrel.log
+2026-06-16 12:47:04,185 [INFO] - IMAGING-Service - [START]  -Agent 2-  ApplicationLevel_START_com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:47:04,185 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_START_com.castsoftware.sqlanalyzer.3.8.0-funcrel.log
+2026-06-16 12:47:04,246 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:04,247 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:47:04,261 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:04,262 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:47:04,273 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:04,274 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:47:08,517 [INFO] - IMAGING-Service - [END]  -Agent 3-
+2026-06-16 12:47:08,518 [INFO] - IMAGING-Service - 
+2026-06-16 12:47:09,304 [INFO] - IMAGING-Service - [END]  -Agent 2-
+2026-06-16 12:47:09,305 [INFO] - IMAGING-Service - 
+2026-06-16 12:48:57,868 [INFO] - IMAGING-Service - [END]  -Agent 1-
+2026-06-16 12:48:57,869 [INFO] - IMAGING-Service - 
+2026-06-16 12:48:57,870 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:48:57,871 [INFO] - IMAGING-Service - [START]  -Agent 4-  com.castsoftware.sqlanalyzer for technology SQLScript
+2026-06-16 12:48:57,872 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForUA_SQLScript.castlog
+2026-06-16 12:49:09,089 [INFO] - IMAGING-Service - [END]  -Agent 4-
+2026-06-16 12:49:09,090 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:09,097 [INFO] - IMAGING-Service - [START]  -Agent 5-  com.castsoftware.mainframe for technology Mainframe
+2026-06-16 12:49:09,100 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForMainframe.castlog
+2026-06-16 12:49:24,925 [INFO] - IMAGING-Service - mainframecmd (c) CAST 2026
+2026-06-16 12:49:25,105 [INFO] - IMAGING-Service - [END]  -Agent 5-
+2026-06-16 12:49:25,106 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:25,107 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:25,109 [INFO] - IMAGING-Service - [START]  -Agent 6-  MetricsGenerator for technology SQLScript
+2026-06-16 12:49:25,110 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_MA_UA_SQLScript.log
+2026-06-16 12:49:25,114 [INFO] - IMAGING-Service - [START]  -Agent 7-  MetricsGenerator for technology Mainframe
+2026-06-16 12:49:25,114 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_MA_Mainframe.log
+2026-06-16 12:49:28,774 [INFO] - IMAGING-Service - [END]  -Agent 6-
+2026-06-16 12:49:28,775 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:29,816 [INFO] - IMAGING-Service - [END]  -Agent 7-
+2026-06-16 12:49:29,817 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:29,818 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:29,819 [INFO] - IMAGING-Service - [START]  -Agent 8-  ExternalLink for technology SQLScript
+2026-06-16 12:49:29,820 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForUA_SQLScript_ExternalLink.castlog
+2026-06-16 12:49:29,821 [INFO] - IMAGING-Service - [START]  -Agent 9-  ExternalLink for technology Mainframe
+2026-06-16 12:49:29,822 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForMainframe_ExternalLink.castlog
+2026-06-16 12:49:29,867 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:29,868 [INFO] - IMAGING-Service - External Link Engine
+2026-06-16 12:49:30,087 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:30,088 [INFO] - IMAGING-Service - External Link Engine
+2026-06-16 12:49:31,847 [INFO] - IMAGING-Service - [END]  -Agent 8-
+2026-06-16 12:49:31,848 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:31,928 [INFO] - IMAGING-Service - Start Load Objects from json folder : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/UA_SQLScript
+2026-06-16 12:49:31,929 [INFO] - IMAGING-Service - End load Objects from json folder : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/UA_SQLScript
+2026-06-16 12:49:31,930 [INFO] - IMAGING-Service - Start Load strings from analyzer
+2026-06-16 12:49:31,930 [INFO] - IMAGING-Service - Start Load client objects
+2026-06-16 12:49:31,932 [INFO] - IMAGING-Service - Start Load suspension from analyzer
+2026-06-16 12:49:31,937 [INFO] - IMAGING-Service - End Load suspension from analyzer
+2026-06-16 12:49:31,938 [INFO] - IMAGING-Service - Start Load string to ignore from analyzer
+2026-06-16 12:49:31,939 [INFO] - IMAGING-Service - Start Resolution
+2026-06-16 12:49:31,940 [INFO] - IMAGING-Service - End Resolution
+2026-06-16 12:49:31,967 [INFO] - IMAGING-Service - [END]  -Agent 9-
+2026-06-16 12:49:31,968 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:31,971 [INFO] - IMAGING-Service - [START]  -Agent 10-  Linker for technology SQLScript
+2026-06-16 12:49:31,972 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_Link_UA_SQLScript.log
+2026-06-16 12:49:32,008 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:32,009 [INFO] - IMAGING-Service - Linker
+2026-06-16 12:49:33,320 [INFO] - IMAGING-Service - [END]  -Agent 10-
+2026-06-16 12:49:33,321 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:33,322 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:33,324 [INFO] - IMAGING-Service - [START]  -Agent 11-  Linker for technology Mainframe
+2026-06-16 12:49:33,325 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_Link_Mainframe.log
+2026-06-16 12:49:33,437 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:33,437 [INFO] - IMAGING-Service - Linker
+2026-06-16 12:49:35,039 [INFO] - IMAGING-Service - [END]  -Agent 11-
+2026-06-16 12:49:35,039 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:35,040 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:35,040 [INFO] - IMAGING-Service - [START]  -Agent 12-  NaturalMetrics
+2026-06-16 12:49:35,066 [INFO] - IMAGING-Service - Loading (1/2): /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/UA_SQLScript/dataset.castvector 0vectors
+2026-06-16 12:49:35,070 [INFO] - IMAGING-Service - Loading (2/2): /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/Mainframe/dataset.castvector 0vectors
+2026-06-16 12:49:35,070 [INFO] - IMAGING-Service - Loaded 0 vectors
+2026-06-16 12:49:35,079 [INFO] - IMAGING-Service - Detecting copy/paste
+2026-06-16 12:49:35,080 [INFO] - IMAGING-Service - Detecting commented code
+2026-06-16 12:49:35,081 [INFO] - IMAGING-Service - Success
+2026-06-16 12:49:35,085 [INFO] - IMAGING-Service - [END]  -Agent 12-
+2026-06-16 12:49:35,086 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:35,086 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:35,088 [INFO] - IMAGING-Service - [START]  -Agent 13-  Quality Rules processor for technology SQLScript
+2026-06-16 12:49:35,089 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_QR_SQLScript.log
+2026-06-16 12:49:35,094 [INFO] - IMAGING-Service - [START]  -Agent 14-  Quality Rules processor for technology Mainframe
+2026-06-16 12:49:35,095 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_QR_Mainframe.log
+2026-06-16 12:49:37,297 [INFO] - IMAGING-Service - [END]  -Agent 13-
+2026-06-16 12:49:37,298 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:37,316 [INFO] - IMAGING-Service - [END]  -Agent 14-
+2026-06-16 12:49:37,317 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:37,318 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:37,321 [INFO] - IMAGING-Service - [START]  -Agent 15-  ApplicationLevel_END_com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:37,322 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.html5.2.3.20-funcrel.log
+2026-06-16 12:49:37,334 [INFO] - IMAGING-Service - [START]  -Agent 17-  ApplicationLevel_END_com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:37,335 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.internal.platform.0.9.35.log
+2026-06-16 12:49:37,344 [INFO] - IMAGING-Service - [START]  -Agent 16-  ApplicationLevel_END_com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:37,345 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.sqlanalyzer.3.8.0-funcrel.log
+2026-06-16 12:49:37,353 [INFO] - IMAGING-Service - [START]  -Agent 18-  ApplicationLevel_END_com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:37,356 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.highlight2mri.1.1.3-funcrel.log
+2026-06-16 12:49:37,382 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:37,383 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:49:37,390 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:37,390 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:49:37,400 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:37,400 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:49:37,407 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:37,408 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:49:40,552 [INFO] - IMAGING-Service - [END]  -Agent 17-
+2026-06-16 12:49:40,553 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:42,834 [INFO] - IMAGING-Service - [END]  -Agent 15-
+2026-06-16 12:49:42,837 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:42,839 [INFO] - IMAGING-Service - [START]  -Agent 19-  ApplicationLevel_END_com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:42,839 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.automaticlinksvalidator.1.0.19-funcrel.log
+2026-06-16 12:49:42,932 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:42,933 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:49:44,270 [INFO] - IMAGING-Service - [END]  -Agent 18-
+2026-06-16 12:49:44,287 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:47,784 [INFO] - IMAGING-Service - [END]  -Agent 19-
+2026-06-16 12:49:47,785 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:56,393 [INFO] - IMAGING-Service - [END]  -Agent 16-
+2026-06-16 12:49:56,406 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:56,426 [INFO] - IMAGING-Service - [START]  -Agent 20-  ApplicationLevel_END_com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:56,436 [INFO] - IMAGING-Service - ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.wbslinker.1.7.51.log
+2026-06-16 12:49:56,533 [INFO] - IMAGING-Service - 
+2026-06-16 12:49:56,546 [INFO] - IMAGING-Service - Application Level Engine
+2026-06-16 12:50:00,413 [INFO] - IMAGING-Service - [END]  -Agent 20-
+2026-06-16 12:50:00,414 [INFO] - IMAGING-Service - 
+2026-06-16 12:50:00,415 [INFO] - IMAGING-Service - [START] Consolidating AppLevel processing
+2026-06-16 12:50:00,495 [INFO] - IMAGING-Service - [END] Consolidating AppLevel processing
+2026-06-16 12:50:00,496 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:50:00,497 [INFO] - IMAGING-Service - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:50:03,033 [INFO] - IMAGING-Service - 
+2026-06-16 12:50:03,034 [INFO] - IMAGING-Service - -> Duration : 0h 3m 11s
+2026-06-16 12:50:03,035 [INFO] - IMAGING-Service - 
+2026-06-16 12:50:03,053 [INFO] - IMAGING-Service - 
+2026-06-16 12:50:03,054 [INFO] - IMAGING-Service - Analysis successfully completed.
+2026-06-16 12:50:03,074 [INFO] - IMAGING-Service - You can find the results of the analysis in the following folders:
+2026-06-16 12:50:03,075 [INFO] - IMAGING-Service - -> Results per source file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/resultByFile
+2026-06-16 12:50:03,076 [INFO] - IMAGING-Service - -> Results per Quality Rule: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/resultByQualityRule
+2026-06-16 12:50:03,077 [INFO] - IMAGING-Service - Post-processing...
+2026-06-16 12:50:03,078 [INFO] - IMAGING-Service - Creating exec-infos file...
+2026-06-16 12:50:03,090 [INFO] - IMAGING-Service - Successfully added exec-info
+2026-06-16 12:50:03,091 [INFO] - IMAGING-Service - Collecting telemetry data...
+2026-06-16 12:50:03,091 [INFO] - IMAGING-Service - telemetry data succesfully collected.
+2026-06-16 12:50:03,095 [INFO] - IMAGING-Service - Uploading Telemetry info...
+2026-06-16 12:50:04,220 [INFO] - IMAGING-Service - Uploaded Telemetry data
+2026-06-16 12:50:04,221 [INFO] - IMAGING-Service - Generating metadata..
+2026-06-16 12:50:04,224 [INFO] - IMAGING-Service - Generated Metadata...
+2026-06-16 12:50:04,225 [INFO] - IMAGING-Service - Storing metadata at /home/carl/extras/results/TELCO-TIER4/20260616-124415/metadata.json...
+2026-06-16 12:50:04,233 [INFO] - IMAGING-Service - Creating results archive...
+2026-06-16 12:50:04,894 [INFO] - IMAGING-Service - Zip created at the location /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/TELCO-TIER4.casticr
+2026-06-16 12:50:04,894 [INFO] - IMAGING-Service - Starting metadata upload...
+2026-06-16 12:50:09,778 [INFO] - IMAGING-Service - Successfully uploaded carl_result
+2026-06-16 12:50:09,779 [INFO] - IMAGING-Service - Post-processing for CarlServices.UPLOAD_SERVICE started.
+2026-06-16 12:50:09,780 [INFO] - IMAGING-Service - Post-processing successful.
+2026-06-16 12:50:09,781 [INFO] - IMAGING-Service - Post-Processing succesfully completed.
+2026-06-16 12:50:10,241 [INFO] - IMAGING-Service - Updating status to profiling done.
+2026-06-16 12:50:10,592 [INFO] - IMAGING-Service - Updated status to profiling done.
+2026-06-16 12:50:10,593 [INFO] - IMAGING-Service - Updating application status
+2026-06-16 12:50:11,204 [INFO] - IMAGING-Service - Initiation done...
+2026-06-16 12:50:11,606 [INFO] - IMAGING-Service - Application status updated
+2026-06-16 12:50:11,609 [INFO] - IMAGING-Service - Analysis successfully completed...

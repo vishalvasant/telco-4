@@ -1,0 +1,357 @@
+2026-06-16 12:49:25.189 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:25.190 - Current Configuration:
+2026-06-16 12:49:25.190 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:49:25.191 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:49:25.191 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:49:25.192 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:49:25.192 - LSA Relative Folder: <none>
+2026-06-16 12:49:25.192 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:49:25.193 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:49:25.194 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:49:25.194 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:25.195 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:25.195 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:49:25.196 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:49:25.196 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:25.197 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:25.197 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:49:25.198 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:49:25.198 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:49:25.198 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:49:25.199 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:49:25.199 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:25.200 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:25.200 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:49:25.201 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:25.291 - Loading MetaModel from cache.
+2026-06-16 12:49:25.292 -     -> MetaModel cached file: '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/MetaModelStore.json'.
+2026-06-16 12:49:25.661 - load file /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/Mainframe/ObjectDescriptors_1.json
+2026-06-16 12:49:25.702 - [START] Initializing processor...
+2026-06-16 12:49:25.702 - [END] Processor initialized.
+2026-06-16 12:49:25.703 - processing files...
+2026-06-16 12:49:25.712 - [MAv2] Initialization in progress. . .
+2026-06-16 12:49:25.723 - Work folder set to: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/MetricAssistant/tmp~0131
+2026-06-16 12:49:28.232 - [MAv2] Initialization done
+2026-06-16 12:49:28.234 - [MAv2] Processing in progress. . .
+2026-06-16 12:49:28.251 - Processing object: 109	1 / 77
+2026-06-16 12:49:28.257 - Loading source file: /home/carl/extras/source/VSAM/TELVSM05.jcl
+2026-06-16 12:49:28.331 - Object id: 109, name: TELVSM05, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.334 - Processing object: 120	2 / 77
+2026-06-16 12:49:28.348 - Object id: 120, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.349 - Processing object: 143	3 / 77
+2026-06-16 12:49:28.350 - Loading source file: /home/carl/extras/source/VSAM/TELVSM04.jcl
+2026-06-16 12:49:28.353 - Object id: 143, name: TELVSM04, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.354 - Processing object: 146	4 / 77
+2026-06-16 12:49:28.356 - Object id: 146, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.356 - Processing object: 174	5 / 77
+2026-06-16 12:49:28.357 - Object id: 174, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.357 - Processing object: 182	6 / 77
+2026-06-16 12:49:28.358 - Loading source file: /home/carl/extras/source/VSAM/TELVSM03.jcl
+2026-06-16 12:49:28.369 - Object id: 182, name: TELVSM03, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.370 - Processing object: 185	7 / 77
+2026-06-16 12:49:28.373 - Object id: 185, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.373 - Processing object: 211	8 / 77
+2026-06-16 12:49:28.374 - Loading source file: /home/carl/extras/source/VSAM/TELVSM02.jcl
+2026-06-16 12:49:28.380 - Object id: 211, name: TELVSM02, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.381 - Processing object: 214	9 / 77
+2026-06-16 12:49:28.387 - Object id: 214, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.388 - Processing object: 228	10 / 77
+2026-06-16 12:49:28.390 - Loading source file: /home/carl/extras/source/VSAM/TELVSM01.jcl
+2026-06-16 12:49:28.404 - Object id: 228, name: TELVSM01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.405 - Processing object: 231	11 / 77
+2026-06-16 12:49:28.408 - Object id: 231, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.409 - Processing object: 254	12 / 77
+2026-06-16 12:49:28.416 - Loading source file: /home/carl/extras/source/JCL/TELSRT01.jcl
+2026-06-16 12:49:28.423 - Object id: 254, name: TELSRT01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.424 - Processing object: 260	13 / 77
+2026-06-16 12:49:28.432 - Object id: 260, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.434 - Processing object: 276	14 / 77
+2026-06-16 12:49:28.435 - Loading source file: /home/carl/extras/source/JCL/TELRST01.jcl
+2026-06-16 12:49:28.451 - Object id: 276, name: TELRST01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.452 - Processing object: 286	15 / 77
+2026-06-16 12:49:28.455 - Object id: 286, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.456 - Processing object: 297	16 / 77
+2026-06-16 12:49:28.459 - Object id: 297, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.467 - Processing object: 328	17 / 77
+2026-06-16 12:49:28.468 - Loading source file: /home/carl/extras/source/JCL/TELRAT01.jcl
+2026-06-16 12:49:28.473 - Object id: 328, name: TELRAT01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.474 - Processing object: 332	18 / 77
+2026-06-16 12:49:28.479 - Object id: 332, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.479 - Processing object: 337	19 / 77
+2026-06-16 12:49:28.482 - Object id: 337, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.484 - Processing object: 346	20 / 77
+2026-06-16 12:49:28.494 - Object id: 346, name: STEP030, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.496 - Processing object: 364	21 / 77
+2026-06-16 12:49:28.497 - Loading source file: /home/carl/extras/source/JCL/TELRACF.jcl
+2026-06-16 12:49:28.539 - Object id: 364, name: TELRACF, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.547 - Processing object: 367	22 / 77
+2026-06-16 12:49:28.556 - Object id: 367, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.559 - Processing object: 380	23 / 77
+2026-06-16 12:49:28.561 - Loading source file: /home/carl/extras/source/JCL/TELPAY01.jcl
+2026-06-16 12:49:28.574 - Object id: 380, name: TELPAY01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.575 - Processing object: 384	24 / 77
+2026-06-16 12:49:28.581 - Object id: 384, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.582 - Processing object: 394	25 / 77
+2026-06-16 12:49:28.597 - Object id: 394, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.598 - Processing object: 422	26 / 77
+2026-06-16 12:49:28.599 - Loading source file: /home/carl/extras/source/JCL/TELMTH01.jcl
+2026-06-16 12:49:28.606 - Object id: 422, name: TELMTH01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.608 - Processing object: 426	27 / 77
+2026-06-16 12:49:28.614 - Object id: 426, name: STEP005, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.614 - Processing object: 441	28 / 77
+2026-06-16 12:49:28.619 - Object id: 441, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.623 - Processing object: 447	29 / 77
+2026-06-16 12:49:28.633 - Object id: 447, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.635 - Processing object: 465	30 / 77
+2026-06-16 12:49:28.642 - Object id: 465, name: STEP030, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.655 - Processing object: 474	31 / 77
+2026-06-16 12:49:28.659 - Object id: 474, name: STEP040, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.666 - Processing object: 513	32 / 77
+2026-06-16 12:49:28.670 - Loading source file: /home/carl/extras/source/JCL/TELHLASM.jcl
+2026-06-16 12:49:28.686 - Object id: 513, name: TELHLASM, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.687 - Processing object: 516	33 / 77
+2026-06-16 12:49:28.695 - Object id: 516, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.695 - Processing object: 545	34 / 77
+2026-06-16 12:49:28.697 - Object id: 545, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.697 - Processing object: 559	35 / 77
+2026-06-16 12:49:28.698 - Loading source file: /home/carl/extras/source/JCL/TELGDG01.jcl
+2026-06-16 12:49:28.702 - Object id: 559, name: TELGDG01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.703 - Processing object: 562	36 / 77
+2026-06-16 12:49:28.704 - Object id: 562, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.704 - Processing object: 569	37 / 77
+2026-06-16 12:49:28.706 - Object id: 569, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.706 - Processing object: 577	38 / 77
+2026-06-16 12:49:28.707 - Loading source file: /home/carl/extras/source/JCL/TELDISP01.jcl
+2026-06-16 12:49:28.721 - Object id: 577, name: TELDISP01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.721 - Processing object: 581	39 / 77
+2026-06-16 12:49:28.722 - Object id: 581, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.723 - Processing object: 591	40 / 77
+2026-06-16 12:49:28.724 - Loading source file: /home/carl/extras/source/JCL/TELDAY01.jcl
+2026-06-16 12:49:28.736 - Object id: 591, name: TELDAY01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.737 - Processing object: 595	41 / 77
+2026-06-16 12:49:28.738 - Object id: 595, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.739 - Processing object: 606	42 / 77
+2026-06-16 12:49:28.742 - Object id: 606, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.743 - Processing object: 619	43 / 77
+2026-06-16 12:49:28.747 - Object id: 619, name: STEP030, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.748 - Processing object: 627	44 / 77
+2026-06-16 12:49:28.752 - Object id: 627, name: STEP040, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.753 - Processing object: 636	45 / 77
+2026-06-16 12:49:28.756 - Object id: 636, name: STEP099, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.756 - Processing object: 661	46 / 77
+2026-06-16 12:49:28.757 - Loading source file: /home/carl/extras/source/JCL/TELCICS.jcl
+2026-06-16 12:49:28.773 - Object id: 661, name: TELCICS, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.774 - Processing object: 664	47 / 77
+2026-06-16 12:49:28.782 - Object id: 664, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.784 - Processing object: 691	48 / 77
+2026-06-16 12:49:28.785 - Loading source file: /home/carl/extras/source/JCL/TELBIL01.jcl
+2026-06-16 12:49:28.789 - Object id: 691, name: TELBIL01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.790 - Processing object: 695	49 / 77
+2026-06-16 12:49:28.794 - Object id: 695, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.796 - Processing object: 703	50 / 77
+2026-06-16 12:49:28.798 - Object id: 703, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.799 - Processing object: 712	51 / 77
+2026-06-16 12:49:28.802 - Object id: 712, name: STEP030, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.802 - Processing object: 801	52 / 77
+2026-06-16 12:49:28.803 - Loading source file: /home/carl/extras/source/JCL/PROCS/TELRATPR.jcl
+2026-06-16 12:49:28.806 - Object id: 801, name: RATE, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.806 - Processing object: 170	53 / 77
+2026-06-16 12:49:28.807 - Object id: 170, name: TELVSM05, type: CAST_JCL_CatalogedJob - has no source code. SKIPPING...
+2026-06-16 12:49:28.808 - Processing object: 784	54 / 77
+2026-06-16 12:49:28.808 - Loading source file: /home/carl/extras/source/JCL/PROCS/TELBILPR.jcl
+2026-06-16 12:49:28.818 - Object id: 784, name: BILLFIN, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.818 - Processing object: 737	55 / 77
+2026-06-16 12:49:28.819 - Loading source file: /home/carl/extras/source/DB2/TELBND01.jcl
+2026-06-16 12:49:28.822 - Object id: 737, name: TELBND01, type: CAST_JCL_CatalogedJob - Processed with SUCCESS...
+2026-06-16 12:49:28.822 - Processing object: 747	56 / 77
+2026-06-16 12:49:28.823 - Object id: 747, name: STEP010, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.824 - Processing object: 756	57 / 77
+2026-06-16 12:49:28.830 - Object id: 756, name: STEP020, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.830 - Processing object: 764	58 / 77
+2026-06-16 12:49:28.835 - Object id: 764, name: STEP030, type: CAST_JCL_Step - Processed with SUCCESS...
+2026-06-16 12:49:28.835 - Processing object: 1112	59 / 77
+2026-06-16 12:49:28.835 - Loading source file: /home/carl/extras/source/BATCH/TELMTH01.cbl
+2026-06-16 12:49:28.852 - [WARNING] [MAv2] Unable to initialize the lexer for object TELMTH01 (Id=1112).
+2026-06-16 12:49:28.853 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.857 - [WARNING] [MAv2] Unable to initialize the lexer for object TELMTH01 (Id=1112).
+2026-06-16 12:49:28.857 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:28.867 - [WARNING] [MAv2] Unable to initialize the lexer for object TELMTH01 (Id=1112).
+2026-06-16 12:49:28.868 - Object id: 1112, name: TELMTH01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:28.868 - Processing object: 1124	60 / 77
+2026-06-16 12:49:28.868 - Loading source file: /home/carl/extras/source/BATCH/TELEXT01.cbl
+2026-06-16 12:49:28.874 - [WARNING] [MAv2] Unable to initialize the lexer for object TELEXT01 (Id=1124).
+2026-06-16 12:49:28.875 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.885 - [WARNING] [MAv2] Unable to initialize the lexer for object TELEXT01 (Id=1124).
+2026-06-16 12:49:28.885 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:28.890 - [WARNING] [MAv2] Unable to initialize the lexer for object TELEXT01 (Id=1124).
+2026-06-16 12:49:28.901 - [WARNING] [MAv2] Unable to initialize the lexer for object TELEXT01 (Id=1124).
+2026-06-16 12:49:28.902 - Object id: 1124, name: TELEXT01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:28.902 - Processing object: 1078	61 / 77
+2026-06-16 12:49:28.902 - Loading source file: /home/carl/extras/source/ONLINE/TELCMEN.cbl
+2026-06-16 12:49:28.910 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCMEN (Id=1078).
+2026-06-16 12:49:28.910 - Loading source file: /home/carl/extras/source/COPYBOOKS/COMMAREA.cpy
+2026-06-16 12:49:28.917 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCMEN (Id=1078).
+2026-06-16 12:49:28.917 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.921 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCMEN (Id=1078).
+2026-06-16 12:49:28.922 - Object id: 1078, name: TELCMEN, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:28.922 - Processing object: 1085	62 / 77
+2026-06-16 12:49:28.923 - Loading source file: /home/carl/extras/source/ONLINE/TELCICS3.cbl
+2026-06-16 12:49:28.927 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS3 (Id=1085).
+2026-06-16 12:49:28.927 - Loading source file: /home/carl/extras/source/COPYBOOKS/COMMAREA.cpy
+2026-06-16 12:49:28.932 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS3 (Id=1085).
+2026-06-16 12:49:28.932 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.937 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS3 (Id=1085).
+2026-06-16 12:49:28.937 - Object id: 1085, name: TELCICS3, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:28.937 - Processing object: 1089	63 / 77
+2026-06-16 12:49:28.938 - Loading source file: /home/carl/extras/source/ONLINE/TELCICS2.cbl
+2026-06-16 12:49:28.944 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS2 (Id=1089).
+2026-06-16 12:49:28.944 - Loading source file: /home/carl/extras/source/COPYBOOKS/COMMAREA.cpy
+2026-06-16 12:49:28.948 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS2 (Id=1089).
+2026-06-16 12:49:28.948 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.951 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS2 (Id=1089).
+2026-06-16 12:49:28.951 - Object id: 1089, name: TELCICS2, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:28.952 - Processing object: 1140	64 / 77
+2026-06-16 12:49:28.952 - Loading source file: /home/carl/extras/source/BATCH/TELDEAD2.cbl
+2026-06-16 12:49:28.956 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDEAD2 (Id=1140).
+2026-06-16 12:49:28.956 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.959 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDEAD2 (Id=1140).
+2026-06-16 12:49:28.959 - Object id: 1140, name: TELDEAD2, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:28.959 - Processing object: 1097	65 / 77
+2026-06-16 12:49:28.960 - Loading source file: /home/carl/extras/source/BATCH/TELTAX01.cbl
+2026-06-16 12:49:28.963 - [WARNING] [MAv2] Unable to initialize the lexer for object TELTAX01 (Id=1097).
+2026-06-16 12:49:28.963 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.966 - [WARNING] [MAv2] Unable to initialize the lexer for object TELTAX01 (Id=1097).
+2026-06-16 12:49:28.966 - Loading source file: /home/carl/extras/source/COPYBOOKS/PLANREC.cpy
+2026-06-16 12:49:28.969 - [WARNING] [MAv2] Unable to initialize the lexer for object TELTAX01 (Id=1097).
+2026-06-16 12:49:28.970 - Object id: 1097, name: TELTAX01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:28.970 - Processing object: 1104	66 / 77
+2026-06-16 12:49:28.970 - Loading source file: /home/carl/extras/source/BATCH/TELRAT01.cbl
+2026-06-16 12:49:28.975 - [WARNING] [MAv2] Unable to initialize the lexer for object TELRAT01 (Id=1104).
+2026-06-16 12:49:28.975 - Loading source file: /home/carl/extras/source/COPYBOOKS/PLANREC.cpy
+2026-06-16 12:49:28.978 - [WARNING] [MAv2] Unable to initialize the lexer for object TELRAT01 (Id=1104).
+2026-06-16 12:49:28.979 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.982 - [WARNING] [MAv2] Unable to initialize the lexer for object TELRAT01 (Id=1104).
+2026-06-16 12:49:28.982 - Loading source file: /home/carl/extras/source/COPYBOOKS/PLANREC.cpy
+2026-06-16 12:49:28.986 - [WARNING] [MAv2] Unable to initialize the lexer for object TELRAT01 (Id=1104).
+2026-06-16 12:49:28.989 - [WARNING] [MAv2] Unable to initialize the lexer for object TELRAT01 (Id=1104).
+2026-06-16 12:49:28.989 - Object id: 1104, name: TELRAT01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:28.990 - Processing object: 1128	67 / 77
+2026-06-16 12:49:28.990 - Loading source file: /home/carl/extras/source/BATCH/TELDSC01.cbl
+2026-06-16 12:49:28.996 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDSC01 (Id=1128).
+2026-06-16 12:49:28.997 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:28.999 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDSC01 (Id=1128).
+2026-06-16 12:49:28.999 - Loading source file: /home/carl/extras/source/COPYBOOKS/PLANREC.cpy
+2026-06-16 12:49:29.002 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDSC01 (Id=1128).
+2026-06-16 12:49:29.003 - Object id: 1128, name: TELDSC01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.003 - Processing object: 1120	68 / 77
+2026-06-16 12:49:29.003 - Loading source file: /home/carl/extras/source/BATCH/TELGDG01.cbl
+2026-06-16 12:49:29.006 - [WARNING] [MAv2] Unable to initialize the lexer for object TELGDG01 (Id=1120).
+2026-06-16 12:49:29.006 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.014 - [WARNING] [MAv2] Unable to initialize the lexer for object TELGDG01 (Id=1120).
+2026-06-16 12:49:29.015 - Loading source file: /home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy
+2026-06-16 12:49:29.020 - [WARNING] [MAv2] Unable to initialize the lexer for object TELGDG01 (Id=1120).
+2026-06-16 12:49:29.020 - Object id: 1120, name: TELGDG01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.021 - Processing object: 1136	69 / 77
+2026-06-16 12:49:29.021 - Loading source file: /home/carl/extras/source/BATCH/TELDEAD3.cbl
+2026-06-16 12:49:29.028 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDEAD3 (Id=1136).
+2026-06-16 12:49:29.029 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.035 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDEAD3 (Id=1136).
+2026-06-16 12:49:29.036 - Loading source file: /home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy
+2026-06-16 12:49:29.040 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDEAD3 (Id=1136).
+2026-06-16 12:49:29.040 - Object id: 1136, name: TELDEAD3, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.040 - Processing object: 1144	70 / 77
+2026-06-16 12:49:29.041 - Loading source file: /home/carl/extras/source/BATCH/TELDEAD1.cbl
+2026-06-16 12:49:29.049 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDEAD1 (Id=1144).
+2026-06-16 12:49:29.050 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.054 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDEAD1 (Id=1144).
+2026-06-16 12:49:29.055 - Loading source file: /home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy
+2026-06-16 12:49:29.061 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDEAD1 (Id=1144).
+2026-06-16 12:49:29.061 - Object id: 1144, name: TELDEAD1, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.062 - Processing object: 1148	71 / 77
+2026-06-16 12:49:29.062 - Loading source file: /home/carl/extras/source/BATCH/TELCDR01.cbl
+2026-06-16 12:49:29.090 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCDR01 (Id=1148).
+2026-06-16 12:49:29.156 - Loading source file: /home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy
+2026-06-16 12:49:29.208 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCDR01 (Id=1148).
+2026-06-16 12:49:29.211 - Loading source file: /home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy
+2026-06-16 12:49:29.231 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCDR01 (Id=1148).
+2026-06-16 12:49:29.234 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:29.252 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCDR01 (Id=1148).
+2026-06-16 12:49:29.253 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.285 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCDR01 (Id=1148).
+2026-06-16 12:49:29.298 - Loading source file: /home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy
+2026-06-16 12:49:29.413 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCDR01 (Id=1148).
+2026-06-16 12:49:29.415 - Object id: 1148, name: TELCDR01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.416 - Processing object: 1156	72 / 77
+2026-06-16 12:49:29.417 - Loading source file: /home/carl/extras/source/BATCH/TELAGG01.cbl
+2026-06-16 12:49:29.428 - [WARNING] [MAv2] Unable to initialize the lexer for object TELAGG01 (Id=1156).
+2026-06-16 12:49:29.429 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.435 - [WARNING] [MAv2] Unable to initialize the lexer for object TELAGG01 (Id=1156).
+2026-06-16 12:49:29.436 - Loading source file: /home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy
+2026-06-16 12:49:29.443 - [WARNING] [MAv2] Unable to initialize the lexer for object TELAGG01 (Id=1156).
+2026-06-16 12:49:29.444 - Object id: 1156, name: TELAGG01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.445 - Processing object: 1093	73 / 77
+2026-06-16 12:49:29.445 - Loading source file: /home/carl/extras/source/ONLINE/TELCICS1.cbl
+2026-06-16 12:49:29.452 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS1 (Id=1093).
+2026-06-16 12:49:29.452 - Loading source file: /home/carl/extras/source/COPYBOOKS/COMMAREA.cpy
+2026-06-16 12:49:29.458 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS1 (Id=1093).
+2026-06-16 12:49:29.458 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.465 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS1 (Id=1093).
+2026-06-16 12:49:29.466 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:29.474 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS1 (Id=1093).
+2026-06-16 12:49:29.475 - Loading source file: /home/carl/extras/source/COPYBOOKS/BILLREC.cpy
+2026-06-16 12:49:29.480 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS1 (Id=1093).
+2026-06-16 12:49:29.481 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:29.486 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS1 (Id=1093).
+2026-06-16 12:49:29.487 - Loading source file: /home/carl/extras/source/COPYBOOKS/BILLREC.cpy
+2026-06-16 12:49:29.491 - [WARNING] [MAv2] Unable to initialize the lexer for object TELCICS1 (Id=1093).
+2026-06-16 12:49:29.493 - Object id: 1093, name: TELCICS1, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.493 - Processing object: 1108	74 / 77
+2026-06-16 12:49:29.494 - Loading source file: /home/carl/extras/source/BATCH/TELPAY01.cbl
+2026-06-16 12:49:29.505 - [WARNING] [MAv2] Unable to initialize the lexer for object TELPAY01 (Id=1108).
+2026-06-16 12:49:29.505 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.518 - [WARNING] [MAv2] Unable to initialize the lexer for object TELPAY01 (Id=1108).
+2026-06-16 12:49:29.519 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:29.523 - [WARNING] [MAv2] Unable to initialize the lexer for object TELPAY01 (Id=1108).
+2026-06-16 12:49:29.524 - Loading source file: /home/carl/extras/source/COPYBOOKS/BILLREC.cpy
+2026-06-16 12:49:29.539 - [WARNING] [MAv2] Unable to initialize the lexer for object TELPAY01 (Id=1108).
+2026-06-16 12:49:29.539 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:29.549 - [WARNING] [MAv2] Unable to initialize the lexer for object TELPAY01 (Id=1108).
+2026-06-16 12:49:29.549 - Loading source file: /home/carl/extras/source/COPYBOOKS/BILLREC.cpy
+2026-06-16 12:49:29.557 - [WARNING] [MAv2] Unable to initialize the lexer for object TELPAY01 (Id=1108).
+2026-06-16 12:49:29.558 - Object id: 1108, name: TELPAY01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.559 - Processing object: 1132	75 / 77
+2026-06-16 12:49:29.562 - Loading source file: /home/carl/extras/source/BATCH/TELDISP01.cbl
+2026-06-16 12:49:29.568 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDISP01 (Id=1132).
+2026-06-16 12:49:29.569 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.572 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDISP01 (Id=1132).
+2026-06-16 12:49:29.572 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:29.582 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDISP01 (Id=1132).
+2026-06-16 12:49:29.582 - Loading source file: /home/carl/extras/source/COPYBOOKS/BILLREC.cpy
+2026-06-16 12:49:29.587 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDISP01 (Id=1132).
+2026-06-16 12:49:29.588 - Loading source file: /home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:49:29.602 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDISP01 (Id=1132).
+2026-06-16 12:49:29.602 - Loading source file: /home/carl/extras/source/COPYBOOKS/BILLREC.cpy
+2026-06-16 12:49:29.606 - [WARNING] [MAv2] Unable to initialize the lexer for object TELDISP01 (Id=1132).
+2026-06-16 12:49:29.606 - Object id: 1132, name: TELDISP01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.607 - Processing object: 1152	76 / 77
+2026-06-16 12:49:29.607 - Loading source file: /home/carl/extras/source/BATCH/TELBIL01.cbl
+2026-06-16 12:49:29.614 - [WARNING] [MAv2] Unable to initialize the lexer for object TELBIL01 (Id=1152).
+2026-06-16 12:49:29.614 - Loading source file: /home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:49:29.619 - [WARNING] [MAv2] Unable to initialize the lexer for object TELBIL01 (Id=1152).
+2026-06-16 12:49:29.619 - Loading source file: /home/carl/extras/source/COPYBOOKS/DCLSUBS.cpy
+2026-06-16 12:49:29.623 - [WARNING] [MAv2] Unable to initialize the lexer for object TELBIL01 (Id=1152).
+2026-06-16 12:49:29.623 - Loading source file: /home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy
+2026-06-16 12:49:29.628 - [WARNING] [MAv2] Unable to initialize the lexer for object TELBIL01 (Id=1152).
+2026-06-16 12:49:29.629 - Loading source file: /home/carl/extras/source/COPYBOOKS/BILLREC.cpy
+2026-06-16 12:49:29.634 - [WARNING] [MAv2] Unable to initialize the lexer for object TELBIL01 (Id=1152).
+2026-06-16 12:49:29.637 - [WARNING] [MAv2] Unable to initialize the lexer for object TELBIL01 (Id=1152).
+2026-06-16 12:49:29.638 - Object id: 1152, name: TELBIL01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.638 - Processing object: 1116	77 / 77
+2026-06-16 12:49:29.638 - Loading source file: /home/carl/extras/source/BATCH/TELJUL01.cbl
+2026-06-16 12:49:29.644 - [WARNING] [MAv2] Unable to initialize the lexer for object TELJUL01 (Id=1116).
+2026-06-16 12:49:29.645 - Object id: 1116, name: TELJUL01, type: CAST_COBOL_SavedProgram - SKIPPED...
+2026-06-16 12:49:29.646 - [MAv2] Processing done (57 processed)
+2026-06-16 12:49:29.646 - Processing embedded SQL 
+2026-06-16 12:49:29.655 - End Processing embedded SQL 
+2026-06-16 12:49:29.657 - Storing results to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/Mainframe/MetricsResults.json
+2026-06-16 12:49:29.714 - Metrics Generator ended with success.

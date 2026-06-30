@@ -1,0 +1,64 @@
+{
+    "file": "/home/carl/extras/source/COPYBOOKS/PLANREC.cpy",
+    "ViolationList": [
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 4,
+            "Violations": [
+                {
+                    "ID": 227,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 20,
+                            "colStart": 16,
+                            "lineEnd": 20,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 228,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 18,
+                            "colStart": 16,
+                            "lineEnd": 18,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 229,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 16,
+                            "colStart": 16,
+                            "lineEnd": 16,
+                            "colEnd": 58
+                        }
+                    ]
+                },
+                {
+                    "ID": 230,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 14,
+                            "colStart": 16,
+                            "lineEnd": 14,
+                            "colEnd": 58
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

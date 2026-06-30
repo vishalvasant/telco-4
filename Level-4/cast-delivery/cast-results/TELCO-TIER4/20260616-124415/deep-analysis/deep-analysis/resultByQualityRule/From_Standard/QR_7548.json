@@ -1,0 +1,127 @@
+{
+    "PropertyName": "CAST_MetricAssistant_numberOfUseOfAnIncompatibleWithCICSEnvironmentStatement.incompatibleWithCICS",
+    "PropertyId": 138994,
+    "ViolationName": "Never use incompatible statements with the CICS environment",
+    "ViolationId": 7548,
+    "Violations": [
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 153,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 76,
+                    "colStart": 12,
+                    "lineEnd": 76,
+                    "colEnd": 20
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 154,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 35,
+                    "colStart": 8,
+                    "lineEnd": 37,
+                    "colEnd": 51
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 155,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 31,
+                    "colStart": 8,
+                    "lineEnd": 33,
+                    "colEnd": 51
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 156,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 22,
+                    "colStart": 12,
+                    "lineEnd": 27,
+                    "colEnd": 46
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 157,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 16,
+                    "colStart": 12,
+                    "lineEnd": 21,
+                    "colEnd": 45
+                }
+            ]
+        },
+        {
+            "violator": 1089,
+            "violatorAipId": 1521,
+            "bookmarks": [
+                {
+                    "ID": 158,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                    "fileId": 1089,
+                    "fileAipId": 1521,
+                    "objectAipId": 1521,
+                    "lineStart": 56,
+                    "colStart": 12,
+                    "lineEnd": 56,
+                    "colEnd": 20
+                }
+            ]
+        },
+        {
+            "violator": 1078,
+            "violatorAipId": 1518,
+            "bookmarks": [
+                {
+                    "ID": 159,
+                    "file": "/home/carl/extras/source/ONLINE/TELCMEN.cbl",
+                    "fileId": 1078,
+                    "fileAipId": 1518,
+                    "objectAipId": 1518,
+                    "lineStart": 37,
+                    "colStart": 12,
+                    "lineEnd": 37,
+                    "colEnd": 20
+                }
+            ]
+        }
+    ]
+}

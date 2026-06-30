@@ -1,0 +1,59 @@
+{
+    "PropertyName": "CAST_MetricAssistant_numberOfStop.numberOfStop",
+    "PropertyId": 138911,
+    "ViolationName": "Avoid STOP RUN (use GOBACK instead)",
+    "ViolationId": 5068,
+    "Violations": [
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 117,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 76,
+                    "colStart": 12,
+                    "lineEnd": 76,
+                    "colEnd": 20
+                }
+            ]
+        },
+        {
+            "violator": 1089,
+            "violatorAipId": 1521,
+            "bookmarks": [
+                {
+                    "ID": 118,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                    "fileId": 1089,
+                    "fileAipId": 1521,
+                    "objectAipId": 1521,
+                    "lineStart": 56,
+                    "colStart": 12,
+                    "lineEnd": 56,
+                    "colEnd": 20
+                }
+            ]
+        },
+        {
+            "violator": 1078,
+            "violatorAipId": 1518,
+            "bookmarks": [
+                {
+                    "ID": 119,
+                    "file": "/home/carl/extras/source/ONLINE/TELCMEN.cbl",
+                    "fileId": 1078,
+                    "fileAipId": 1518,
+                    "objectAipId": 1518,
+                    "lineStart": 37,
+                    "colStart": 12,
+                    "lineEnd": 37,
+                    "colEnd": 20
+                }
+            ]
+        }
+    ]
+}

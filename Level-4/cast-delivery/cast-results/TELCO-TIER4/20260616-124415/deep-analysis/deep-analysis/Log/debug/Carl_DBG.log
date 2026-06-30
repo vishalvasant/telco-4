@@ -1,0 +1,374 @@
+2026-06-16 12:46:51.279 - CAST-Carl Engine (3.1.25-funcrel)
+2026-06-16 12:46:51.280 - 
+2026-06-16 12:46:51.280 - ->Logging to file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl.log
+
+2026-06-16 12:46:51.282 - Environment initialized
+2026-06-16 12:46:51.284 - [START] Retrieving installed Extensions...
+2026-06-16 12:46:51.287 - Extensions will be loaded from Path: /opt/carl/Extensions
+2026-06-16 12:46:51.288 - -> Retrieving all the extensions in the given directory...
+2026-06-16 12:46:51.292 - -> Retrieving the dependencies for each extension
+2026-06-16 12:46:51.292 - -> Mapping the techno languages to each extension
+2026-06-16 12:46:51.293 - Extensions will be loaded from Path: /home/carl/extras/extensions
+2026-06-16 12:46:51.293 - -> Retrieving all the extensions in the given directory...
+2026-06-16 12:46:51.299 - the extension:/home/carl/extras/extensions/com.castsoftware.qualitystandards.20260608.0.0-funcrel cannot respect criteria, so this extension will be disabled
+2026-06-16 12:46:51.300 - the extension:/home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.3-funcrel cannot respect criteria, so this extension will be disabled
+2026-06-16 12:46:51.302 - the extension:/home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.0-funcrel cannot respect criteria, so this extension will be disabled
+2026-06-16 12:46:51.303 - the extension:/home/carl/extras/extensions/com.castsoftware.html5.2.3.19-funcrel cannot respect criteria, so this extension will be disabled
+2026-06-16 12:46:51.304 - the extension:/home/carl/extras/extensions/com.castsoftware.perl.runtime.1.0.4 cannot respect criteria, so this extension will be disabled
+2026-06-16 12:46:51.309 - -> Retrieving the dependencies for each extension
+2026-06-16 12:46:51.598 - -> Mapping the techno languages to each extension
+2026-06-16 12:46:53.733 - [END] [Duration=2446ms] Retrieving installed Extensions. 17 found
+2026-06-16 12:46:53.733 - [START] Loading Assessment Model...
+2026-06-16 12:46:53.896 - -> Standard files
+2026-06-16 12:46:53.907 - -> com.castsoftware.jeerules files
+2026-06-16 12:46:53.910 - -> com.castsoftware.html5 files
+2026-06-16 12:46:53.914 - -> com.castsoftware.sqlanalyzer files
+2026-06-16 12:46:53.919 - -> com.castsoftware.internal.platform files
+2026-06-16 12:46:53.921 - -> com.castsoftware.jee files
+2026-06-16 12:46:53.925 - -> com.castsoftware.securityanalyzer files
+2026-06-16 12:46:53.929 - -> com.castsoftware.wbslinker files
+2026-06-16 12:46:53.940 - [END] [Duration=207ms] Loading Assessment Model. 
+2026-06-16 12:46:53.940 - No QR Filtering processor defined.
+2026-06-16 12:46:53.940 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:46:53.941 - Current Configuration:
+2026-06-16 12:46:53.941 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:46:53.941 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:46:53.942 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:46:53.942 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:46:53.942 - LSA Relative Folder: <none>
+2026-06-16 12:46:53.943 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:46:53.943 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:46:53.943 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:46:53.943 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:46:53.944 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:46:53.944 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:46:53.944 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:46:53.945 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:46:53.945 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:46:53.946 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:46:53.946 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:46:53.946 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:46:53.947 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:46:53.947 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:46:53.947 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:46:53.947 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:46:53.949 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:46:53.949 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:46:53.950 - About to launch the process with the following configuration:
+2026-06-16 12:46:53.950 -    Output directory    = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis
+2026-06-16 12:46:53.951 -    Profiler Path       = /home/carl/extras/results/TELCO-TIER4/20260616-124415/fastscan/profiler-results.json
+2026-06-16 12:46:53.951 -    Log directory       = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log
+2026-06-16 12:46:53.951 -    Configuration File  = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/config.xml
+2026-06-16 12:46:53.951 -    Application Name    = TELCO-TIER4
+2026-06-16 12:46:53.952 -    Tag Filtering       = 
+2026-06-16 12:46:53.952 -    Limited technos     = 
+2026-06-16 12:46:53.953 -    MetaModel directory = 
+2026-06-16 12:46:53.953 -    Nb process max      = 4
+2026-06-16 12:46:53.953 -    Muted output        = OFF
+2026-06-16 12:46:53.953 -    Verbose output      = OFF
+2026-06-16 12:46:53.955 - 
+2026-06-16 12:46:55.180 - Loading MetaModel from local xml descriptors ...
+2026-06-16 12:46:55.205 - Loading MetaModel file: /opt/carl/configuration/Core/AnalysisOptionFrameWorkMetaModel.xml
+2026-06-16 12:46:55.212 - Loading MetaModel file: /opt/carl/configuration/Core/ParametrizationMetaModel.xml
+2026-06-16 12:46:55.219 - Loading MetaModel file: /opt/carl/configuration/Core/ImperativeLanguageGroupMetaModel.xml
+2026-06-16 12:46:55.222 - Loading MetaModel file: /opt/carl/configuration/Core/ObjectOrientedLanguageGroupMetaModel.xml
+2026-06-16 12:46:55.225 - Loading MetaModel file: /opt/carl/configuration/Core/ApplicationPortfolioManagmentFrameworkMetaModel.xml
+2026-06-16 12:46:55.229 - Loading MetaModel file: /opt/carl/configuration/Core/LinkerFrameworkMetaModel.xml
+2026-06-16 12:46:55.237 - Loading MetaModel file: /opt/carl/configuration/Core/CoreMetaModel.xml
+2026-06-16 12:46:55.305 - Loading MetaModel file: /opt/carl/configuration/Core/MetricAssistantFrameworkMetaModel.xml
+2026-06-16 12:46:55.370 - Loading MetaModel file: /opt/carl/configuration/Core/EnlightenFrameworkMetaModel.xml
+2026-06-16 12:46:55.374 - Loading MetaModel file: /opt/carl/configuration/Core/ASTFrameworkMetaModel.xml
+2026-06-16 12:46:55.392 - Loading MetaModel file: /opt/carl/configuration/Core/DeprecatedMetaModel.xml
+2026-06-16 12:46:55.395 - Loading MetaModel file: /opt/carl/configuration/Core/ExpressionsLanguageGroupMetaModel.xml
+2026-06-16 12:46:55.405 - Loading MetaModel file: /opt/carl/configuration/Core/MetricFrameworkMetaModel.xml
+2026-06-16 12:46:55.409 - Loading MetaModel file: /opt/carl/configuration/Core/CastSystemViewFrameworkMetaModel.xml
+2026-06-16 12:46:55.410 - Loading MetaModel file: /opt/carl/configuration/Core/SavingFrameworkMetaModel.xml
+2026-06-16 12:46:55.420 - Loading MetaModel file: /opt/carl/configuration/Languages/pb/PowerBuilderMetaModel.xml
+2026-06-16 12:46:55.427 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/CSharpMetaModel.xml
+2026-06-16 12:46:55.443 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/VBNetMetaModel.xml
+2026-06-16 12:46:55.459 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/DotNetExternalMetaModel.xml
+2026-06-16 12:46:55.477 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/DotNetResolutionMetaModel.xml
+2026-06-16 12:46:55.490 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/DotNetWebMetaModel.xml
+2026-06-16 12:46:55.494 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/LegacyDotNetMetaModel.xml
+2026-06-16 12:46:55.517 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/ASTVBNETMetaModel.xml
+2026-06-16 12:46:55.527 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/DotNetMetaModel.xml
+2026-06-16 12:46:55.592 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/DotNetSharedMetaModel.xml
+2026-06-16 12:46:55.596 - Loading MetaModel file: /opt/carl/configuration/Languages/dotnet/ASTCSharpMetaModel.xml
+2026-06-16 12:46:55.623 - Loading MetaModel file: /opt/carl/configuration/Languages/com/COMLanguageGroupMetaModel.xml
+2026-06-16 12:46:55.629 - Loading MetaModel file: /opt/carl/configuration/Languages/vb/VisualBasicScriptLanguageGroupMetaModel.xml
+2026-06-16 12:46:55.635 - Loading MetaModel file: /opt/carl/configuration/Languages/vb/VisualBasicMetaModel.xml
+2026-06-16 12:46:55.644 - Loading MetaModel file: /opt/carl/configuration/Languages/asp/ASPLanguageGroupMetaModel.xml
+2026-06-16 12:46:55.647 - Loading MetaModel file: /opt/carl/configuration/Languages/asp/ASPMetaModel.xml
+2026-06-16 12:46:55.651 - Loading MetaModel file: /opt/carl/configuration/Languages/oracleforms/OracleFormsReportMetaModel.xml
+2026-06-16 12:46:55.687 - Loading MetaModel file: /opt/carl/configuration/Languages/java/JavaSharedMetaModel.xml
+2026-06-16 12:46:55.690 - Loading MetaModel file: /opt/carl/configuration/Languages/ua/UAMetaModel.xml
+2026-06-16 12:46:55.695 - Loading MetaModel file: /opt/carl/configuration/Languages/jsp/JSPSharedMetaModel.xml
+2026-06-16 12:46:55.696 - Loading MetaModel file: /opt/carl/configuration/Languages/c/CPlusPlusMetaModel.xml
+2026-06-16 12:46:55.726 - Loading MetaModel file: /opt/carl/configuration/Languages/abap/OpenSQLMetaModel.xml
+2026-06-16 12:46:55.727 - Loading MetaModel file: /opt/carl/configuration/Languages/abap/ABAPMetaModel.xml
+2026-06-16 12:46:55.756 - Loading MetaModel file: /opt/carl/configuration/Languages/abap/ASTABAPMetaModel.xml
+2026-06-16 12:46:55.802 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTANSISQLGenericDatatypeMetaModel.xml
+2026-06-16 12:46:55.809 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTTSQLMetaModel.xml
+2026-06-16 12:46:55.813 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTOracleMetaModel.xml
+2026-06-16 12:46:55.825 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ZOSMetaModel.xml
+2026-06-16 12:46:55.831 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTANSISQLMetaModel.xml
+2026-06-16 12:46:55.860 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/TSQLMetaModel.xml
+2026-06-16 12:46:55.863 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTANSISQLGenericMetaModel.xml
+2026-06-16 12:46:55.866 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTMSMetaModel.xml
+2026-06-16 12:46:55.868 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/OracleTypesMetaModel.xml
+2026-06-16 12:46:55.871 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/SQLMetricMetaModel.xml
+2026-06-16 12:46:55.874 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASEMetaModel.xml
+2026-06-16 12:46:55.879 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTOraclePackagesMetaModel.xml
+2026-06-16 12:46:55.883 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ANSISQLMetaModel.xml
+2026-06-16 12:46:55.891 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTOracleTypesMetaModel.xml
+2026-06-16 12:46:55.894 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTASEMetaModel.xml
+2026-06-16 12:46:55.895 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/OracleDatatypeMetaModel.xml
+2026-06-16 12:46:55.896 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/MSMetaModel.xml
+2026-06-16 12:46:55.901 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/SQLMetaModel.xml
+2026-06-16 12:46:55.907 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/OracleMetaModel.xml
+2026-06-16 12:46:55.918 - Loading MetaModel file: /opt/carl/configuration/Languages/sql/ASTZOSMetaModel.xml
+2026-06-16 12:46:55.920 - Loading MetaModel file: /opt/carl/configuration/Languages/cobol/MainframeMetaModel.xml
+2026-06-16 12:46:55.973 - Loading MetaModel file: /opt/carl/configuration/Languages/text/TEXTMetaModel.xml
+2026-06-16 12:46:55.975 - Loading MetaModel file: /opt/carl/configuration/Languages/web/WebLanguageGroupMetaModel.xml
+2026-06-16 12:46:56.018 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel/configuration/Languages/JEE_QR/JEEMetaModel.xml
+2026-06-16 12:46:56.969 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel/configuration/Languages/HTML5/HTML5ForDotnetMetaModel.xml
+2026-06-16 12:46:56.979 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel/configuration/Languages/HTML5/HTML5ForBackboneMarionetteMetaModel.xml
+2026-06-16 12:46:56.984 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel/configuration/Languages/HTML5/HTML5ForJ2EEMetaModel.xml
+2026-06-16 12:46:56.990 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel/configuration/Languages/HTML5/HTML5ForKnockoutMetaModel.xml
+2026-06-16 12:46:56.992 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel/configuration/Languages/HTML5/HTML5MetaModel.xml
+2026-06-16 12:46:57.356 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/configuration/Languages/SQL/SQLScriptMetaModel.xml
+2026-06-16 12:46:57.402 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/configuration/Languages/SQL/SAPSqlScriptMetaModel.xml
+2026-06-16 12:46:57.405 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/configuration/Languages/SQL/SQLScriptExternalMetaModel.xml
+2026-06-16 12:46:57.423 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel/configuration/Languages/MainframeMissingTable/MainframeMissingTableMetaModel.xml
+2026-06-16 12:46:57.486 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/configuration/InternalPlatformMetaModel.xml
+2026-06-16 12:46:57.809 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel/configuration/Languages/Green/Green_Metrics_MetaModel.xml
+2026-06-16 12:46:57.826 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel/configuration/Languages/CloudReady/CloudReady_Metrics_MetaModel.xml
+2026-06-16 12:46:58.268 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel/configuration/Languages/cobol/MainframeAdditionalMetaModel.xml
+2026-06-16 12:46:58.697 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel/configuration/Languages/ejbassistant/EJBAssistantMetaModel.xml
+2026-06-16 12:46:58.705 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel/configuration/Languages/java/JavaMetaModel.xml
+2026-06-16 12:46:58.786 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel/configuration/Languages/jsp/JSPMetaModel.xml
+2026-06-16 12:46:58.969 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/GenericRPCLinkingMetaModel.xml
+2026-06-16 12:46:58.972 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/IMSLinkingMetaModel.xml
+2026-06-16 12:46:58.974 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/SqlFileQueryLinkingMetaModel.xml
+2026-06-16 12:46:58.976 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/LambdaLinkingMetaModel.xml
+2026-06-16 12:46:58.981 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/WebServiceLinkerMetaModel.xml
+2026-06-16 12:46:59.010 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/IBMLinkingMetaModel.xml
+2026-06-16 12:46:59.012 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/gRPCLinkingMetaModel.xml
+2026-06-16 12:46:59.014 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/ProgramLinkingMetaModel.xml
+2026-06-16 12:46:59.021 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/DWRLinkingMetaModel.xml
+2026-06-16 12:46:59.024 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/SocketLinkingMetaModel.xml
+2026-06-16 12:46:59.029 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/SQLCrudLinkingMetaModel.xml
+2026-06-16 12:46:59.036 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/MainframeLinkingMetaModel.xml
+2026-06-16 12:46:59.040 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/CICSLinkingMetaModel.xml
+2026-06-16 12:46:59.056 - Loading MetaModel file: /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51/configuration/Languages/WebServiceLinker/ServletsMetaModel.xml
+2026-06-16 12:47:00.727 - METAMODEL: Storing Cached Metamodel to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/MetaModelStore.json
+2026-06-16 12:47:00.921 - 
+2026-06-16 12:47:00.921 - Starting the analysis...
+2026-06-16 12:47:00.944 - [START] Retrieve source files from the given input(s)
+2026-06-16 12:47:00.953 - [END] [Duration=8ms] Retrieve source files from the given input(s)
+2026-06-16 12:47:00.953 - [START] Retrieve UA or UI languages
+2026-06-16 12:47:00.953 - Correspondance between techno and extension:
+   * [HTML5] => "/home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel"
+   * [SQLScript] => "/home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel"
+   * [Java] => "/home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel"
+
+2026-06-16 12:47:00.955 - (UA) Retrieving extension for techno SQLScript...
+2026-06-16 12:47:00.968 -    -> Adding agent UA_SQLScript (com.castsoftware.sqlanalyzer)
+2026-06-16 12:47:00.968 - (UA) Retrieving extension for techno HTML5...
+2026-06-16 12:47:00.978 -    -> No agent added for HTML5. The extension is not activated by the given source code.
+2026-06-16 12:47:00.980 - [END] [Duration=27ms] Retrieve UA languages
+2026-06-16 12:47:00.981 - [START] Retrieve non UA languages
+2026-06-16 12:47:00.983 -    -> Adding agent Mainframe (com.castsoftware.mainframe)
+2026-06-16 12:47:00.984 - [START] Retrieve projects for CPP
+2026-06-16 12:47:00.985 -    -> Cannot add agent "com.castsoftware.cpp" => the extension is not present
+2026-06-16 12:47:00.985 - [START] Retrieve projects for ASP
+2026-06-16 12:47:00.986 -    -> Cannot add agent "com.castsoftware.aspanalyzer" => the extension is not present
+2026-06-16 12:47:00.987 - [END] [Duration=5ms] Retrieve non UA languages
+2026-06-16 12:47:00.987 - [START] Prepare environment
+2026-06-16 12:47:03.934 - Warning: Associating QR Id= 7928 with unknown MetaModel Property Id=139108
+2026-06-16 12:47:03.935 -    Repository = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository
+2026-06-16 12:47:03.936 -    Results by QR = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/resultByQualityRule
+2026-06-16 12:47:03.936 -    Results by File = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/resultByFile
+2026-06-16 12:47:03.936 -    Results by FullName = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/resultByFileFullName
+2026-06-16 12:47:03.936 -    Temp = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders
+2026-06-16 12:47:03.936 - [END] [Duration=2949ms] Prepare environment
+2026-06-16 12:47:03.937 - ==================================================================================
+2026-06-16 12:47:03.937 - Default paths:
+2026-06-16 12:47:03.937 -    Current Application: /opt/carl/
+2026-06-16 12:47:03.937 -    Product Install dir: /opt/carl/
+2026-06-16 12:47:03.938 -    Program Data:        /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/CAST/
+2026-06-16 12:47:03.938 -    Work dir:            /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/CAST/
+2026-06-16 12:47:03.938 -    Temp dir:            /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/
+2026-06-16 12:47:03.938 -    Logs:                /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/
+2026-06-16 12:47:03.938 -    LISA:                /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:47:03.938 -    LISA Current:        /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:47:03.939 -    LTSA:                /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:47:03.939 -    LTSA Current:        /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:47:03.939 -    LSA Relative folder: 
+2026-06-16 12:47:03.939 -    Plugins root dirs:   [/opt/carl/Extensions/,/home/carl/extras/extensions/]
+2026-06-16 12:47:03.939 - ==================================================================================
+2026-06-16 12:47:04.154 - 
+2026-06-16 12:47:04.154 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:47:04.155 - [START] Generating Execution plan
+2026-06-16 12:47:04.156 - Number of Carl Agents registered: 20
+2026-06-16 12:47:04.156 - Registered Analyzer:
+2026-06-16 12:47:04.157 - -> com.castsoftware.sqlanalyzer: -Agent 4-
+2026-06-16 12:47:04.158 - -> com.castsoftware.mainframe: -Agent 5-
+2026-06-16 12:47:04.158 - 
+2026-06-16 12:47:04.159 - ==== Execution plan ====
+2026-06-16 12:47:04.159 - <AppLevelBefore>   -Agent 1-  for com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:47:04.160 - <AppLevelBefore>   -Agent 2-  for com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:47:04.160 - <AppLevelBefore>   -Agent 3-  for com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:47:04.160 - <Analyzer>   -Agent 4-  for SQLScript (com.castsoftware.sqlanalyzer)
+2026-06-16 12:47:04.160 -    <MetricsGenerator>   -Agent 6-  for SQLScript
+2026-06-16 12:47:04.161 -    <ExternalLink>   -Agent 8-  for SQLScript
+2026-06-16 12:47:04.161 -    <Link>   -Agent 10-  for SQLScript
+2026-06-16 12:47:04.161 -    <ViolationBuilder>   -Agent 13-  for SQLScript
+2026-06-16 12:47:04.162 - <Analyzer>   -Agent 5-  for Mainframe (com.castsoftware.mainframe)
+2026-06-16 12:47:04.162 -    <MetricsGenerator>   -Agent 7-  for Mainframe
+2026-06-16 12:47:04.162 -    <ExternalLink>   -Agent 9-  for Mainframe
+2026-06-16 12:47:04.162 -    <Link>   -Agent 11-  for Mainframe
+2026-06-16 12:47:04.163 -    <ViolationBuilder>   -Agent 14-  for Mainframe
+2026-06-16 12:47:04.163 - <NaturalMetrics>   -Agent 12-  for CrossTechno
+2026-06-16 12:47:04.164 - <AppLevelAfter>   -Agent 15-  for com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:47:04.164 - <AppLevelAfter>   -Agent 16-  for com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:47:04.164 - <AppLevelAfter>   -Agent 17-  for com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:47:04.165 - <AppLevelAfter>   -Agent 18-  for com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:47:04.165 - <AppLevelAfter>   -Agent 19-  for com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:47:04.165 - <AppLevelAfter>   -Agent 20-  for com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:47:04.166 - ========================
+2026-06-16 12:47:04.166 - [END] Generating Execution plan
+2026-06-16 12:47:04.167 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:47:04.167 - 
+2026-06-16 12:47:04.168 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:47:04.170 - [START]  -Agent 1-  ApplicationLevel_START_com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:47:04.170 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_START_com.castsoftware.perl.runtime.1.1.2.log
+2026-06-16 12:47:04.176 -    -> Launching Agent 1: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_START/com.castsoftware.perl.runtime.1.1.2/AppLevel_com.castsoftware.perl.runtime.1.1.2.xml"
+2026-06-16 12:47:04.177 - [START]  -Agent 3-  ApplicationLevel_START_com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:47:04.178 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_START_com.castsoftware.highlight2mri.1.1.3-funcrel.log
+2026-06-16 12:47:04.183 -    -> Launching Agent 3: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_START/com.castsoftware.highlight2mri.1.1.3-funcrel/AppLevel_com.castsoftware.highlight2mri.1.1.3-funcrel.xml"
+2026-06-16 12:47:04.184 - [START]  -Agent 2-  ApplicationLevel_START_com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:47:04.185 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_START_com.castsoftware.sqlanalyzer.3.8.0-funcrel.log
+2026-06-16 12:47:04.192 -    -> Launching Agent 2: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_START/com.castsoftware.sqlanalyzer.3.8.0-funcrel/AppLevel_com.castsoftware.sqlanalyzer.3.8.0-funcrel.xml"
+2026-06-16 12:47:08.517 - [END] [Duration=4338ms]  -Agent 3-  
+2026-06-16 12:47:08.517 - 
+2026-06-16 12:47:09.304 - [END] [Duration=5119ms]  -Agent 2-  
+2026-06-16 12:47:09.305 - 
+2026-06-16 12:48:57.867 - [END] [Duration=113695ms]  -Agent 1-  
+2026-06-16 12:48:57.868 - 
+2026-06-16 12:48:57.869 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:48:57.871 - [START]  -Agent 4-  com.castsoftware.sqlanalyzer for technology SQLScript
+2026-06-16 12:48:57.871 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForUA_SQLScript.castlog
+2026-06-16 12:48:57.880 -    -> Launching Agent 4: Command Line: "/opt/carl/carlanalyzer" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/UA_SQLScript/carlanalyzer_UA_SQLScript.xml" -z 185 -y "-LOG( /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/logCompatibleAIP_UA_SQLScript.log ,)" -w
+2026-06-16 12:49:09.087 - [END] [Duration=11214ms]  -Agent 4-  
+2026-06-16 12:49:09.089 - 
+2026-06-16 12:49:09.096 - [START]  -Agent 5-  com.castsoftware.mainframe for technology Mainframe
+2026-06-16 12:49:09.099 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForMainframe.castlog
+2026-06-16 12:49:09.109 -    -> Launching Agent 5: Command Line: "/home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel/mainframecmd" "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/Mainframe/mainframecmd.xml" -w
+2026-06-16 12:49:25.105 - [END] [Duration=16005ms]  -Agent 5-  
+2026-06-16 12:49:25.105 - 
+2026-06-16 12:49:25.106 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:25.108 - [START]  -Agent 6-  MetricsGenerator for technology SQLScript
+2026-06-16 12:49:25.109 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_MA_UA_SQLScript.log
+2026-06-16 12:49:25.113 - [START]  -Agent 7-  MetricsGenerator for technology Mainframe
+2026-06-16 12:49:25.114 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_MA_Mainframe.log
+2026-06-16 12:49:25.114 -    -> Launching Agent 6: Command Line: "/opt/carl/carlmetricsgenerator" -d "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/UA_SQLScript" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/UA_SQLScript/carlmetricsgenerator_UA.xml"
+2026-06-16 12:49:25.118 -    -> Launching Agent 7: Command Line: "/opt/carl/carlmetricsgenerator" -d "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/Mainframe" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/Mainframe/carlmetricsgenerator_Mainframe.xml"
+2026-06-16 12:49:28.773 - [END] [Duration=3664ms]  -Agent 6-  
+2026-06-16 12:49:28.774 - 
+2026-06-16 12:49:29.816 - [END] [Duration=4701ms]  -Agent 7-  
+2026-06-16 12:49:29.817 - 
+2026-06-16 12:49:29.817 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:29.819 - [START]  -Agent 8-  ExternalLink for technology SQLScript
+2026-06-16 12:49:29.820 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForUA_SQLScript_ExternalLink.castlog
+2026-06-16 12:49:29.821 - [START]  -Agent 9-  ExternalLink for technology Mainframe
+2026-06-16 12:49:29.822 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForMainframe_ExternalLink.castlog
+2026-06-16 12:49:29.822 -    -> Launching ExternalLink_Mainframe: Command Line: "/home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel/externallinkcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/Mainframe/mainframecmd.xml" -l "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForMainframe_ExternalLink.castlog"
+2026-06-16 12:49:29.822 -    -> Launching ExternalLink_UA_SQLScript: Command Line: "/opt/carl/externallinkcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/UA_SQLScript/carlanalyzer_UA_SQLScript.xml" -l "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/logForUA_SQLScript_ExternalLink.castlog"
+2026-06-16 12:49:31.847 - [END] [Duration=2026ms]  -Agent 8-  
+2026-06-16 12:49:31.847 - 
+2026-06-16 12:49:31.967 - [END] [Duration=2144ms]  -Agent 9-  
+2026-06-16 12:49:31.967 - 
+2026-06-16 12:49:31.971 - [START]  -Agent 10-  Linker for technology SQLScript
+2026-06-16 12:49:31.972 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_Link_UA_SQLScript.log
+2026-06-16 12:49:31.976 -    -> Launching Agent 10: Command Line: "/opt/carl/linker" -l "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_Link_UA_SQLScript.log" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/UA_SQLScript/linker_UA.xml"
+2026-06-16 12:49:33.320 - [END] [Duration=1347ms]  -Agent 10-  
+2026-06-16 12:49:33.320 - 
+2026-06-16 12:49:33.321 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:33.323 - [START]  -Agent 11-  Linker for technology Mainframe
+2026-06-16 12:49:33.324 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_Link_Mainframe.log
+2026-06-16 12:49:33.331 -    -> Launching Agent 11: Command Line: "/home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel/linker" -l "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_Link_Mainframe.log" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/Mainframe/linker_Mainframe.xml"
+2026-06-16 12:49:35.038 - [END] [Duration=1713ms]  -Agent 11-  
+2026-06-16 12:49:35.039 - 
+2026-06-16 12:49:35.039 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:35.040 - [START]  -Agent 12-  NaturalMetrics
+2026-06-16 12:49:35.042 -    -> Launching NaturalMetrics: Command Line: "/opt/carl/carlnaturalmetricsrunner" -batch "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/NaturalMetricsInput.txt" -out "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/NaturalMetrics.datatransfer"
+2026-06-16 12:49:35.085 - [END] [Duration=44ms]  -Agent 12-  
+2026-06-16 12:49:35.085 - 
+2026-06-16 12:49:35.086 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:35.087 - [START]  -Agent 13-  Quality Rules processor for technology SQLScript
+2026-06-16 12:49:35.088 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_QR_SQLScript.log
+2026-06-16 12:49:35.092 -    -> Launching Agent 13: Command Line: "/opt/carl/carlqualityrulegenerator" -d "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript" -r "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository" -f "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/resultByFileFullName" -z 185 -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/UA_SQLScript/CarlQRConfig.xml"
+2026-06-16 12:49:35.094 - [START]  -Agent 14-  Quality Rules processor for technology Mainframe
+2026-06-16 12:49:35.094 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_QR_Mainframe.log
+2026-06-16 12:49:35.098 -    -> Launching Agent 14: Command Line: "/opt/carl/carlqualityrulegenerator" -d "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe" -r "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository" -f "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/resultByFileFullName" -z 185 -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/Mainframe/CarlQRConfig.xml"
+2026-06-16 12:49:37.297 - [END] [Duration=2207ms]  -Agent 13-  
+2026-06-16 12:49:37.297 - 
+2026-06-16 12:49:37.316 - [END] [Duration=2220ms]  -Agent 14-  
+2026-06-16 12:49:37.316 - 
+2026-06-16 12:49:37.318 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:49:37.320 - [START]  -Agent 15-  ApplicationLevel_END_com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:37.322 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.html5.2.3.20-funcrel.log
+2026-06-16 12:49:37.334 - [START]  -Agent 17-  ApplicationLevel_END_com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:37.335 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.internal.platform.0.9.35.log
+2026-06-16 12:49:37.335 -    -> Launching Agent 15: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_END/com.castsoftware.html5.2.3.20-funcrel/AppLevel_com.castsoftware.html5.2.3.20-funcrel.xml"
+2026-06-16 12:49:37.343 - [START]  -Agent 16-  ApplicationLevel_END_com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:37.344 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.sqlanalyzer.3.8.0-funcrel.log
+2026-06-16 12:49:37.345 -    -> Launching Agent 17: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_END/com.castsoftware.internal.platform.0.9.35/AppLevel_com.castsoftware.internal.platform.0.9.35.xml"
+2026-06-16 12:49:37.352 -    -> Launching Agent 16: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_END/com.castsoftware.sqlanalyzer.3.8.0-funcrel/AppLevel_com.castsoftware.sqlanalyzer.3.8.0-funcrel.xml"
+2026-06-16 12:49:37.352 - [START]  -Agent 18-  ApplicationLevel_END_com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:37.353 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.highlight2mri.1.1.3-funcrel.log
+2026-06-16 12:49:37.364 -    -> Launching Agent 18: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_END/com.castsoftware.highlight2mri.1.1.3-funcrel/AppLevel_com.castsoftware.highlight2mri.1.1.3-funcrel.xml"
+2026-06-16 12:49:40.552 - [END] [Duration=3216ms]  -Agent 17-  
+2026-06-16 12:49:40.552 - 
+2026-06-16 12:49:42.832 - [END] [Duration=5509ms]  -Agent 15-  
+2026-06-16 12:49:42.836 - 
+2026-06-16 12:49:42.838 - [START]  -Agent 19-  ApplicationLevel_END_com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:42.839 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.automaticlinksvalidator.1.0.19-funcrel.log
+2026-06-16 12:49:42.855 -    -> Launching Agent 19: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_END/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel/AppLevel_com.castsoftware.automaticlinksvalidator.1.0.19-funcrel.xml"
+2026-06-16 12:49:44.269 - [END] [Duration=6914ms]  -Agent 18-  
+2026-06-16 12:49:44.272 - 
+2026-06-16 12:49:47.784 - [END] [Duration=4945ms]  -Agent 19-  
+2026-06-16 12:49:47.784 - 
+2026-06-16 12:49:56.393 - [END] [Duration=19046ms]  -Agent 16-  
+2026-06-16 12:49:56.397 - 
+2026-06-16 12:49:56.414 - [START]  -Agent 20-  ApplicationLevel_END_com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:56.432 -   ->Logging to file : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_END_com.castsoftware.wbslinker.1.7.51.log
+2026-06-16 12:49:56.459 -    -> Launching Agent 20: Command Line: "/opt/carl/carlapplicationlevelcmd" -c "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/ApplicationLevel_END/com.castsoftware.wbslinker.1.7.51/AppLevel_com.castsoftware.wbslinker.1.7.51.xml"
+2026-06-16 12:50:00.412 - [END] [Duration=3976ms]  -Agent 20-  
+2026-06-16 12:50:00.413 - 
+2026-06-16 12:50:00.414 - [START] Consolidating AppLevel processing
+2026-06-16 12:50:00.426 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/com.castsoftware.sqlanalyzer.3.8.0-funcrel/ApplicationLevel_PropertyIntForLink.json
+2026-06-16 12:50:00.428 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/com.castsoftware.sqlanalyzer.3.8.0-funcrel/ApplicationLevel_CustomLinks.json
+2026-06-16 12:50:00.431 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/com.castsoftware.sqlanalyzer.3.8.0-funcrel/ApplicationLevel_PropertyInt.json
+2026-06-16 12:50:00.433 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/com.castsoftware.sqlanalyzer.3.8.0-funcrel/ApplicationLevel_CustomObjects.json
+2026-06-16 12:50:00.441 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/repository/com.castsoftware.highlight2mri.1.1.3-funcrel/ApplicationLevel_PropertyString.json
+2026-06-16 12:50:00.451 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/indexObjectDescriptor.json
+2026-06-16 12:50:00.455 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/indexObjectDescriptor.json
+2026-06-16 12:50:00.465 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json
+2026-06-16 12:50:00.466 - Loading descriptors from /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json
+2026-06-16 12:50:00.495 - [END] Consolidating AppLevel processing
+2026-06-16 12:50:00.496 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:50:00.496 - ---------------------------------------------------------------------------------------------------
+2026-06-16 12:50:00.497 - [START] Gathering data and dumping results and summaries
+2026-06-16 12:50:00.553 -   -> Loading fullPath for objects from file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/AllTechno/ObjectDescriptors_0.json (1/3)
+2026-06-16 12:50:00.556 -   -> Loading fullPath for objects from file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json (2/3)
+2026-06-16 12:50:00.566 -   -> Loading fullPath for objects from file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (3/3)
+2026-06-16 12:50:01.436 - [END] [Duration=937ms] Gathering data and dumping results and summaries
+2026-06-16 12:50:01.440 - Saving Carl configuration file to: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/config/CarlConfig.xml
+2026-06-16 12:50:01.447 - The file was successfully created!
+2026-06-16 12:50:03.032 - 
+-> Duration : 0h 3m 11s
+
+2026-06-16 12:50:03.053 - 
+2026-06-16 12:50:03.053 - Analysis successfully completed.

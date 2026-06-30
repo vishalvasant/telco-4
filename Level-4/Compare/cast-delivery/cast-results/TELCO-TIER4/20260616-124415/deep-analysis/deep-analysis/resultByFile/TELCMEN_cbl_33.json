@@ -1,0 +1,381 @@
+{
+    "file": "/home/carl/extras/source/ONLINE/TELCMEN.cbl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid STOP RUN (use GOBACK instead)",
+            "ViolationId": 5068,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 119,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 37,
+                            "colStart": 12,
+                            "lineEnd": 37,
+                            "colEnd": 20
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Programs with a very low comment/code ratio (COBOL)",
+            "ViolationId": 5110,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 504,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Programs (COBOL)",
+            "ViolationId": 5114,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 516,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Paragraphs",
+            "ViolationId": 5116,
+            "ViolationsCount": 3,
+            "Violations": [
+                {
+                    "ID": 349,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 54,
+                            "colStart": 8,
+                            "lineEnd": 84,
+                            "colEnd": 25
+                        }
+                    ]
+                },
+                {
+                    "ID": 350,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 39,
+                            "colStart": 8,
+                            "lineEnd": 52,
+                            "colEnd": 21
+                        }
+                    ]
+                },
+                {
+                    "ID": 351,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 30,
+                            "colStart": 8,
+                            "lineEnd": 37,
+                            "colEnd": 21
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 545,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 259,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 19,
+                            "colStart": 8,
+                            "lineEnd": 19,
+                            "colEnd": 55
+                        }
+                    ]
+                },
+                {
+                    "ID": 260,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 18,
+                            "colStart": 8,
+                            "lineEnd": 18,
+                            "colEnd": 55
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Never use incompatible statements with the CICS environment",
+            "ViolationId": 7548,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 159,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 37,
+                            "colStart": 12,
+                            "lineEnd": 37,
+                            "colEnd": 20
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Never truncate data in MOVE statements",
+            "ViolationId": 7688,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 37,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 34,
+                            "colStart": 16,
+                            "lineEnd": 34,
+                            "colEnd": 47
+                        }
+                    ]
+                },
+                {
+                    "ID": 38,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 27,
+                            "colStart": 8,
+                            "lineEnd": 27,
+                            "colEnd": 51
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Working-Storage variables must be initialized before being read",
+            "ViolationId": 8034,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 389,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 47,
+                            "colStart": 31,
+                            "lineEnd": 47,
+                            "colEnd": 38
+                        }
+                    ]
+                },
+                {
+                    "ID": 390,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 58,
+                            "colStart": 35,
+                            "lineEnd": 58,
+                            "colEnd": 42
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid using INITIALIZE statement on data structures",
+            "ViolationId": 8144,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 413,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 40,
+                            "colStart": 12,
+                            "lineEnd": 40,
+                            "colEnd": 34
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "CICS return code should be checked",
+            "ViolationId": 8162,
+            "ViolationsCount": 8,
+            "Violations": [
+                {
+                    "ID": 442,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 80,
+                            "colStart": 37,
+                            "lineEnd": 83,
+                            "colEnd": 28
+                        }
+                    ]
+                },
+                {
+                    "ID": 443,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 77,
+                            "colStart": 37,
+                            "lineEnd": 77,
+                            "colEnd": 45
+                        }
+                    ]
+                },
+                {
+                    "ID": 444,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 73,
+                            "colStart": 30,
+                            "lineEnd": 76,
+                            "colEnd": 28
+                        }
+                    ]
+                },
+                {
+                    "ID": 445,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 68,
+                            "colStart": 30,
+                            "lineEnd": 71,
+                            "colEnd": 28
+                        }
+                    ]
+                },
+                {
+                    "ID": 446,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 63,
+                            "colStart": 30,
+                            "lineEnd": 66,
+                            "colEnd": 28
+                        }
+                    ]
+                },
+                {
+                    "ID": 447,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 55,
+                            "colStart": 22,
+                            "lineEnd": 60,
+                            "colEnd": 20
+                        }
+                    ]
+                },
+                {
+                    "ID": 448,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 49,
+                            "colStart": 29,
+                            "lineEnd": 52,
+                            "colEnd": 20
+                        }
+                    ]
+                },
+                {
+                    "ID": 449,
+                    "violator": 1078,
+                    "violatorAipId": 1518,
+                    "bookmarks": [
+                        {
+                            "lineStart": 43,
+                            "colStart": 22,
+                            "lineEnd": 48,
+                            "colEnd": 20
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+2026-06-16 12:49:37.399 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:37.400 - Current Configuration:
+2026-06-16 12:49:37.402 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:49:37.403 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:49:37.403 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:49:37.404 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:49:37.405 - LSA Relative Folder: com.castsoftware.internal.platform.0.9.35/
+2026-06-16 12:49:37.405 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:49:37.406 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:49:37.406 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:49:37.407 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:37.407 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:37.408 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:49:37.410 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:49:37.411 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:37.412 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:37.416 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:49:37.417 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:49:37.418 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:49:37.419 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:49:37.420 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:49:37.421 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:37.422 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:37.423 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:49:37.424 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:38.788 - Loading MetaModel from cache.
+2026-06-16 12:49:38.789 -     -> MetaModel cached file: '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/MetaModelStore.json'.
+2026-06-16 12:49:39.536 - [START] load python
+2026-06-16 12:49:39.631 - [END] load python
+2026-06-16 12:49:39.632 - [START] register callback
+2026-06-16 12:49:40.305 - [END] register callback
+2026-06-16 12:49:40.305 - ----------------------------------------------------------
+2026-06-16 12:49:40.306 - [START] end_application of module patch_dotnet_project of class PatchingExtension
+2026-06-16 12:49:40.360 - [START] load object, links and properties
+2026-06-16 12:49:40.374 -   -> loading objects from file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:40.399 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:40.419 -   -> loading objects from file: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:40.451 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:40.471 -   Total loaded: 
+2026-06-16 12:49:40.471 -     441 objects
+2026-06-16 12:49:40.472 -     535 links
+2026-06-16 12:49:40.472 -     4126 properties
+2026-06-16 12:49:40.473 - [END] [Duration=103ms] load object, links and properties
+2026-06-16 12:49:40.480 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:40.480 - [END] end_application of module patch_dotnet_project of class PatchingExtension
+2026-06-16 12:49:40.481 - ----------------------------------------------------------
+2026-06-16 12:49:40.482 - [START] end_application of module patch_ua_prodep of class PatchingExtension
+2026-06-16 12:49:40.490 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:40.491 - [WARNING] request : 
+update ProDep pd1 
+set IdProMain = pd2.IdProMain 
+from ProDep pd2 
+where pd1.IdPro in (select IdKey from Keys where ObjTyp = 141813) and 
+      pd1.IdProMain in (select IdKey from Keys where ObjTyp in (select IdTyp from TypCat where IdCatParent = 1000011 and IdTyp != 1000001)) and
+      pd1.IdProMain = pd2.IdPro and 
+      pd2.IdProMain in (select IdKey from Keys where ObjTyp = 1000001);
+      
+2026-06-16 12:49:40.500 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:40.500 - [END] end_application of module patch_ua_prodep of class PatchingExtension

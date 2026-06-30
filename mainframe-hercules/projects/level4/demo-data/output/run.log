@@ -1,0 +1,13 @@
+[20:41:54] === Level-4 legacy file lab ===
+[20:41:54] This script writes .txt files under demo-data/output/ (not Hercules JCL).
+[20:41:54] Input:  /Users/vishal/Desktop/Radiant/AT&T/mainframe-hercules/projects/level4/demo-data/input
+[20:41:54] Output: /Users/vishal/Desktop/Radiant/AT&T/mainframe-hercules/projects/level4/demo-data/output
+[20:41:54] STEP TELCDR01 — CDR load (TELDAY01 STEP010)
+[20:41:54]   CDR rated: 4  errors: 1
+[20:41:54] STEP TELAGG01 — usage aggregation
+[20:41:54] STEP TELRAT01 — rating
+[20:41:54] STEP TELBIL01 — bill finalization
+[20:41:54] STEP TELPAY01 — payment posting
+[20:41:54]   Bill BILL00001000: amount_due 50.34 -> 25.17
+[20:41:54] STEP TELGDG01 — archive generation +1
+[20:41:54] === File lab complete ===

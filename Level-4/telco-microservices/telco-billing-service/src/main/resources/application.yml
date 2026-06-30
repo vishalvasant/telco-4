@@ -1,0 +1,20 @@
+server:
+  port: 8084
+spring:
+  application:
+    name: telco-billing-service
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:telco}
+    username: ${DB_USER:telco}
+    password: ${DB_PASSWORD:telco}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+telco:
+  rating-service-url: ${RATING_SERVICE_URL:http://localhost:8083}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

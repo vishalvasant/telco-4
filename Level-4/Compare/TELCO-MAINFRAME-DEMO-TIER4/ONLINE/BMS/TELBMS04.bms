@@ -1,0 +1,69 @@
+         TITLE 'TELBMS04 - MAIN MENU MAPSET'
+***********************************************************************
+* MAPSET:  TELBMS04                                                   *
+* MAP:     TELMMEN                                                    *
+* PURPOSE: MAIN MENU SCREEN - ENTRY POINT FOR ALL ONLINE FUNCTIONS   *
+* USED BY: TELCMEN                                                    *
+***********************************************************************
+TELBMS04 DFHMSD TYPE=&SYSPARM,                                         X
+               LANG=COBOL,                                             X
+               MODE=INOUT,                                             X
+               TERM=3270-2,                                            X
+               CTRL=FREEKB,                                            X
+               STORAGE=AUTO,                                           X
+               TIOAPFX=YES
+*
+TELMMEN  DFHMDI SIZE=(24,80),                                          X
+               LINE=1,                                                 X
+               COLUMN=1
+*
+         DFHMDF POS=(1,1),                                             X
+               LENGTH=79,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='TELCO BILLING SYSTEM                 MAIN MENU'
+*
+         DFHMDF POS=(5,20),                                            X
+               LENGTH=40,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='TELCO BILLING AND ACCOUNT MANAGEMENT    '
+*
+         DFHMDF POS=(8,20),                                            X
+               LENGTH=35,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='1. SUBSCRIBER INQUIRY               '
+*
+         DFHMDF POS=(9,20),                                            X
+               LENGTH=35,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='2. PAYMENT PROCESSING               '
+*
+         DFHMDF POS=(10,20),                                           X
+               LENGTH=35,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='X. EXIT                             '
+*
+         DFHMDF POS=(14,20),                                           X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='SELECTION:  '
+*
+SELECT   DFHMDF POS=(14,33),                                           X
+               LENGTH=1,                                               X
+               ATTRB=(NORM,UNPROT,IC)
+*
+         DFHMDF POS=(14,35),                                           X
+               LENGTH=1,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL=' '
+*
+MSG      DFHMDF POS=(22,1),                                            X
+               LENGTH=60,                                              X
+               ATTRB=(BRT,PROT)
+*
+         DFHMDF POS=(24,1),                                            X
+               LENGTH=79,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='ENTER=SELECT  PF3=EXIT'
+*
+         DFHMSD TYPE=FINAL
+         END

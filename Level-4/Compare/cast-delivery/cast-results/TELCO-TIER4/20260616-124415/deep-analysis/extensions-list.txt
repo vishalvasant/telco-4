@@ -1,0 +1,17 @@
+com.castsoftware.automaticlinksvalidator @ 1.0.19-funcrel
+com.castsoftware.datacolumnaccess @ 2.2.4-funcrel
+com.castsoftware.highlight2mri @ 1.1.3-funcrel
+com.castsoftware.html5 @ 2.3.20-funcrel
+com.castsoftware.internal.platform @ 0.9.35
+com.castsoftware.java.config.tcc @ 1.3.1-funcrel
+com.castsoftware.java.internal.grep @ 1.0.1-funcrel
+com.castsoftware.jee @ 2.0.17-funcrel
+com.castsoftware.jeerules @ 2.1.6-funcrel
+com.castsoftware.mainframe @ 2.2.9-funcrel
+com.castsoftware.mainframe.missingtable @ 1.0.4-funcrel
+com.castsoftware.mainframe.sensitivedata @ 1.0.0-funcrel
+com.castsoftware.perl.runtime @ 1.1.2
+com.castsoftware.qualitystandards @ 20260615.0.0-funcrel
+com.castsoftware.securityanalyzer @ 1.2.0-funcrel
+com.castsoftware.sqlanalyzer @ 3.8.0-funcrel
+com.castsoftware.wbslinker @ 1.7.51

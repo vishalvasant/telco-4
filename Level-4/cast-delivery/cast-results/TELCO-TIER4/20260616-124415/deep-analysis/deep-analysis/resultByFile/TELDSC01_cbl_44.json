@@ -1,0 +1,151 @@
+{
+    "file": "/home/carl/extras/source/BATCH/TELDSC01.cbl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid undocumented Paragraphs",
+            "ViolationId": 5116,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 297,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 53,
+                            "colStart": 8,
+                            "lineEnd": 57,
+                            "colEnd": 19
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 556,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 231,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 47,
+                            "colStart": 12,
+                            "lineEnd": 47,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 232,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 29,
+                            "colStart": 8,
+                            "lineEnd": 29,
+                            "colEnd": 54
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid accessing data by using the position and length",
+            "ViolationId": 7558,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 84,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 81,
+                            "colStart": 18,
+                            "lineEnd": 81,
+                            "colEnd": 35
+                        }
+                    ]
+                },
+                {
+                    "ID": 85,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 80,
+                            "colStart": 15,
+                            "lineEnd": 80,
+                            "colEnd": 32
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid calling programs statically",
+            "ViolationId": 8146,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 415,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 56,
+                            "colStart": 12,
+                            "lineEnd": 56,
+                            "colEnd": 61
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid using STRING without overflow check",
+            "ViolationId": 8470,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 451,
+                    "violator": 1128,
+                    "violatorAipId": 1531,
+                    "bookmarks": [
+                        {
+                            "lineStart": 85,
+                            "colStart": 16,
+                            "lineEnd": 87,
+                            "colEnd": 41
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

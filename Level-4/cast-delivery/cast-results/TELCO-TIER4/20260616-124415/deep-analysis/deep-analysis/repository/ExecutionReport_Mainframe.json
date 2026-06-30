@@ -1,0 +1,15 @@
+{
+    "emitters": [
+        {
+            "name": "Mainframe",
+            "messages": [
+                {
+                    "time": "2026-06-16 12:49:24.968",
+                    "type": "Mem Snapshot",
+                    "mem": "378470400",
+                    "msg": "saving ObjectDescriptors_1.json"
+                }
+            ]
+        }
+    ]
+}

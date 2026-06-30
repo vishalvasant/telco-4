@@ -1,0 +1,142 @@
+ 2026-06-16 12:49:14.289683	Information	MODULMSG ; Job execution	Start loading Metamodel	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:15.784682	Information	MODULMSG ; Job execution	Metamodel loaded	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:17.017226	Information	MODULMSG ; Job execution	[] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/jee.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:17.831183	Information	MODULMSG ; Job execution	[] extension loaded:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/jee.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:17.831598	Information	MODULMSG ; Job execution	[] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/add_get_ua_options.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:17.838123	Information	MODULMSG ; Job execution	[] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/patch_dotnet_project.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:18.096492	Information	MODULMSG ; Job execution	[] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/patch_ua_prodep.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:18.338005	Information	MODULMSG ; Job execution	[] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/dotnet.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:19.319217	Information	MODULMSG ; Job execution	[] extension loaded:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/dotnet.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:19.319849	Information	MODULMSG ; Job execution	[] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/add_get_extensions.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:19.404704	Information	MODULMSG ; Job execution	[] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/universal.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:20.390735	Information	MODULMSG ; Job execution	[] extension loaded:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/universal.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:20.391180	Information	MODULMSG ; Job execution	[] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/cast_upgrade_1_6_22.py	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:22.155657	Information	MODULMSG ; Job execution	Saving for Carl in directory : '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis'	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:22.162397		MODULMSG ; Job execution	Mainframe.12: Analyzing CICS Map definition TELBMS04.BMS File (1/4).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/ONLINE/BMS/TELBMS04.bms
+ 2026-06-16 12:49:22.173386		MODULMSG ; Job execution	Mainframe.12: Analyzing CICS Map definition TELBMS03.BMS File (2/4).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/ONLINE/BMS/TELBMS03.bms
+ 2026-06-16 12:49:22.185784		MODULMSG ; Job execution	Mainframe.12: Analyzing CICS Map definition TELBMS02.BMS File (3/4).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/ONLINE/BMS/TELBMS02.bms
+ 2026-06-16 12:49:22.197213		MODULMSG ; Job execution	Mainframe.12: Analyzing CICS Map definition TELBMS01.BMS File (4/4).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/ONLINE/BMS/TELBMS01.bms
+ 2026-06-16 12:49:22.215407		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELVSM05 File (1/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/VSAM/TELVSM05.jcl
+ 2026-06-16 12:49:22.235855		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELVSM04 File (2/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/VSAM/TELVSM04.jcl
+ 2026-06-16 12:49:22.252279		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELVSM03 File (3/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/VSAM/TELVSM03.jcl
+ 2026-06-16 12:49:22.267254		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELVSM02 File (4/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/VSAM/TELVSM02.jcl
+ 2026-06-16 12:49:22.284150		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELVSM01 File (5/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/VSAM/TELVSM01.jcl
+ 2026-06-16 12:49:22.298257		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELSRT01 File (6/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELSRT01.jcl
+ 2026-06-16 12:49:22.311547		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELRST01 File (7/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELRST01.jcl
+ 2026-06-16 12:49:22.339256		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELRAT01 File (8/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELRAT01.jcl
+ 2026-06-16 12:49:22.387812		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELRACF File (9/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELRACF.jcl
+ 2026-06-16 12:49:22.437605		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELPAY01 File (10/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELPAY01.jcl
+ 2026-06-16 12:49:22.495884		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELMTH01 File (11/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELMTH01.jcl
+ 2026-06-16 12:49:22.564993		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELHLASM File (12/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELHLASM.jcl
+ 2026-06-16 12:49:22.607137		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELGDG01 File (13/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELGDG01.jcl
+ 2026-06-16 12:49:22.692782		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELDISP01 File (14/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELDISP01.jcl
+ 2026-06-16 12:49:22.715274		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELDAY01 File (15/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELDAY01.jcl
+ 2026-06-16 12:49:22.753762		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELCICS File (16/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELCICS.jcl
+ 2026-06-16 12:49:22.788782		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELBIL01 File (17/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/TELBIL01.jcl
+ 2026-06-16 12:49:22.827405		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Job TELBND01 File (20/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/DB2/TELBND01.jcl
+ 2026-06-16 12:49:22.848755		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Procedure TELBILPR File (19/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/PROCS/TELBILPR.jcl
+ 2026-06-16 12:49:22.858966		MODULMSG ; Job execution	Mainframe.12: Analyzing JCL Procedure TELRATPR File (18/20).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/JCL/PROCS/TELRATPR.jcl
+ 2026-06-16 12:49:23.405446	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Cobol Program 'DFHCSDUP'. 	0 ; 0	0		0	[Module name]	3	1		/home/carl/extras/source/JCL/TELCICS.jcl
+ 2026-06-16 12:49:23.407495	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve JCL Control Card 'TELPKDEC'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:23.408997	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Cobol Program 'IEWL'. 	0 ; 0	0		0	[Module name]	17	1		/home/carl/extras/source/JCL/TELHLASM.jcl
+ 2026-06-16 12:49:23.411066	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Cobol Program 'ASMA90'. 	0 ; 0	0		0	[Module name]	4	1		/home/carl/extras/source/JCL/TELHLASM.jcl
+ 2026-06-16 12:49:23.413576	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve JCL Control Card 'RUNSTATS'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:23.414570	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Cobol Program 'TELDSP01'. 	0 ; 0	0		0	[Module name]	26	1		/home/carl/extras/source/JCL/TELPAY01.jcl
+ 2026-06-16 12:49:23.429944		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELAGG01 File (1/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELAGG01.cbl
+ 2026-06-16 12:49:23.622891		MODULMSG ; Job execution	Parsing Datasensitive File 'PCIDSS_Keywords.datasensitive'	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/DataSafety
+ 2026-06-16 12:49:23.623114	Error	MODULMSG ; Job execution	Cannot read file content whose path is '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/DataSafety/PCIDSS_Keywords.datasensitive'. The file could not be located.	0 ; 0	0	src/CodeReader.cpp	27	[Module name]	0	0		
+ 2026-06-16 12:49:23.624396		MODULMSG ; Job execution	Parsing Datasensitive File 'GDPR_Keywords.datasensitive'	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/DataSafety
+ 2026-06-16 12:49:23.624551	Error	MODULMSG ; Job execution	Cannot read file content whose path is '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/DataSafety/GDPR_Keywords.datasensitive'. The file could not be located.	0 ; 0	0	src/CodeReader.cpp	27	[Module name]	0	0		
+ 2026-06-16 12:49:23.631288	Information	MODULMSG ; Job execution	    Inference Engine Options	0 ; 0	0	src/InfEngManager.cpp	782	[Module name]	0	0		
+ 2026-06-16 12:49:23.631612	Information	MODULMSG ; Job execution	        Use Inference Engine=Yes	0 ; 0	0	src/InfEngManager.cpp	784	[Module name]	0	0		
+ 2026-06-16 12:49:23.631840	Information	MODULMSG ; Job execution	        Procedure Call Depth=500	0 ; 0	0	src/InfEngManager.cpp	789	[Module name]	0	0		
+ 2026-06-16 12:49:23.632059	Information	MODULMSG ; Job execution	        String Concatenation=1000	0 ; 0	0	src/InfEngManager.cpp	792	[Module name]	0	0		
+ 2026-06-16 12:49:23.632262	Information	MODULMSG ; Job execution	        Local Procedure Complexity=100000	0 ; 0	0	src/InfEngManager.cpp	795	[Module name]	0	0		
+ 2026-06-16 12:49:23.632454	Information	MODULMSG ; Job execution	        ACTIVATE_TRACE_INFENG=No	0 ; 0	0	src/InfEngManager.cpp	798	[Module name]	0	0		
+ 2026-06-16 12:49:23.651097	Information	MODULMSG ; Job execution	[MAv3] Metric Assistant process launched	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:23.663016		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELBIL01 File (2/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELBIL01.cbl
+ 2026-06-16 12:49:23.666249	Warning	MODULMSG ; Job execution	Mainframe.02: Cannot resolve Copybook SQLCA.	0 ; 0	0		0	[Module name]	42	6		/home/carl/extras/source/BATCH/TELBIL01.cbl
+ 2026-06-16 12:49:23.725005	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Entry or program 'TELPKDEC'. 	0 ; 0	0		0	[Module name]	162	17		/home/carl/extras/source/BATCH/TELBIL01.cbl
+ 2026-06-16 12:49:23.744905		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELCDR01 File (3/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.780249	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'CDR-SEQ-NUM'.	0 ; 0	0		0	[Module name]	173	55		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.781021	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'CDR-UNRATED'.	0 ; 0	0		0	[Module name]	154	16		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.781902	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'CDR-TYPE-INTL'.	0 ; 0	0		0	[Module name]	142	41		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.782234	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'CDR-TYPE-ROAM-DATA'.	0 ; 0	0		0	[Module name]	141	41		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.782502	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'CDR-TYPE-ROAM-VOICE'.	0 ; 0	0		0	[Module name]	140	41		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.782777	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'CDR-TYPE-SMS'.	0 ; 0	0		0	[Module name]	139	41		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.783061	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'CDR-TYPE-DATA'.	0 ; 0	0		0	[Module name]	138	42		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.783290	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'CDR-TYPE-VOICE'.	0 ; 0	0		0	[Module name]	138	19		/home/carl/extras/source/BATCH/TELCDR01.cbl
+ 2026-06-16 12:49:23.822443		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELDEAD1 File (4/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELDEAD1.cbl
+ 2026-06-16 12:49:23.879840		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELDEAD2 File (5/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELDEAD2.cbl
+ 2026-06-16 12:49:23.913636		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELDEAD3 File (6/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELDEAD3.cbl
+ 2026-06-16 12:49:23.953736		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELDISP01 File (7/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELDISP01.cbl
+ 2026-06-16 12:49:24.010950		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELDSC01 File (8/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELDSC01.cbl
+ 2026-06-16 12:49:24.031565	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Entry or program 'TELR'. 	0 ; 0	0		0	[Module name]	90	21		/home/carl/extras/source/BATCH/TELDSC01.cbl
+ 2026-06-16 12:49:24.032838	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Entry or program 'AT01'. 	0 ; 0	0		0	[Module name]	90	21		/home/carl/extras/source/BATCH/TELDSC01.cbl
+ 2026-06-16 12:49:24.040628		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELEXT01 File (9/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELEXT01.cbl
+ 2026-06-16 12:49:24.080935		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELGDG01 File (10/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELGDG01.cbl
+ 2026-06-16 12:49:24.116370		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELJUL01 File (11/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELJUL01.cbl
+ 2026-06-16 12:49:24.142307		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELMTH01 File (12/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELMTH01.cbl
+ 2026-06-16 12:49:24.170602		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELPAY01 File (13/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELPAY01.cbl
+ 2026-06-16 12:49:24.222622		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELRAT01 File (14/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELRAT01.cbl
+ 2026-06-16 12:49:24.249259	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Paragraph 'PROCEED'. 	0 ; 0	0		0	[Module name]	146	41		/home/carl/extras/source/BATCH/TELRAT01.cbl
+ 2026-06-16 12:49:24.249941	Warning	MODULMSG ; Job execution	Mainframe.03: Ambiguous resolution of Data 'PLAN-MONTHLY-FEE'.	0 ; 0	0		0	[Module name]	140	17		/home/carl/extras/source/BATCH/TELRAT01.cbl
+ 2026-06-16 12:49:24.278917		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELTAX01 File (15/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/BATCH/TELTAX01.cbl
+ 2026-06-16 12:49:24.302021		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELCICS1 File (16/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/ONLINE/TELCICS1.cbl
+ 2026-06-16 12:49:24.358577	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve CICS Transaction 'TINQ'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.361176	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Common category for all CICS datasets 'TELSUBFN'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.362747	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Common category for all CICS datasets 'TELBILLN'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.381195		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELCICS2 File (17/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/ONLINE/TELCICS2.cbl
+ 2026-06-16 12:49:24.407911	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve CICS Transaction 'TPAY'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.408457	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve Common category for all CICS datasets 'TELPAYFN'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.419976		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELCICS3 File (18/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/ONLINE/TELCICS3.cbl
+ 2026-06-16 12:49:24.439189	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve CICS Transient Data 'TELAUDT'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.448349		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol Program TELCMEN File (19/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/ONLINE/TELCMEN.cbl
+ 2026-06-16 12:49:24.468439	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve CICS Transaction 'TMEN'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.478306		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook BILLREC File (20/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/BILLREC.cpy
+ 2026-06-16 12:49:24.482241		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook CDRRECRD File (21/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy
+ 2026-06-16 12:49:24.485505		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook COMMAREA File (22/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/COMMAREA.cpy
+ 2026-06-16 12:49:24.489766		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook DCLBILLS File (23/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy
+ 2026-06-16 12:49:24.493450		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook DCLPAYS File (24/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/DCLPAYS.cpy
+ 2026-06-16 12:49:24.496730		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook DCLRATES File (25/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/DCLRATES.cpy
+ 2026-06-16 12:49:24.499035		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook DCLSUBS File (26/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/DCLSUBS.cpy
+ 2026-06-16 12:49:24.501126		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook ERRCODES File (27/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/ERRCODES.cpy
+ 2026-06-16 12:49:24.503108		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook PLANREC File (28/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/PLANREC.cpy
+ 2026-06-16 12:49:24.505213		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook SUBRECRD File (29/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy
+ 2026-06-16 12:49:24.507284		MODULMSG ; Job execution	Mainframe.12: Analyzing Cobol CopyBook WRKSTORE File (30/30).	0 ; 0	0		0	[Module name]	0	0		/home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy
+ 2026-06-16 12:49:24.931230	Information	MODULMSG ; Job execution	Ending External Link processing	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.996558		MODULMSG ; Job execution	-------------------------------------------------------------------	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.996826		MODULMSG ; Job execution	List of Missing/Unresolved Objects	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.997079		MODULMSG ; Job execution	-------------------------------------------------------------------	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.997315	Warning	MODULMSG ; Job execution	Mainframe.02: Cannot resolve Copybook SQLCA.	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.997570	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Cobol Program	ASMA90'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.997839	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Entry or program	AT01'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.998103	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Cobol Program	DFHCSDUP'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.998331	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Cobol Program	IEWL'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.998546	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'JCL Control Card	RUNSTATS'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.998782	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'CICS Transient Data	TELAUDT'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.999035	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Common category for all CICS datasets	TELBILLN'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.999264	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Cobol Program	TELDSP01'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.999497	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Common category for all CICS datasets	TELPAYFN'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.999720	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'JCL Control Card	TELPKDEC'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:24.999952	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Entry or program	TELR'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:25.000200	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'Common category for all CICS datasets	TELSUBFN'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:25.000437	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'CICS Transaction	TINQ'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:25.000649	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'CICS Transaction	TMEN'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:25.000939	Warning	MODULMSG ; Job execution	Mainframe.09: Cannot resolve  'CICS Transaction	TPAY'. 	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:25.001171		MODULMSG ; Job execution	-------------------------------------------------------------------	0 ; 0	0		0	[Module name]	0	0		
+ 2026-06-16 12:49:25.001993		MODULMSG ; Job execution	Inference Engine resolution statistics
+- COBOL dynamic call resolution and paragraph call graph : 
+      - 100% on string concatenation
+      - 100% on procedure call depth
+- Paragraph cyclic calls detection :
+      - 100% on string concatenation
+      - 100% on procedure call depth
+      - 100% on local procedure complexity
+- Uninitialized COBOL variables detection :
+      - 100% on string concatenation
+      - 99% on procedure call depth
+      - 100% on local procedure complexity
+- OPEN in loop detection : 
+      - 100% on string concatenation
+      - 100% on procedure call depth	0 ; 0	0		0	[Module name]	0	0		

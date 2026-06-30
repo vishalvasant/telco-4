@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<setup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0.0.0">
+  <associations package="Base_Java_Communication_RPC" version="24.0.0.0" date="Mon Jan 06 2025" xsi:noNamespaceSchemaLocation="CAST-Sets.xsd">
+    <association>
+      <set name="StandardEndPointRPCJava" type="Transaction end points">
+        <selection-criteria subobjects="no" externalobjects="yes">
+          <property name="type" operator="eq">
+            <value>JV_METHOD</value>
+          </property>
+          <property name="fullname" operator="eq">
+            <value>brave.rpc.RpcResponse.request</value>
+            <value>com.google.rpc.RequestInfo.writeTo</value>
+            <value>com.google.rpc.ResourceInfo.writeTo</value>
+            <value>com.google.rpc.context.Request.writeTo</value>
+            <value>com.google.rpc.context.Resource.writeTo</value>
+            <value>com.google.rpc.context.Response.writeTo</value>
+            <value>com.sun.xml.rpc.client.dii.BasicCall.invoke</value>
+            <value>com.sun.xml.rpc.client.dii.CallInvocationHandler.invoke</value>
+            <value>com.sun.xml.rpc.client.http.HttpClientTransport.invoke</value>
+            <value>com.sun.xml.rpc.client.local.LocalClientTransport.invoke</value>
+            <value>org.apache.xmlrpc.client.GzipReqWriter.write</value>
+            <value>org.apache.xmlrpc.client.LocalServer.execute</value>
+            <value>org.apache.xmlrpc.client.ReqWriterImpl.write</value>
+            <value>org.apache.xmlrpc.client.XmlRpcClient.execute</value>
+            <value>org.apache.xmlrpc.client.XmlRpcClient.executeAsync</value>
+            <value>org.apache.xmlrpc.client.XmlRpcClientWorker.execute</value>
+            <value>org.apache.xmlrpc.client.util.ClientFactory.invoke</value>
+            <value>org.apache.xmlrpc.serializer.XmlRpcWriter.write</value>
+            <value>org.apache.xmlrpc.server.ReflectiveXmlRpcHandler.execute</value>
+            <value>org.apache.xmlrpc.server.XmlRpcLocalStreamServer.execute</value>
+            <value>org.apache.xmlrpc.server.XmlRpcServer.execute</value>
+            <value>org.apache.xmlrpc.server.XmlRpcServerWorker.execute</value>
+            <value>org.apache.xmlrpc.server.XmlRpcStreamServer.execute</value>
+            <value>org.apache.xmlrpc.webserver.HttpServletRequestImpl.read</value>
+            <value>org.apache.xmlrpc.webserver.ServletOutputStreamImpl.write</value>
+            <value>org.apache.xmlrpc.webserver.XmlRpcServletServer.execute</value>
+            <value>org.springframework.remoting.jaxrpc.JaxRpcPortClientInterceptor.invoke</value>
+            <value>org.springframework.transaction.interceptor.TransactionInterceptor.invoke</value>
+            <value>org.springframework.transaction.support.TransactionTemplate.execute</value>
+            <value>org.springframework.web.servlet.view.tiles.ComponentControllerSupport.execute</value>
+            <value>org.springframework.web.struts.DelegatingActionProxy.execute</value>
+          </property>
+        </selection-criteria>
+      </set>
+      <attribute name="Contribute">
+        <value>1</value>
+      </attribute>
+      <attribute name="DET">
+        <value>1</value>
+      </attribute>
+    </association>
+  </associations>
+  <prefixes version="1.0.0.0"/>
+</setup>

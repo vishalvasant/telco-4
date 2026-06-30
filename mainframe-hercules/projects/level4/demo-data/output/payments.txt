@@ -1,0 +1,2 @@
+# payment_id|bill_id|msisdn|amount|method|new_amount_due
+PAY000001|BILL00001000|15551234001|25.17|CC|25.17

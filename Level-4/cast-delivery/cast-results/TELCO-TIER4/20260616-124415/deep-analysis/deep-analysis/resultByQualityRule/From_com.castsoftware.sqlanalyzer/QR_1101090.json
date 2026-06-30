@@ -1,0 +1,23 @@
+{
+    "ViolationName": "Avoid Tables without a clustered Index",
+    "ViolationId": 1101090,
+    "Violations": [
+        {
+            "violator": 149,
+            "violatorAipId": 31,
+            "bookmarks": [
+                {
+                    "ID": 567,
+                    "file": "/home/carl/extras/source/DB2/TELDDL01.sql",
+                    "fileId": 12,
+                    "fileAipId": 12,
+                    "objectAipId": 31,
+                    "lineStart": 113,
+                    "colStart": 1,
+                    "lineEnd": 114,
+                    "colEnd": 1
+                }
+            ]
+        }
+    ]
+}

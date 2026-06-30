@@ -1,0 +1,101 @@
+<?xml version="1.0"?>
+<setup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0.0.0">
+  <associations package="Base_Java_communication_SSH" version="121.0.0.0" date="Mon Jan 06 2025" xsi:noNamespaceSchemaLocation="CAST-Sets.xsd">
+    <association>
+      <set name="StandardEndPointSSHJava" type="Transaction end points">
+        <selection-criteria subobjects="no" externalobjects="yes">
+          <property name="type" operator="eq">
+            <value>JV_METHOD</value>
+          </property>
+          <property name="fullname" operator="eq">
+            <value>ch.ethz.ssh2.HTTPProxyData.HTTPProxyData</value>
+            <value>ch.ethz.ssh2.LocalStreamForwarder.getOutputStream</value>
+            <value>ch.ethz.ssh2.SCPClient.get</value>
+            <value>ch.ethz.ssh2.SCPClient.put</value>
+            <value>ch.ethz.ssh2.SCPInputStream.SCPInputStream</value>
+            <value>ch.ethz.ssh2.SCPInputStream.read</value>
+            <value>ch.ethz.ssh2.SFTPInputStream.read</value>
+            <value>ch.ethz.ssh2.SFTPv3Client.createFile</value>
+            <value>ch.ethz.ssh2.SFTPv3Client.createFileTruncate</value>
+            <value>ch.ethz.ssh2.SFTPv3Client.readLink</value>
+            <value>ch.ethz.ssh2.SFTPv3Client.rm</value>
+            <value>ch.ethz.ssh2.transport.TransportConnection.sendMessage</value>
+            <value>com.jcraft.jsch.Channel.MyPipedInputStream.read</value>
+            <value>com.jcraft.jsch.ChannelSftp.put</value>
+            <value>com.jcraft.jsch.ChannelSftp.readlink</value>
+            <value>com.jcraft.jsch.ChannelSftp.rm</value>
+            <value>net.schmizz.sshj.sftp.SFTPClient.get</value>
+            <value>net.schmizz.sshj.sftp.SFTPClient.readlink</value>
+            <value>net.schmizz.sshj.sftp.SFTPClient.rm</value>
+            <value>net.schmizz.sshj.sftp.SFTPFileTransfer.download</value>
+            <value>net.schmizz.sshj.sftp.StatefulSFTPClient.get</value>
+            <value>net.schmizz.sshj.sftp.StatefulSFTPClient.rm</value>
+            <value>org.apache.sshd.scp.client.AbstractScpClient.upload</value>
+            <value>org.apache.sshd.scp.client.DefaultScpClient.upload</value>
+            <value>org.apache.sshd.scp.client.ScpRemote2RemoteTransferHelper.transferFile</value>
+            <value>org.apache.sshd.scp.common.ScpHelper.receive</value>
+            <value>org.apache.sshd.scp.common.ScpHelper.receiveDir</value>
+            <value>org.apache.sshd.scp.common.ScpHelper.receiveFile</value>
+            <value>org.apache.sshd.scp.common.ScpHelper.receiveFileStream</value>
+            <value>org.apache.sshd.scp.common.ScpHelper.receiveStream</value>
+            <value>org.apache.sshd.scp.common.ScpHelper.send</value>
+            <value>org.apache.sshd.scp.common.ScpHelper.sendFile</value>
+            <value>org.apache.sshd.scp.common.ScpHelper.sendStream</value>
+            <value>org.apache.sshd.scp.common.helpers.DefaultScpFileOpener.openRead</value>
+            <value>org.apache.sshd.scp.server.InputStreamReader.read</value>
+            <value>org.apache.sshd.sftp.client.extensions.helpers.CopyDataExtensionImpl.CopyDataExtensionImpl</value>
+            <value>org.apache.sshd.sftp.client.extensions.helpers.CopyDataExtensionImpl.copyData</value>
+            <value>org.apache.sshd.sftp.client.extensions.helpers.CopyFileExtensionImpl.copyFile</value>
+            <value>org.apache.sshd.sftp.client.fs.SftpFileSystemProvider.copy</value>
+            <value>org.apache.sshd.sftp.client.fs.SftpFileSystemProvider.delete</value>
+            <value>org.apache.sshd.sftp.client.fs.SftpFileSystemProvider.move</value>
+            <value>org.apache.sshd.sftp.client.fs.SftpFileSystemProvider.newFileChannel</value>
+            <value>org.apache.sshd.sftp.client.fs.SftpFileSystemProvider.write</value>
+            <value>org.apache.sshd.sftp.client.fs.Wrapper.read</value>
+            <value>org.apache.sshd.sftp.client.fs.Wrapper.receive</value>
+            <value>org.apache.sshd.sftp.client.fs.Wrapper.remove</value>
+            <value>org.apache.sshd.sftp.client.fs.Wrapper.send</value>
+            <value>org.apache.sshd.sftp.client.fs.Wrapper.write</value>
+            <value>org.apache.sshd.sftp.client.impl.AbstractSftpClient.read</value>
+            <value>org.apache.sshd.sftp.client.impl.AbstractSftpClient.write</value>
+            <value>org.apache.sshd.sftp.client.impl.DefaultSftpClient.receive</value>
+            <value>org.apache.sshd.sftp.client.impl.DefaultSftpClient.send</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpChannelSubsystem.write</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpInputStreamAsync.SftpInputStreamAsync</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpInputStreamAsync.read</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpOutputStreamAsync.write</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpRemotePathChannel.read</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpRemotePathChannel.transferFrom</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpRemotePathChannel.transferTo</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpRemotePathChannel.truncate</value>
+            <value>org.apache.sshd.sftp.client.impl.SftpRemotePathChannel.write</value>
+            <value>org.apache.sshd.sftp.server.FileHandle.read</value>
+            <value>org.apache.sshd.sftp.server.FileHandle.write</value>
+            <value>org.apache.sshd.sftp.server.SftpSubsystem.data</value>
+            <value>org.apache.sshd.sftp.server.SftpSubsystemFactory.SftpSubsystemFactory</value>
+            <value>org.eclipse.jgit.transport.ssh.jsch.JschFtpChannel.put</value>
+            <value>org.eclipse.jgit.transport.sshd.SshdExecProcess.SshdExecProcess</value>
+            <value>org.eclipse.jgit.transport.sshd.SshdExecProcess.destroy</value>
+            <value>org.eclipse.jgit.transport.sshd.SshdExecProcess.getOutputStream</value>
+            <value>org.eclipse.jgit.transport.sshd.SshdFtpChannel.put</value>
+            <value>socks.ProxyMessage.read</value>
+            <value>socks.ProxyMessage.write</value>
+            <value>socks.Socks4Message.read</value>
+            <value>socks.Socks4Message.write</value>
+            <value>socks.Socks5DatagramSocket.receive</value>
+            <value>socks.Socks5DatagramSocket.send</value>
+            <value>socks.Socks5Message.read</value>
+            <value>socks.Socks5Message.write</value>
+          </property>
+        </selection-criteria>
+      </set>
+      <attribute name="Contribute">
+        <value>1</value>
+      </attribute>
+      <attribute name="DET">
+        <value>1</value>
+      </attribute>
+    </association>
+  </associations>
+  <prefixes version="1.0.0.0"/>
+</setup>

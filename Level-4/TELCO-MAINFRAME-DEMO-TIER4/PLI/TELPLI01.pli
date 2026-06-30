@@ -1,0 +1,67 @@
+/*================================================================*/
+/* MODULE:  TELPLI01                                              */
+/* PURPOSE: PL/I STUB - TAP RECORD FORMATTER                     */
+/*          FORMATS CDRs INTO TAP3 (TRANSFERRED ACCOUNT          */
+/*          PROCEDURE) FORMAT FOR INTER-CARRIER SETTLEMENT        */
+/*                                                                */
+/* STATUS:  REFERENCE ARTIFACT ONLY                              */
+/*          THIS PROGRAM EXISTS IN THE PRODUCTION LOAD LIBRARY   */
+/*          BUT IS CALLED DYNAMICALLY FROM TELDEAD1 (DEAD CODE)  */
+/*          IT DEMONSTRATES A MIXED-LANGUAGE ESTATE:             */
+/*          COBOL + PL/I + HLASM IN THE SAME APPLICATION         */
+/*                                                                */
+/* CAST IMPACT: SHOWS AS MIXED-LANGUAGE DEPENDENCY               */
+/*              PL/I ANALYSIS REQUIRES SEPARATE CAST ANALYZER    */
+/*================================================================*/
+
+TELPLI01: PROCEDURE (INREC, OUTREC, RETLEN) OPTIONS(MAIN REENTRANT);
+
+   DCL INREC    CHAR(200)  BASED(P_INREC);
+   DCL OUTREC   CHAR(300)  BASED(P_OUTREC);
+   DCL RETLEN   FIXED BIN(31) BYADDR;
+   DCL P_INREC  POINTER;
+   DCL P_OUTREC POINTER;
+
+   DCL 01 CDR_INPUT BASED(P_INREC),
+       02 CDR_SEQ_NUM    CHAR(12),
+       02 CDR_MSISDN     CHAR(15),
+       02 CDR_TYPE       CHAR(2),
+       02 CDR_START_DATE PIC'99999999',
+       02 CDR_START_TIME PIC'999999',
+       02 CDR_NETWORK_ID CHAR(6),
+       02 CDR_DETAIL     CHAR(60),
+       02 FILLER_CDR     CHAR(84);
+
+   DCL 01 TAP_OUTPUT BASED(P_OUTREC),
+       02 TAP_HEADER,
+          03 TAP_RECORD_TYPE    CHAR(3)   INIT('CDR'),
+          03 TAP_VERSION        CHAR(3)   INIT('311'),
+          03 TAP_SENDER_ID      CHAR(5)   INIT('TELCO'),
+          03 TAP_RECIPIENT_ID   CHAR(5),
+          03 TAP_SEQUENCE_NUM   PIC'999999999',
+       02 TAP_BODY,
+          03 TAP_MSISDN         CHAR(15),
+          03 TAP_CALL_DATE      CHAR(8),
+          03 TAP_CALL_TIME      CHAR(6),
+          03 TAP_DURATION_SECS  PIC'999999',
+          03 TAP_CHARGE_USD     PIC'99999999',  /* CENTS */
+          03 TAP_CURRENCY_CODE  CHAR(3)   INIT('USD'),
+          03 FILLER_TAP         CHAR(247);
+
+   DCL CHARGE_IN_CENTS FIXED DEC(9,0);
+
+   /* MAP INPUT CDR TO TAP OUTPUT FORMAT */
+   TAP_MSISDN      = CDR_MSISDN;
+   TAP_CALL_DATE   = CDR_START_DATE;
+   TAP_CALL_TIME   = CDR_START_TIME;
+   TAP_RECIPIENT_ID = CDR_NETWORK_ID;
+
+   /* CONVERT CHARGE TO INTEGER CENTS FOR TAP FORMAT */
+   CHARGE_IN_CENTS = 0;   /* SIMPLIFIED - REAL IMPL READS CHARGE FIELD */
+   TAP_CHARGE_USD  = CHARGE_IN_CENTS;
+
+   RETLEN = 300;
+
+   RETURN;
+
+END TELPLI01;

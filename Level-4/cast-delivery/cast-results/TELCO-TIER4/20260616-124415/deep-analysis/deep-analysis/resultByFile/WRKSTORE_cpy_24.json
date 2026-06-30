@@ -1,0 +1,149 @@
+{
+    "file": "/home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy",
+    "ViolationList": [
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 8,
+            "Violations": [
+                {
+                    "ID": 203,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 45,
+                            "colStart": 8,
+                            "lineEnd": 45,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 204,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 44,
+                            "colStart": 8,
+                            "lineEnd": 44,
+                            "colEnd": 65
+                        }
+                    ]
+                },
+                {
+                    "ID": 205,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 43,
+                            "colStart": 8,
+                            "lineEnd": 43,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 213,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 23,
+                            "colStart": 8,
+                            "lineEnd": 23,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 214,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 22,
+                            "colStart": 8,
+                            "lineEnd": 22,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 215,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 21,
+                            "colStart": 8,
+                            "lineEnd": 21,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 216,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 20,
+                            "colStart": 8,
+                            "lineEnd": 20,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 217,
+                    "violator": 1148,
+                    "violatorAipId": 1536,
+                    "bookmarks": [
+                        {
+                            "lineStart": 19,
+                            "colStart": 8,
+                            "lineEnd": 19,
+                            "colEnd": 54
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "A copybook should not includes other copybooks",
+            "ViolationId": 7696,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 391,
+                    "violator": 1026,
+                    "violatorAipId": 1506,
+                    "bookmarks": [
+                        {
+                            "lineStart": 31,
+                            "colStart": 7,
+                            "lineEnd": 31,
+                            "colEnd": 25
+                        }
+                    ]
+                },
+                {
+                    "ID": 392,
+                    "violator": 1026,
+                    "violatorAipId": 1506,
+                    "bookmarks": [
+                        {
+                            "lineStart": 27,
+                            "colStart": 7,
+                            "lineEnd": 27,
+                            "colEnd": 25
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

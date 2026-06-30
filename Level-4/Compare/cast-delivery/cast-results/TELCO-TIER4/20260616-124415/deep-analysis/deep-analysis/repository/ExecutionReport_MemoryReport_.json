@@ -1,0 +1,15 @@
+{
+    "emitters": [
+        {
+            "name": "MemoryReport_",
+            "messages": [
+                {
+                    "time": "2026-06-16 12:49:08.290",
+                    "type": "Mem Snapshot",
+                    "mem": "393347072",
+                    "msg": "saving ObjectDescriptors_1.json"
+                }
+            ]
+        }
+    ]
+}

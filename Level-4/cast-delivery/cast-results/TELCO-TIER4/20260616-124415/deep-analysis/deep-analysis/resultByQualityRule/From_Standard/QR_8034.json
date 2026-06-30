@@ -1,0 +1,637 @@
+{
+    "PropertyName": "CAST_COBOL_Metric_AccessToUninitializedVariable.number",
+    "PropertyId": 139414,
+    "ViolationName": "Working-Storage variables must be initialized before being read",
+    "ViolationId": 8034,
+    "Violations": [
+        {
+            "violator": 1156,
+            "violatorAipId": 1538,
+            "bookmarks": [
+                {
+                    "ID": 354,
+                    "file": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+                    "fileId": 1156,
+                    "fileAipId": 1538,
+                    "objectAipId": 1538,
+                    "lineStart": 147,
+                    "colStart": 19,
+                    "lineEnd": 147,
+                    "colEnd": 33
+                }
+            ]
+        },
+        {
+            "violator": 1156,
+            "violatorAipId": 1538,
+            "bookmarks": [
+                {
+                    "ID": 355,
+                    "file": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+                    "fileId": 1156,
+                    "fileAipId": 1538,
+                    "objectAipId": 1538,
+                    "lineStart": 148,
+                    "colStart": 23,
+                    "lineEnd": 148,
+                    "colEnd": 37
+                }
+            ]
+        },
+        {
+            "violator": 1156,
+            "violatorAipId": 1538,
+            "bookmarks": [
+                {
+                    "ID": 356,
+                    "file": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+                    "fileId": 1156,
+                    "fileAipId": 1538,
+                    "objectAipId": 1538,
+                    "lineStart": 176,
+                    "colStart": 15,
+                    "lineEnd": 176,
+                    "colEnd": 29
+                }
+            ]
+        },
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 357,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1537,
+                    "objectAipId": 1537,
+                    "lineStart": 197,
+                    "colStart": 21,
+                    "lineEnd": 197,
+                    "colEnd": 34
+                }
+            ]
+        },
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 358,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1537,
+                    "objectAipId": 1537,
+                    "lineStart": 197,
+                    "colStart": 36,
+                    "lineEnd": 197,
+                    "colEnd": 48
+                }
+            ]
+        },
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 359,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1537,
+                    "objectAipId": 1537,
+                    "lineStart": 197,
+                    "colStart": 50,
+                    "lineEnd": 197,
+                    "colEnd": 67
+                }
+            ]
+        },
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 360,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1537,
+                    "objectAipId": 1537,
+                    "lineStart": 198,
+                    "colStart": 27,
+                    "lineEnd": 198,
+                    "colEnd": 44
+                }
+            ]
+        },
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 361,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1537,
+                    "objectAipId": 1537,
+                    "lineStart": 199,
+                    "colStart": 21,
+                    "lineEnd": 199,
+                    "colEnd": 39
+                }
+            ]
+        },
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 362,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1537,
+                    "objectAipId": 1537,
+                    "lineStart": 199,
+                    "colStart": 41,
+                    "lineEnd": 199,
+                    "colEnd": 57
+                }
+            ]
+        },
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 363,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1537,
+                    "objectAipId": 1537,
+                    "lineStart": 200,
+                    "colStart": 21,
+                    "lineEnd": 200,
+                    "colEnd": 36
+                }
+            ]
+        },
+        {
+            "violator": 1140,
+            "violatorAipId": 1534,
+            "bookmarks": [
+                {
+                    "ID": 364,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD2.cbl",
+                    "fileId": 1140,
+                    "fileAipId": 1534,
+                    "objectAipId": 1534,
+                    "lineStart": 133,
+                    "colStart": 40,
+                    "lineEnd": 133,
+                    "colEnd": 55
+                }
+            ]
+        },
+        {
+            "violator": 1136,
+            "violatorAipId": 1533,
+            "bookmarks": [
+                {
+                    "ID": 365,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+                    "fileId": 1136,
+                    "fileAipId": 1533,
+                    "objectAipId": 1533,
+                    "lineStart": 118,
+                    "colStart": 19,
+                    "lineEnd": 118,
+                    "colEnd": 31
+                }
+            ]
+        },
+        {
+            "violator": 1136,
+            "violatorAipId": 1533,
+            "bookmarks": [
+                {
+                    "ID": 366,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+                    "fileId": 1136,
+                    "fileAipId": 1533,
+                    "objectAipId": 1533,
+                    "lineStart": 119,
+                    "colStart": 25,
+                    "lineEnd": 119,
+                    "colEnd": 37
+                }
+            ]
+        },
+        {
+            "violator": 1120,
+            "violatorAipId": 1529,
+            "bookmarks": [
+                {
+                    "ID": 367,
+                    "file": "/home/carl/extras/source/BATCH/TELGDG01.cbl",
+                    "fileId": 1120,
+                    "fileAipId": 1529,
+                    "objectAipId": 1529,
+                    "lineStart": 101,
+                    "colStart": 39,
+                    "lineEnd": 101,
+                    "colEnd": 56
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 368,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 86,
+                    "colStart": 31,
+                    "lineEnd": 86,
+                    "colEnd": 38
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 369,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 97,
+                    "colStart": 35,
+                    "lineEnd": 97,
+                    "colEnd": 42
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 370,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 101,
+                    "colStart": 15,
+                    "lineEnd": 101,
+                    "colEnd": 22
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 371,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 126,
+                    "colStart": 32,
+                    "lineEnd": 126,
+                    "colEnd": 39
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 372,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 129,
+                    "colStart": 21,
+                    "lineEnd": 129,
+                    "colEnd": 28
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 373,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 159,
+                    "colStart": 36,
+                    "lineEnd": 159,
+                    "colEnd": 43
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 374,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 161,
+                    "colStart": 15,
+                    "lineEnd": 161,
+                    "colEnd": 22
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 375,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 165,
+                    "colStart": 40,
+                    "lineEnd": 165,
+                    "colEnd": 47
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 376,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 167,
+                    "colStart": 19,
+                    "lineEnd": 167,
+                    "colEnd": 26
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 377,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 189,
+                    "colStart": 31,
+                    "lineEnd": 189,
+                    "colEnd": 38
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 378,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 198,
+                    "colStart": 31,
+                    "lineEnd": 198,
+                    "colEnd": 38
+                }
+            ]
+        },
+        {
+            "violator": 1089,
+            "violatorAipId": 1521,
+            "bookmarks": [
+                {
+                    "ID": 379,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                    "fileId": 1089,
+                    "fileAipId": 1521,
+                    "objectAipId": 1521,
+                    "lineStart": 75,
+                    "colStart": 31,
+                    "lineEnd": 75,
+                    "colEnd": 38
+                }
+            ]
+        },
+        {
+            "violator": 1089,
+            "violatorAipId": 1521,
+            "bookmarks": [
+                {
+                    "ID": 380,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                    "fileId": 1089,
+                    "fileAipId": 1521,
+                    "objectAipId": 1521,
+                    "lineStart": 86,
+                    "colStart": 35,
+                    "lineEnd": 86,
+                    "colEnd": 42
+                }
+            ]
+        },
+        {
+            "violator": 1089,
+            "violatorAipId": 1521,
+            "bookmarks": [
+                {
+                    "ID": 381,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                    "fileId": 1089,
+                    "fileAipId": 1521,
+                    "objectAipId": 1521,
+                    "lineStart": 106,
+                    "colStart": 37,
+                    "lineEnd": 106,
+                    "colEnd": 44
+                }
+            ]
+        },
+        {
+            "violator": 1089,
+            "violatorAipId": 1521,
+            "bookmarks": [
+                {
+                    "ID": 382,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                    "fileId": 1089,
+                    "fileAipId": 1521,
+                    "objectAipId": 1521,
+                    "lineStart": 107,
+                    "colStart": 15,
+                    "lineEnd": 107,
+                    "colEnd": 22
+                }
+            ]
+        },
+        {
+            "violator": 1089,
+            "violatorAipId": 1521,
+            "bookmarks": [
+                {
+                    "ID": 383,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                    "fileId": 1089,
+                    "fileAipId": 1521,
+                    "objectAipId": 1521,
+                    "lineStart": 149,
+                    "colStart": 17,
+                    "lineEnd": 149,
+                    "colEnd": 33
+                }
+            ]
+        },
+        {
+            "violator": 1089,
+            "violatorAipId": 1521,
+            "bookmarks": [
+                {
+                    "ID": 384,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                    "fileId": 1089,
+                    "fileAipId": 1521,
+                    "objectAipId": 1521,
+                    "lineStart": 157,
+                    "colStart": 33,
+                    "lineEnd": 157,
+                    "colEnd": 40
+                }
+            ]
+        },
+        {
+            "violator": 1085,
+            "violatorAipId": 1520,
+            "bookmarks": [
+                {
+                    "ID": 385,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS3.cbl",
+                    "fileId": 1085,
+                    "fileAipId": 1520,
+                    "objectAipId": 1520,
+                    "lineStart": 60,
+                    "colStart": 31,
+                    "lineEnd": 60,
+                    "colEnd": 38
+                }
+            ]
+        },
+        {
+            "violator": 1085,
+            "violatorAipId": 1520,
+            "bookmarks": [
+                {
+                    "ID": 386,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS3.cbl",
+                    "fileId": 1085,
+                    "fileAipId": 1520,
+                    "objectAipId": 1520,
+                    "lineStart": 67,
+                    "colStart": 36,
+                    "lineEnd": 67,
+                    "colEnd": 43
+                }
+            ]
+        },
+        {
+            "violator": 1085,
+            "violatorAipId": 1520,
+            "bookmarks": [
+                {
+                    "ID": 387,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS3.cbl",
+                    "fileId": 1085,
+                    "fileAipId": 1520,
+                    "objectAipId": 1520,
+                    "lineStart": 69,
+                    "colStart": 15,
+                    "lineEnd": 69,
+                    "colEnd": 22
+                }
+            ]
+        },
+        {
+            "violator": 1085,
+            "violatorAipId": 1520,
+            "bookmarks": [
+                {
+                    "ID": 388,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS3.cbl",
+                    "fileId": 1085,
+                    "fileAipId": 1520,
+                    "objectAipId": 1520,
+                    "lineStart": 70,
+                    "colStart": 65,
+                    "lineEnd": 70,
+                    "colEnd": 72
+                }
+            ]
+        },
+        {
+            "violator": 1078,
+            "violatorAipId": 1518,
+            "bookmarks": [
+                {
+                    "ID": 389,
+                    "file": "/home/carl/extras/source/ONLINE/TELCMEN.cbl",
+                    "fileId": 1078,
+                    "fileAipId": 1518,
+                    "objectAipId": 1518,
+                    "lineStart": 47,
+                    "colStart": 31,
+                    "lineEnd": 47,
+                    "colEnd": 38
+                }
+            ]
+        },
+        {
+            "violator": 1078,
+            "violatorAipId": 1518,
+            "bookmarks": [
+                {
+                    "ID": 390,
+                    "file": "/home/carl/extras/source/ONLINE/TELCMEN.cbl",
+                    "fileId": 1078,
+                    "fileAipId": 1518,
+                    "objectAipId": 1518,
+                    "lineStart": 58,
+                    "colStart": 35,
+                    "lineEnd": 58,
+                    "colEnd": 42
+                }
+            ]
+        }
+    ]
+}

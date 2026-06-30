@@ -1,0 +1,25 @@
+{
+    "file": "/home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy",
+    "ViolationList": [
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 195,
+                    "violator": 1152,
+                    "violatorAipId": 1537,
+                    "bookmarks": [
+                        {
+                            "lineStart": 39,
+                            "colStart": 12,
+                            "lineEnd": 39,
+                            "colEnd": 55
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

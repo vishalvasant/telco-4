@@ -1,0 +1,33 @@
+2026-06-16 12:49:25.189 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:25.190 - Current Configuration:
+2026-06-16 12:49:25.191 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:49:25.191 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:49:25.192 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:49:25.192 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:49:25.192 - LSA Relative Folder: <none>
+2026-06-16 12:49:25.193 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:49:25.194 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:49:25.194 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:49:25.195 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:25.195 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:25.196 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:49:25.196 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:49:25.197 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:25.197 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:25.198 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:49:25.198 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:49:25.198 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:49:25.199 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:49:25.200 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:49:25.200 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:25.201 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:25.201 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:49:25.202 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:25.290 - Loading MetaModel from cache.
+2026-06-16 12:49:25.681 - processing files...
+2026-06-16 12:49:25.697 - [MAv2] Initialization in progress. . .
+2026-06-16 12:49:28.233 - [MAv2] Initialization done
+2026-06-16 12:49:28.235 - [MAv2] Processing in progress. . .
+2026-06-16 12:49:28.276 - Object id: 12, name: TELDDL01.sql, type: sourceFile - Processed with SUCCESS...
+2026-06-16 12:49:28.283 - [MAv2] Processing done (1 processed)
+2026-06-16 12:49:28.528 - Metrics Generator ended with success.

@@ -1,0 +1,229 @@
+{
+    "PropertyName": "CAST_MetricAssistant_numberOfComputeStatementForOnlyOneElementaryArithmeticOperation.numberCSForOnlyOneEAO",
+    "PropertyId": 138996,
+    "ViolationName": "Avoid using COMPUTE statement for elementary arithmetic operation",
+    "ViolationId": 7754,
+    "Violations": [
+        {
+            "violator": 1156,
+            "violatorAipId": 1538,
+            "bookmarks": [
+                {
+                    "ID": 160,
+                    "file": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+                    "fileId": 1156,
+                    "fileAipId": 1538,
+                    "objectAipId": 1538,
+                    "lineStart": 117,
+                    "colStart": 12,
+                    "lineEnd": 117,
+                    "colEnd": 62
+                }
+            ]
+        },
+        {
+            "violator": 1144,
+            "violatorAipId": 1535,
+            "bookmarks": [
+                {
+                    "ID": 161,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD1.cbl",
+                    "fileId": 1144,
+                    "fileAipId": 1535,
+                    "objectAipId": 1535,
+                    "lineStart": 124,
+                    "colStart": 12,
+                    "lineEnd": 126,
+                    "colEnd": 40
+                }
+            ]
+        },
+        {
+            "violator": 1144,
+            "violatorAipId": 1535,
+            "bookmarks": [
+                {
+                    "ID": 162,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD1.cbl",
+                    "fileId": 1144,
+                    "fileAipId": 1535,
+                    "objectAipId": 1535,
+                    "lineStart": 102,
+                    "colStart": 20,
+                    "lineEnd": 104,
+                    "colEnd": 32
+                }
+            ]
+        },
+        {
+            "violator": 1144,
+            "violatorAipId": 1535,
+            "bookmarks": [
+                {
+                    "ID": 163,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD1.cbl",
+                    "fileId": 1144,
+                    "fileAipId": 1535,
+                    "objectAipId": 1535,
+                    "lineStart": 98,
+                    "colStart": 20,
+                    "lineEnd": 100,
+                    "colEnd": 32
+                }
+            ]
+        },
+        {
+            "violator": 1144,
+            "violatorAipId": 1535,
+            "bookmarks": [
+                {
+                    "ID": 164,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD1.cbl",
+                    "fileId": 1144,
+                    "fileAipId": 1535,
+                    "objectAipId": 1535,
+                    "lineStart": 94,
+                    "colStart": 20,
+                    "lineEnd": 96,
+                    "colEnd": 32
+                }
+            ]
+        },
+        {
+            "violator": 1140,
+            "violatorAipId": 1534,
+            "bookmarks": [
+                {
+                    "ID": 165,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD2.cbl",
+                    "fileId": 1140,
+                    "fileAipId": 1534,
+                    "objectAipId": 1534,
+                    "lineStart": 122,
+                    "colStart": 20,
+                    "lineEnd": 122,
+                    "colEnd": 66
+                }
+            ]
+        },
+        {
+            "violator": 1140,
+            "violatorAipId": 1534,
+            "bookmarks": [
+                {
+                    "ID": 166,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD2.cbl",
+                    "fileId": 1140,
+                    "fileAipId": 1534,
+                    "objectAipId": 1534,
+                    "lineStart": 118,
+                    "colStart": 20,
+                    "lineEnd": 118,
+                    "colEnd": 66
+                }
+            ]
+        },
+        {
+            "violator": 1140,
+            "violatorAipId": 1534,
+            "bookmarks": [
+                {
+                    "ID": 167,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD2.cbl",
+                    "fileId": 1140,
+                    "fileAipId": 1534,
+                    "objectAipId": 1534,
+                    "lineStart": 97,
+                    "colStart": 16,
+                    "lineEnd": 98,
+                    "colEnd": 57
+                }
+            ]
+        },
+        {
+            "violator": 1136,
+            "violatorAipId": 1533,
+            "bookmarks": [
+                {
+                    "ID": 168,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+                    "fileId": 1136,
+                    "fileAipId": 1533,
+                    "objectAipId": 1533,
+                    "lineStart": 135,
+                    "colStart": 12,
+                    "lineEnd": 135,
+                    "colEnd": 60
+                }
+            ]
+        },
+        {
+            "violator": 1104,
+            "violatorAipId": 1525,
+            "bookmarks": [
+                {
+                    "ID": 169,
+                    "file": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+                    "fileId": 1104,
+                    "fileAipId": 1525,
+                    "objectAipId": 1525,
+                    "lineStart": 168,
+                    "colStart": 16,
+                    "lineEnd": 170,
+                    "colEnd": 57
+                }
+            ]
+        },
+        {
+            "violator": 1104,
+            "violatorAipId": 1525,
+            "bookmarks": [
+                {
+                    "ID": 170,
+                    "file": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+                    "fileId": 1104,
+                    "fileAipId": 1525,
+                    "objectAipId": 1525,
+                    "lineStart": 158,
+                    "colStart": 16,
+                    "lineEnd": 160,
+                    "colEnd": 56
+                }
+            ]
+        },
+        {
+            "violator": 1097,
+            "violatorAipId": 1523,
+            "bookmarks": [
+                {
+                    "ID": 171,
+                    "file": "/home/carl/extras/source/BATCH/TELTAX01.cbl",
+                    "fileId": 1097,
+                    "fileAipId": 1523,
+                    "objectAipId": 1523,
+                    "lineStart": 53,
+                    "colStart": 12,
+                    "lineEnd": 54,
+                    "colEnd": 41
+                }
+            ]
+        },
+        {
+            "violator": 1085,
+            "violatorAipId": 1520,
+            "bookmarks": [
+                {
+                    "ID": 172,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS3.cbl",
+                    "fileId": 1085,
+                    "fileAipId": 1520,
+                    "objectAipId": 1520,
+                    "lineStart": 48,
+                    "colStart": 12,
+                    "lineEnd": 49,
+                    "colEnd": 45
+                }
+            ]
+        }
+    ]
+}

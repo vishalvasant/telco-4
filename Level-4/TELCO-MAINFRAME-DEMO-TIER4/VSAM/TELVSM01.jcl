@@ -1,0 +1,45 @@
+//TELVSM01 JOB (TELCO,VSAM),'DEFINE CDR VSAM FILES',
+//             CLASS=A,MSGCLASS=X,MSGLEVEL=(1,1)
+//*
+//* JOB:     TELVSM01
+//* PURPOSE: DEFINE CDR VSAM FILES
+//*          TELCDRIN - CDR INPUT ESDS (APPEND-ONLY)
+//*          TELCDRFN - CDR RATED KSDS (KEY=CDR-SEQ-NUM)
+//*
+//STEP010  EXEC PGM=IDCAMS
+//SYSPRINT DD SYSOUT=*
+//SYSIN    DD *
+  DELETE TELCO.CDR.INPUT.ESDS CLUSTER PURGE
+  SET MAXCC = 0
+
+  DEFINE CLUSTER -
+    (NAME(TELCO.CDR.INPUT.ESDS) -
+     ESDS                       -
+     RECORDSIZE(200 200)        -
+     CYLINDERS(200 50)          -
+     BUFFERSPACE(32768)         -
+     SHAREOPTIONS(2 3)          -
+     OWNER(TELCO)               -
+     CATALOG(TELCO.UCAT))       -
+   DATA -
+    (NAME(TELCO.CDR.INPUT.ESDS.DATA))
+
+  DELETE TELCO.CDR.RATED.KSDS CLUSTER PURGE
+  SET MAXCC = 0
+
+  DEFINE CLUSTER -
+    (NAME(TELCO.CDR.RATED.KSDS)  -
+     INDEXED                      -
+     KEYS(12 0)                   -  /* CDR-SEQ-NUM 12 BYTES AT OFFSET 0 */
+     RECORDSIZE(200 200)          -
+     CYLINDERS(500 100)           -
+     FREESPACE(10 5)              -
+     BUFFERSPACE(65536)           -
+     SHAREOPTIONS(2 3)            -
+     OWNER(TELCO)                 -
+     CATALOG(TELCO.UCAT))         -
+   DATA -
+    (NAME(TELCO.CDR.RATED.KSDS.DATA)) -
+   INDEX -
+    (NAME(TELCO.CDR.RATED.KSDS.INDEX) -
+     CYLINDERS(10 2))

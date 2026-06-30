@@ -1,0 +1,130 @@
+2026-06-16 12:48:57.919 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:48:57.920 - Current Configuration:
+2026-06-16 12:48:57.920 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:48:57.921 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:48:57.921 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:48:57.921 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:48:57.922 - LSA Relative Folder: <none>
+2026-06-16 12:48:57.922 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:48:57.922 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:48:57.923 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:48:57.923 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:48:57.923 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:48:57.923 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:48:57.924 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:48:57.924 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:48:57.924 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:48:57.925 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:48:57.925 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:48:57.925 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:48:57.926 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:48:57.926 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:48:57.927 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:48:57.928 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:48:57.928 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:48:57.931 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:48:57.931 - CarlAnalyzer has been launched with config = /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/UA_SQLScript/carlanalyzer_UA_SQLScript.xml
+2026-06-16 12:48:57.932 - [START] Launch analyzer for technology 
+2026-06-16 12:48:57.932 -   -> Loading configuration
+2026-06-16 12:48:59.283 - Loading MetaModel from cache.
+2026-06-16 12:48:59.283 -     -> MetaModel cached file: '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/MetaModelStore.json'.
+2026-06-16 12:48:59.589 - /builds/szuDDh7ag/0/castsoftware/carl/framework/conan/p/b/castf1306b2fdda2f6/b/Extensibility/src/Plugin.cppload python
+2026-06-16 12:48:59.641 - /builds/szuDDh7ag/0/castsoftware/carl/framework/conan/p/b/castf1306b2fdda2f6/b/Extensibility/src/Plugin.cpp load python done
+2026-06-16 12:48:59.718 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/analyser.py
+2026-06-16 12:49:00.240 - [] extension loaded:/home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/analyser.py
+2026-06-16 12:49:00.241 - [] extension loaded:/home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/analyser.py
+2026-06-16 12:49:00.241 - [] extension loaded:/home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/analyser.py
+2026-06-16 12:49:00.242 - [] extension loaded:/home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/analyser.py
+2026-06-16 12:49:00.245 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel/missing_objects.py
+2026-06-16 12:49:00.896 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/jee.py
+2026-06-16 12:49:02.011 - [] extension loaded:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/jee.py
+2026-06-16 12:49:02.012 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/add_get_ua_options.py
+2026-06-16 12:49:02.017 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/patch_dotnet_project.py
+2026-06-16 12:49:02.277 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/patch_ua_prodep.py
+2026-06-16 12:49:02.700 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/dotnet.py
+2026-06-16 12:49:03.868 - [] extension loaded:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/dotnet.py
+2026-06-16 12:49:03.869 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/add_get_extensions.py
+2026-06-16 12:49:03.953 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/universal.py
+2026-06-16 12:49:05.501 - [] extension loaded:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/universal.py
+2026-06-16 12:49:05.502 - [] extension to load:/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35/cast_upgrade_1_6_22.py
+2026-06-16 12:49:07.222 - [com.castsoftware.sqlanalyzer] Data Column Access is activated
+2026-06-16 12:49:07.258 - [com.castsoftware.internal.platform] {'SQLScript': Option(extensions=['.bdy', '.datasensitive', '.db2', '.ddl', '.dml', '.fnc', '.gdpr', '.lf', '.lf38', '.mysql', '.pck', '.pf', '.pf38', '.pgsql', '.pkb', '.pkg', '.pks', '.plb', '.pls', '.plsql', '.spc', '.sql', '.sqlt', '.sqltablesize', '.src', '.tab', '.tpb', '.tps', '.trg', '.trigddl', '.tsql', '.uaxdirectory', '.udf', '.viewddl', '.viw', '.vw'], sources=[])}
+2026-06-16 12:49:07.265 - [com.castsoftware.sqlanalyzer] Scanning folders for additional files...
+2026-06-16 12:49:07.265 - [com.castsoftware.sqlanalyzer] Scanned.
+2026-06-16 12:49:07.468 - Saving for Carl in directory : '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis'
+2026-06-16 12:49:07.478 - [com.castsoftware.sqlanalyzer] Loaded GDPR values :
+2026-06-16 12:49:07.480 - [com.castsoftware.sqlanalyzer]   name : Sensitive
+2026-06-16 12:49:07.480 - [com.castsoftware.sqlanalyzer]   firstname : Sensitive
+2026-06-16 12:49:07.481 - [com.castsoftware.sqlanalyzer]   first-name : Sensitive
+2026-06-16 12:49:07.482 - [com.castsoftware.sqlanalyzer]   lastname : Sensitive
+2026-06-16 12:49:07.483 - [com.castsoftware.sqlanalyzer]   last-name : Sensitive
+2026-06-16 12:49:07.483 - [com.castsoftware.sqlanalyzer]   phone : Sensitive
+2026-06-16 12:49:07.484 - [com.castsoftware.sqlanalyzer]   phoneno : Sensitive
+2026-06-16 12:49:07.484 - [com.castsoftware.sqlanalyzer]   phone-no : Sensitive
+2026-06-16 12:49:07.485 - [com.castsoftware.sqlanalyzer]   phonenb : Sensitive
+2026-06-16 12:49:07.485 - [com.castsoftware.sqlanalyzer]   phone-number : Sensitive
+2026-06-16 12:49:07.486 - [com.castsoftware.sqlanalyzer]   pan : Very sensitive
+2026-06-16 12:49:07.487 - [com.castsoftware.sqlanalyzer]   cardholdername : Very sensitive
+2026-06-16 12:49:07.488 - [com.castsoftware.sqlanalyzer]   cardholder-name : Very sensitive
+2026-06-16 12:49:07.488 - [com.castsoftware.sqlanalyzer]   expirationdate : Very sensitive
+2026-06-16 12:49:07.489 - [com.castsoftware.sqlanalyzer]   expiration-date : Very sensitive
+2026-06-16 12:49:07.492 - [com.castsoftware.sqlanalyzer]   servicecode : Very sensitive
+2026-06-16 12:49:07.499 - [com.castsoftware.sqlanalyzer]   service-code : Very sensitive
+2026-06-16 12:49:07.500 - [com.castsoftware.sqlanalyzer]   idcard : Very sensitive
+2026-06-16 12:49:07.500 - [com.castsoftware.sqlanalyzer]   passport : Very sensitive
+2026-06-16 12:49:07.501 - [com.castsoftware.sqlanalyzer]   ssid : Very sensitive
+2026-06-16 12:49:07.502 - [com.castsoftware.sqlanalyzer]   address : Sensitive
+2026-06-16 12:49:07.503 - [com.castsoftware.sqlanalyzer]   login : Very sensitive
+2026-06-16 12:49:07.504 - [com.castsoftware.sqlanalyzer]   password : Very sensitive
+2026-06-16 12:49:07.505 - [com.castsoftware.sqlanalyzer]   criminalrecord : Highly sensitive
+2026-06-16 12:49:07.506 - [com.castsoftware.sqlanalyzer]   criminal-record : Highly sensitive
+2026-06-16 12:49:07.506 - [com.castsoftware.sqlanalyzer]   offences : Highly sensitive
+2026-06-16 12:49:07.507 - [com.castsoftware.sqlanalyzer]   race : Very sensitive
+2026-06-16 12:49:07.508 - [com.castsoftware.sqlanalyzer]   sex : Very sensitive
+2026-06-16 12:49:07.509 - [com.castsoftware.sqlanalyzer]   gender : Very sensitive
+2026-06-16 12:49:07.512 - [com.castsoftware.sqlanalyzer]   birthday : Very sensitive
+2026-06-16 12:49:07.512 - [com.castsoftware.sqlanalyzer]   birthdate : Very sensitive
+2026-06-16 12:49:07.513 - [com.castsoftware.sqlanalyzer]   medicalexamination : Very sensitive
+2026-06-16 12:49:07.514 - [com.castsoftware.sqlanalyzer]   medical-examination : Very sensitive
+2026-06-16 12:49:07.514 - [com.castsoftware.sqlanalyzer]   medicalreport : Very sensitive
+2026-06-16 12:49:07.515 - [com.castsoftware.sqlanalyzer]   medical-report : Very sensitive
+2026-06-16 12:49:07.515 - [com.castsoftware.sqlanalyzer]   medicalissue : Very sensitive
+2026-06-16 12:49:07.516 - [com.castsoftware.sqlanalyzer]   medical-issue : Very sensitive
+2026-06-16 12:49:07.517 - [com.castsoftware.sqlanalyzer] Loaded PCI values  :
+2026-06-16 12:49:07.517 - [com.castsoftware.sqlanalyzer]   pan : Very sensitive
+2026-06-16 12:49:07.518 - [com.castsoftware.sqlanalyzer]   cardholdername : Very sensitive
+2026-06-16 12:49:07.519 - [com.castsoftware.sqlanalyzer]   cardholder-name : Very sensitive
+2026-06-16 12:49:07.519 - [com.castsoftware.sqlanalyzer]   expirationdate : Very sensitive
+2026-06-16 12:49:07.520 - [com.castsoftware.sqlanalyzer]   expiration-date : Very sensitive
+2026-06-16 12:49:07.521 - [com.castsoftware.sqlanalyzer]   servicecode : Very sensitive
+2026-06-16 12:49:07.522 - [com.castsoftware.sqlanalyzer]   service-code : Very sensitive
+2026-06-16 12:49:07.523 - [com.castsoftware.sqlanalyzer]   fulltrackdata : Sensitive
+2026-06-16 12:49:07.523 - [com.castsoftware.sqlanalyzer]   full-track-data : Sensitive
+2026-06-16 12:49:07.524 - [com.castsoftware.sqlanalyzer]   magneticdata : Sensitive
+2026-06-16 12:49:07.525 - [com.castsoftware.sqlanalyzer]   magnetic-data : Sensitive
+2026-06-16 12:49:07.525 - [com.castsoftware.sqlanalyzer]   chipdata : Sensitive
+2026-06-16 12:49:07.526 - [com.castsoftware.sqlanalyzer]   chip-data : Sensitive
+2026-06-16 12:49:07.529 - [com.castsoftware.sqlanalyzer]   cav2 : Sensitive
+2026-06-16 12:49:07.530 - [com.castsoftware.sqlanalyzer]   cvc2 : Sensitive
+2026-06-16 12:49:07.530 - [com.castsoftware.sqlanalyzer]   cvv2 : Sensitive
+2026-06-16 12:49:07.531 - [com.castsoftware.sqlanalyzer]   cid : Sensitive
+2026-06-16 12:49:07.532 - [com.castsoftware.sqlanalyzer]   pin : Sensitive
+2026-06-16 12:49:07.532 - [com.castsoftware.sqlanalyzer]   piblock : Sensitive
+2026-06-16 12:49:07.533 - [com.castsoftware.sqlanalyzer]   pin-block : Sensitive
+2026-06-16 12:49:07.534 - [com.castsoftware.sqlanalyzer] Using configuration file /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/system_objects/prefixes_system_databases.config for system Databases Prefixes
+2026-06-16 12:49:07.534 - [com.castsoftware.sqlanalyzer] Load System Databases Prefixes
+2026-06-16 12:49:07.538 - [com.castsoftware.sqlanalyzer] Using configuration file /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/system_objects/system_databases.config for system Databases
+2026-06-16 12:49:07.539 - [com.castsoftware.sqlanalyzer] Load System Databases
+2026-06-16 12:49:07.546 - [com.castsoftware.sqlanalyzer] Using configuration file /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/system_objects/system_schemas.config for system Schemas
+2026-06-16 12:49:07.547 - [com.castsoftware.sqlanalyzer] Load System Schemas
+2026-06-16 12:49:07.552 - [com.castsoftware.sqlanalyzer] Using configuration file /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel/system_objects/prefixes_system_schemas.config for system Schemas Prefixes
+2026-06-16 12:49:07.553 - [com.castsoftware.sqlanalyzer] Load System Schemas Prefixes
+2026-06-16 12:49:07.646 - [com.castsoftware.sqlanalyzer] Create symbols for file /home/carl/extras/source/DB2/TELDDL01.sql (variant=Db2)
+2026-06-16 12:49:08.072 - [com.castsoftware.sqlanalyzer] Create links for file /home/carl/extras/source/DB2/TELDDL01.sql
+2026-06-16 12:49:08.278 - [com.castsoftware.sqlanalyzer] 1 Database created.
+2026-06-16 12:49:08.278 - [com.castsoftware.sqlanalyzer] 1 Schema created.
+2026-06-16 12:49:08.279 - [com.castsoftware.sqlanalyzer] 3 Table(s) created.
+2026-06-16 12:49:08.279 - [com.castsoftware.sqlanalyzer] 3 Unique Constraint(s) created.
+2026-06-16 12:49:08.280 - [com.castsoftware.sqlanalyzer] 1 Foreign Key created.
+2026-06-16 12:49:08.280 - [com.castsoftware.sqlanalyzer] 4 Index(s) created.
+2026-06-16 12:49:08.291 - Mem Snapshot: 393347072 (saving ObjectDescriptors_1.json)

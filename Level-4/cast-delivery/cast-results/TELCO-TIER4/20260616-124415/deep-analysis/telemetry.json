@@ -1,0 +1,113 @@
+{
+    "type": "deep_analysis",
+    "analysisDuration": 333.1256024837494,
+    "analysisStatus": {
+        "status": "success"
+    },
+    "appGuid": "0e230784-0695-4852-90a3-ace709bd54ba",
+    "cpuFrequency": 2807939999.9999995,
+    "detectedFrameworks": [],
+    "discoveredTechnologies": [
+        "Cobol",
+        "IBM z/OS JCL",
+        "Cobol Copybook",
+        "IBM CICS (BMS)",
+        "SQL",
+        "REXX",
+        "Assembler Mainframe",
+        "IBM PL/1"
+    ],
+    "executionPlatform": {
+        "OS": "linux",
+        "mediaType": "unknown"
+    },
+    "logicalCpuCount": 8,
+    "physicalCpuCount": 8,
+    "objectives": [
+        "security",
+        "software_composition",
+        "data_safety"
+    ],
+    "storageAvailable": 3243300384768,
+    "storageCapacity": 2953566658560,
+    "totalMemory": 8220114944,
+    "freeMemory": 7479652352,
+    "fileExtensions": [
+        {
+            "extension": ".cbl",
+            "totalFilesCount": 19,
+            "totalSize": 106281
+        },
+        {
+            "extension": ".jcl",
+            "totalFilesCount": 20,
+            "totalSize": 31999
+        },
+        {
+            "extension": ".cpy",
+            "totalFilesCount": 11,
+            "totalSize": 27534
+        },
+        {
+            "extension": ".bms",
+            "totalFilesCount": 4,
+            "totalSize": 20956
+        },
+        {
+            "extension": ".sql",
+            "totalFilesCount": 1,
+            "totalSize": 7274
+        },
+        {
+            "extension": ".rexx",
+            "totalFilesCount": 3,
+            "totalSize": 5403
+        },
+        {
+            "extension": ".asm",
+            "totalFilesCount": 1,
+            "totalSize": 3101
+        },
+        {
+            "extension": ".pli",
+            "totalFilesCount": 1,
+            "totalSize": 2703
+        }
+    ],
+    "analyzedFiles": {
+        ".cbl": 19,
+        ".jcl": 20,
+        ".cpy": 11,
+        ".bms": 4,
+        ".sql": 1,
+        ".rexx": 3,
+        ".asm": 1,
+        ".pli": 1
+    },
+    "extensions": [
+        "com.castsoftware.java.internal.grep",
+        "com.castsoftware.mainframe",
+        "com.castsoftware.sqlanalyzer",
+        "com.castsoftware.jee",
+        "com.castsoftware.mainframe.missingtable",
+        "com.castsoftware.qualitystandards",
+        "com.castsoftware.securityanalyzer",
+        "com.castsoftware.jeerules",
+        "com.castsoftware.automaticlinksvalidator",
+        "com.castsoftware.highlight2mri",
+        "com.castsoftware.datacolumnaccess",
+        "com.castsoftware.mainframe.sensitivedata",
+        "com.castsoftware.mainframe",
+        "com.castsoftware.sqlanalyzer",
+        "com.castsoftware.jee",
+        "com.castsoftware.mainframe.missingtable",
+        "com.castsoftware.qualitystandards",
+        "com.castsoftware.securityanalyzer",
+        "com.castsoftware.jeerules",
+        "com.castsoftware.automaticlinksvalidator",
+        "com.castsoftware.highlight2mri",
+        "com.castsoftware.datacolumnaccess",
+        "com.castsoftware.mainframe.sensitivedata"
+    ],
+    "installExtensionDuration": 141.0173909664154
+}

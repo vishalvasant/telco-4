@@ -1,0 +1,160 @@
+{
+    "qualityRules": [
+        {
+            "origine": "CASTCarlQR",
+            "rules": [
+                {
+                    "name": "Avoid large Sections - too many Lines of Code",
+                    "violationId": 5100,
+                    "occ": 0,
+                    "time": 0.21607099999999999
+                },
+                {
+                    "name": "Avoid large Programs - too many Sections",
+                    "violationId": 5104,
+                    "occ": 0,
+                    "time": 0.32607699999999995
+                },
+                {
+                    "name": "Avoid Sections with a very low comment/code ratio (COBOL)",
+                    "violationId": 5108,
+                    "occ": 0,
+                    "time": 0.0848
+                },
+                {
+                    "name": "Avoid Programs with a very low comment/code ratio (COBOL)",
+                    "violationId": 5110,
+                    "occ": 12,
+                    "time": 0.067554
+                },
+                {
+                    "name": "Avoid undocumented Programs (COBOL)",
+                    "violationId": 5114,
+                    "occ": 9,
+                    "time": 0.045577
+                },
+                {
+                    "name": "Avoid Programs with lines of more than 80 characters",
+                    "violationId": 5138,
+                    "occ": 0,
+                    "time": 0.037592999999999994
+                },
+                {
+                    "name": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+                    "violationId": 7126,
+                    "occ": 39,
+                    "time": 0.277138
+                },
+                {
+                    "name": "Avoid method invocation in a loop termination expression",
+                    "violationId": 7204,
+                    "occ": 0,
+                    "time": 0.08768100000000001
+                },
+                {
+                    "name": "Avoid large Paragraphs - too many Lines of Code",
+                    "violationId": 7300,
+                    "occ": 0,
+                    "time": 0.19778199999999999
+                },
+                {
+                    "name": "Avoid SELECT all queries",
+                    "violationId": 7344,
+                    "occ": 0,
+                    "time": 0.006681
+                },
+                {
+                    "name": "Avoid artifacts having recursive calls",
+                    "violationId": 7388,
+                    "occ": 0,
+                    "time": 0.021308999999999998
+                },
+                {
+                    "name": "Avoid using SQL queries inside a loop",
+                    "violationId": 7424,
+                    "occ": 0,
+                    "time": 0.056816
+                },
+                {
+                    "name": "Prefer UNION ALL to UNION",
+                    "violationId": 7436,
+                    "occ": 0,
+                    "time": 0.006448
+                },
+                {
+                    "name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "violationId": 7766,
+                    "occ": 1,
+                    "time": 0.04728400000000001
+                },
+                {
+                    "name": "Avoid Artifacts with High Depth of Code",
+                    "violationId": 7768,
+                    "occ": 0,
+                    "time": 0.016722
+                },
+                {
+                    "name": "Avoid Artifacts with High Essential Complexity",
+                    "violationId": 7772,
+                    "occ": 1,
+                    "time": 0.083396
+                },
+                {
+                    "name": "Avoid Artifacts with High Integration Complexity",
+                    "violationId": 7774,
+                    "occ": 0,
+                    "time": 0.078304
+                },
+                {
+                    "name": "Avoid Artifacts with High Fan-In",
+                    "violationId": 7776,
+                    "occ": 0,
+                    "time": 0.051094999999999995
+                },
+                {
+                    "name": "Avoid Artifacts with High Fan-Out",
+                    "violationId": 7778,
+                    "occ": 1,
+                    "time": 0.041307
+                },
+                {
+                    "name": "Avoid Artifacts with Group By",
+                    "violationId": 7806,
+                    "occ": 0,
+                    "time": 0.036166
+                },
+                {
+                    "name": "Avoid Artifacts with SQL statement including subqueries",
+                    "violationId": 7808,
+                    "occ": 0,
+                    "time": 0.034309
+                },
+                {
+                    "name": "Avoid Artifacts with a Complex SELECT Clause",
+                    "violationId": 7810,
+                    "occ": 0,
+                    "time": 0.030991
+                },
+                {
+                    "name": "Avoid Artifacts with queries on more than 4 Tables",
+                    "violationId": 7822,
+                    "occ": 0,
+                    "time": 0.027918
+                },
+                {
+                    "name": "Avoid Artifacts with High RAW SQL Complexity",
+                    "violationId": 7828,
+                    "occ": 0,
+                    "time": 0.005391
+                },
+                {
+                    "name": "Avoid large Artifacts - too many Lines of Code",
+                    "violationId": 7842,
+                    "occ": 0,
+                    "time": 0.122307
+                }
+            ],
+            "time": 2.006716999999999
+        }
+    ]
+}

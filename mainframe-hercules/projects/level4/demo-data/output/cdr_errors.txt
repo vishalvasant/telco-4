@@ -1,0 +1,2 @@
+# seq|msisdn|error_reason
+9004|15551234099|UNKNOWN_SUBSCRIBER

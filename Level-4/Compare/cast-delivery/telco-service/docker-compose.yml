@@ -1,0 +1,25 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:14
+    environment:
+      POSTGRES_USER: telco
+      POSTGRES_PASSWORD: telco
+      POSTGRES_DB: telco
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=default
+      - CAST_DATA_DIR=/data/cast-results
+    volumes:
+      - ./cast-results:/data/cast-results:ro
+    depends_on:
+      - db
+
+volumes:
+  db-data:

@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TELCO Mainframe Demo — Leadership Overview</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root {
+    --teal:    #A8D5D1;
+    --rose:    #F2C4CE;
+    --amber:   #F9E4B7;
+    --lavender:#D4C5F9;
+    --sage:    #B7D7C2;
+    --peach:   #FAD4B4;
+    --blue:    #BDD7EE;
+    --dark:    #2D3240;
+    --mid:     #5A6075;
+    --light:   #F8F9FA;
+    --border:  #DEE2E8;
+    --white:   #FFFFFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #F4F6FA; color: var(--dark); font-size: 14px; }
+
+  /* ── HEADER ── */
+  header { background: var(--dark); color: white; padding: 20px 32px; display: flex; align-items: center; justify-content: space-between; }
+  header h1 { font-size: 1.3rem; font-weight: 600; letter-spacing: 0.02em; }
+  header .badge { background: var(--teal); color: var(--dark); padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; }
+
+  /* ── TABS ── */
+  nav.tabs { background: white; border-bottom: 2px solid var(--border); display: flex; padding: 0 32px; overflow-x: auto; }
+  nav.tabs button { padding: 14px 20px; border: none; background: none; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--mid); border-bottom: 3px solid transparent; margin-bottom: -2px; white-space: nowrap; transition: all 0.2s; }
+  nav.tabs button:hover { color: var(--dark); }
+  nav.tabs button.active { color: var(--dark); border-bottom-color: var(--dark); }
+
+  /* ── CONTENT ── */
+  main { padding: 28px 32px; max-width: 1280px; margin: 0 auto; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* ── CARDS ── */
+  .card { background: white; border-radius: 10px; padding: 24px; border: 1px solid var(--border); margin-bottom: 20px; }
+  .card h2 { font-size: 0.9rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mid); margin-bottom: 16px; }
+  .card h3 { font-size: 1rem; font-weight: 600; color: var(--dark); margin-bottom: 8px; }
+
+  /* ── STAT GRID ── */
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-bottom: 20px; }
+  .stat-box { border-radius: 10px; padding: 20px 18px; text-align: center; }
+  .stat-box .num { font-size: 2.4rem; font-weight: 800; line-height: 1; }
+  .stat-box .lbl { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; margin-top: 6px; opacity: 0.75; }
+
+  /* ── TABLES ── */
+  table { width: 100%; border-collapse: collapse; font-size: 0.83rem; }
+  thead th { background: var(--dark); color: white; padding: 10px 12px; text-align: left; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.04em; }
+  tbody tr:nth-child(even) { background: #F7F8FA; }
+  tbody td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tbody tr:hover { background: #EEF1F8; }
+
+  /* ── BADGES ── */
+  .badge-auto   { background: var(--sage);    color: #2D5A3A; padding: 2px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
+  .badge-partial { background: var(--amber);  color: #7A5A00; padding: 2px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
+  .badge-human  { background: var(--rose);    color: #7A2A30; padding: 2px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
+  .badge-miss   { background: var(--lavender); color: #3A2A7A; padding: 2px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
+
+  /* ── FILTER BAR ── */
+  .filter-bar { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+  .filter-btn { padding: 6px 14px; border-radius: 20px; border: 1.5px solid var(--border); background: white; cursor: pointer; font-size: 0.78rem; font-weight: 600; color: var(--mid); transition: all 0.15s; }
+  .filter-btn.active, .filter-btn:hover { border-color: var(--dark); color: var(--dark); background: var(--light); }
+  .filter-btn.f-auto.active   { background: var(--sage);    border-color: var(--sage);    color: #2D5A3A; }
+  .filter-btn.f-partial.active { background: var(--amber); border-color: var(--amber); color: #7A5A00; }
+  .filter-btn.f-human.active  { background: var(--rose);    border-color: var(--rose);    color: #7A2A30; }
+  .filter-btn.f-miss.active   { background: var(--lavender); border-color: var(--lavender); color: #3A2A7A; }
+
+  /* ── CHART CONTAINERS ── */
+  .chart-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+  .chart-row.single { grid-template-columns: 1fr; }
+  .chart-wrap { background: white; border-radius: 10px; padding: 24px; border: 1px solid var(--border); }
+  .chart-wrap canvas { max-height: 300px; }
+
+  /* ── FLOW DIAGRAM ── */
+  .flow-container { background: white; border-radius: 10px; padding: 24px; border: 1px solid var(--border); margin-bottom: 20px; overflow-x: auto; }
+  .flow-row { display: flex; align-items: flex-start; gap: 0; margin-bottom: 8px; flex-wrap: nowrap; min-width: max-content; }
+  .flow-node { border-radius: 8px; padding: 8px 14px; font-size: 0.78rem; font-weight: 600; text-align: center; min-width: 100px; position: relative; }
+  .flow-arrow { display: flex; align-items: center; padding: 0 4px; color: var(--mid); font-size: 1.1rem; align-self: center; }
+  .fn-cobol { background: var(--blue); color: #1A3A5A; }
+  .fn-jcl   { background: var(--amber); color: #5A4A00; }
+  .fn-cics  { background: var(--teal); color: #0A4A45; }
+  .fn-db2   { background: var(--lavender); color: #3A1A7A; }
+  .fn-vsam  { background: var(--peach); color: #7A3A0A; }
+  .fn-bms   { background: var(--rose); color: #7A1A2A; }
+  .fn-rexx  { background: var(--sage); color: #1A4A2A; }
+  .fn-app2  { background: #E8D5F9; color: #4A1A7A; }
+  .flow-label { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mid); margin-top: 4px; }
+
+  /* ── DEMO STEPS ── */
+  .step-grid { display: grid; gap: 14px; }
+  .step-item { background: white; border-radius: 10px; border: 1px solid var(--border); padding: 18px 20px; display: grid; grid-template-columns: 40px 1fr auto; gap: 14px; align-items: start; }
+  .step-num { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.9rem; flex-shrink: 0; }
+  .step-body h4 { font-size: 0.88rem; font-weight: 700; margin-bottom: 4px; }
+  .step-body p  { font-size: 0.78rem; color: var(--mid); line-height: 1.5; }
+  .step-tool { font-size: 0.68rem; font-weight: 700; padding: 3px 10px; border-radius: 12px; white-space: nowrap; align-self: flex-start; }
+
+  /* ── 2-COL LAYOUT ── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+  @media (max-width: 800px) { .two-col, .chart-row { grid-template-columns: 1fr; } }
+
+  /* ── SECTION LABEL ── */
+  .section-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mid); margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid var(--border); }
+
+  /* ── ANTI-PATTERN CARD LIST ── */
+  .ap-list { display: grid; gap: 10px; }
+  .ap-card { background: white; border-radius: 8px; border: 1px solid var(--border); padding: 14px 16px; border-left: 4px solid; }
+  .ap-card.auto    { border-left-color: #B7D7C2; }
+  .ap-card.partial { border-left-color: #F9E4B7; }
+  .ap-card.human   { border-left-color: #F2C4CE; }
+  .ap-card.miss    { border-left-color: #D4C5F9; }
+  .ap-card-header  { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+  .ap-card-title   { font-size: 0.85rem; font-weight: 700; }
+  .ap-card-meta    { font-size: 0.75rem; color: var(--mid); margin-bottom: 6px; }
+  .ap-card-why     { font-size: 0.75rem; color: var(--mid); line-height: 1.5; }
+  .ap-card-file    { display: inline-block; background: #EEF1F8; color: var(--mid); font-size: 0.68rem; font-weight: 700; font-family: monospace; padding: 2px 7px; border-radius: 4px; margin-right: 4px; }
+
+  /* ── HIDDEN ── */
+  .hidden { display: none !important; }
+
+  /* ── LEGEND ── */
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.75rem; font-weight: 600; }
+  .legend-dot { width: 12px; height: 12px; border-radius: 50%; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>TELCO Mainframe Demo — Leadership Briefing</h1>
+    <div style="font-size:0.72rem; color:#8A9AB0; margin-top:4px;">Tier 4 Complexity Codebase &nbsp;|&nbsp; TELAPP1 (Billing) + TELAPP2 (Payments) &nbsp;|&nbsp; 61 Files, 9 Technologies</div>
+  </div>
+  <span class="badge">CAST-READY</span>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button class="active" data-tab="overview">Overview</button>
+  <button data-tab="landscape">Technology Landscape</button>
+  <button data-tab="flows">Business Flows</button>
+  <button data-tab="antipatterns">Anti-Pattern Gallery</button>
+  <button data-tab="cast">CAST Analysis Matrix</button>
+  <button data-tab="playbook">Demo Playbook</button>
+</nav>
+
+<main>
+
+<!-- ══════════════════════════════════════════
+     TAB 1 — OVERVIEW
+══════════════════════════════════════════ -->
+<div class="tab-panel active" id="tab-overview">
+
+  <div class="stat-grid">
+    <div class="stat-box" style="background:var(--blue);">
+      <div class="num" id="stat-files">0</div>
+      <div class="lbl">Total Files</div>
+    </div>
+    <div class="stat-box" style="background:var(--teal);">
+      <div class="num" id="stat-tech">0</div>
+      <div class="lbl">Technologies</div>
+    </div>
+    <div class="stat-box" style="background:var(--amber);">
+      <div class="num" id="stat-ap">0</div>
+      <div class="lbl">Anti-Patterns</div>
+    </div>
+    <div class="stat-box" style="background:var(--rose);">
+      <div class="num" id="stat-cobol">0</div>
+      <div class="lbl">COBOL Programs</div>
+    </div>
+    <div class="stat-box" style="background:var(--lavender);">
+      <div class="num" id="stat-apps">0</div>
+      <div class="lbl">Application Boundaries</div>
+    </div>
+    <div class="stat-box" style="background:var(--sage);">
+      <div class="num" id="stat-cast-auto">0</div>
+      <div class="lbl">CAST Auto-Detect</div>
+    </div>
+    <div class="stat-box" style="background:var(--peach);">
+      <div class="num" id="stat-cast-human">0</div>
+      <div class="lbl">Require Human Judgement</div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h2>What this codebase represents</h2>
+      <p style="font-size:0.83rem; line-height:1.7; color:var(--mid);">
+        A production-grade, deliberately instrumented mainframe telecom billing system built to demonstrate the full complexity that CAST Imaging encounters in a real engagement. The codebase spans two logical applications — TELAPP1 (billing, rating, CDR processing) and TELAPP2 (payments, dispute management) — with deliberate cross-application VSAM coupling to replicate real-world boundary violations.
+      </p>
+      <p style="font-size:0.83rem; line-height:1.7; color:var(--mid); margin-top:10px;">
+        Every anti-pattern carries a comment explaining why it was written, what CAST can and cannot detect, and what the production consequence is. This is not a toy: it is a structured evidence base for the CAST + Human Expertise modernisation pitch.
+      </p>
+    </div>
+    <div class="card">
+      <h2>Three tiers of insight</h2>
+      <table>
+        <thead><tr><th>Tier</th><th>Who Provides It</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><span class="badge-auto">CAST AUTO</span></td>
+            <td>CAST Imaging — automatic, day one</td>
+            <td>ALTER statement, circular call chains, orphaned programs, nested copybooks</td>
+          </tr>
+          <tr>
+            <td><span class="badge-partial">PARTIAL</span></td>
+            <td>CAST flags structure; analyst confirms business meaning</td>
+            <td>Dynamic CALL target unknown, 2-digit year fields, cross-app VSAM (requires dual load)</td>
+          </tr>
+          <tr>
+            <td><span class="badge-human">HUMAN ONLY</span></td>
+            <td>Senior mainframe SME — CAST cannot see this</td>
+            <td>JCL parametric overrides, DFSORT semantics, 19-year dormant settlement logic, YYDDD meaning</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Domain coverage</h2>
+    <table>
+      <thead>
+        <tr><th>Business Function</th><th>Programs</th><th>Technology</th><th>Application</th><th>Key Complexity</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>CDR Ingestion</td><td>TELCDR01</td><td>COBOL Batch + VSAM ESDS</td><td>TELAPP1</td><td>Paragraph fall-through writes invalid records to output</td></tr>
+        <tr><td>Usage Aggregation</td><td>TELAGG01</td><td>COBOL Batch + DB2</td><td>TELAPP1</td><td>Y2K-style 2-digit year: fails post-2069</td></tr>
+        <tr><td>Rate Engine</td><td>TELRAT01 → TELTAX01 → TELDSC01</td><td>COBOL Batch + DB2 + VSAM</td><td>TELAPP1</td><td>ALTER statement + circular dynamic call chain</td></tr>
+        <tr><td>Bill Finalization</td><td>TELBIL01</td><td>COBOL Batch + DB2 + VSAM</td><td>TELAPP1</td><td>Dynamic CALL from JCL PARM; DB2 + VSAM in same execution</td></tr>
+        <tr><td>Online Inquiry / Payment</td><td>TELCMEN / TELCICS1–3</td><td>CICS + BMS + VSAM</td><td>TELAPP1</td><td>XCTL chain with 512-byte COMMAREA lifecycle complexity</td></tr>
+        <tr><td>Payment Posting</td><td>TELPAY01</td><td>COBOL Batch + VSAM</td><td>TELAPP2</td><td>Opens TELAPP1-owned VSAM files directly (cross-app coupling)</td></tr>
+        <tr><td>Dispute Management</td><td>TELDISP01</td><td>COBOL Batch + DB2 + VSAM</td><td>TELAPP2</td><td>Same cross-app VSAM coupling pattern</td></tr>
+        <tr><td>Month-End Close</td><td>TELMTH01</td><td>JCL + GDG + DB2 RUNSTATS</td><td>TELAPP1</td><td>Merges two GDG generations; triggers DB2 stats refresh</td></tr>
+        <tr><td>Dead Business Logic</td><td>TELDEAD1/2/3</td><td>COBOL Batch</td><td>TELAPP1</td><td>Three distinct dead-code patterns: dormant flag, orphaned, hardcoded off</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div><!-- /overview -->
+
+
+<!-- ══════════════════════════════════════════
+     TAB 2 — TECHNOLOGY LANDSCAPE
+══════════════════════════════════════════ -->
+<div class="tab-panel" id="tab-landscape">
+
+  <div class="chart-row">
+    <div class="chart-wrap">
+      <div class="section-label">File count by technology</div>
+      <canvas id="chartTechBar"></canvas>
+    </div>
+    <div class="chart-wrap">
+      <div class="section-label">File share by technology (%)</div>
+      <canvas id="chartTechPie"></canvas>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Technology inventory</h2>
+    <table>
+      <thead>
+        <tr><th>Technology</th><th style="text-align:center">File Count</th><th>Files</th><th>Runnable on Hercules</th><th>Purpose in Demo</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>COBOL Batch</strong></td><td style="text-align:center">15</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELCDR01 TELAGG01 TELRAT01 TELTAX01 TELDSC01 TELBIL01 TELEXT01 TELMTH01 TELJUL01 TELGDG01 TELPAY01 TELDISP01 TELDEAD1 TELDEAD2 TELDEAD3</td>
+          <td><span class="badge-auto">YES</span></td>
+          <td>Core batch billing pipeline; all 16 anti-patterns embedded across this set</td>
+        </tr>
+        <tr>
+          <td><strong>CICS Online (COBOL)</strong></td><td style="text-align:center">4</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELCMEN TELCICS1 TELCICS2 TELCICS3</td>
+          <td><span class="badge-partial">REFERENCE</span></td>
+          <td>Online inquiry, payment, confirmation; XCTL chain and COMMAREA lifecycle</td>
+        </tr>
+        <tr>
+          <td><strong>JCL (Main Jobs)</strong></td><td style="text-align:center">12</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELDAY01 TELRAT01 TELBIL01 TELMTH01 TELGDG01 TELPAY01 TELSRT01 TELRST01 TELCICS TELRACF TELDISP01 TELHLASM</td>
+          <td><span class="badge-auto">YES</span></td>
+          <td>Job scheduling, conditional execution (IF/THEN), GDG, cross-app DD statements</td>
+        </tr>
+        <tr>
+          <td><strong>JCL PROCs</strong></td><td style="text-align:center">2</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELRATPR TELBILPR</td>
+          <td><span class="badge-auto">YES</span></td>
+          <td>Symbolic parameter patterns; dynamic override at JCL invocation time</td>
+        </tr>
+        <tr>
+          <td><strong>COBOL Copybooks</strong></td><td style="text-align:center">11</td>
+          <td style="font-family:monospace;font-size:0.72rem">SUBRECRD CDRRECRD BILLREC PLANREC COMMAREA ERRCODES DCLSUBS DCLBILLS DCLRATES WRKSTORE DCLPAYS</td>
+          <td><span class="badge-auto">YES</span></td>
+          <td>Shared data structures; WRKSTORE has nested copybook pattern (COPY inside COPY)</td>
+        </tr>
+        <tr>
+          <td><strong>BMS Maps</strong></td><td style="text-align:center">4</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELBMS01 TELBMS02 TELBMS03 TELBMS04</td>
+          <td><span class="badge-partial">REFERENCE</span></td>
+          <td>Screen layout definitions for CICS inquiry, payment, confirmation, menu</td>
+        </tr>
+        <tr>
+          <td><strong>DB2 DDL / Bind</strong></td><td style="text-align:center">2</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELDDL01 TELBND01</td>
+          <td><span class="badge-partial">REFERENCE</span></td>
+          <td>Table definitions, indexes, BIND plan; CAST reads embedded SQL in COBOL</td>
+        </tr>
+        <tr>
+          <td><strong>VSAM JCL</strong></td><td style="text-align:center">5</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELVSM01–05</td>
+          <td><span class="badge-auto">YES</span></td>
+          <td>DEFINE CLUSTER, ESDS/KSDS, AIX + PATH, BLDINDEX, GDG; cross-app file ownership visible</td>
+        </tr>
+        <tr>
+          <td><strong>REXX</strong></td><td style="text-align:center">3</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELJCGEN TELAUTOM TELEXEIO</td>
+          <td><span class="badge-auto">YES</span></td>
+          <td>JCL generator, SDSF automation, EXECIO file I/O; CAST has limited REXX coverage</td>
+        </tr>
+        <tr>
+          <td><strong>HLASM</strong></td><td style="text-align:center">1</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELPKDEC</td>
+          <td><span class="badge-auto">YES</span></td>
+          <td>Low-level UNPK / sign-fix routine called dynamically by TELBIL01 via JCL PARM</td>
+        </tr>
+        <tr>
+          <td><strong>PL/I</strong></td><td style="text-align:center">1</td>
+          <td style="font-family:monospace;font-size:0.72rem">TELPLI01</td>
+          <td><span class="badge-partial">REFERENCE</span></td>
+          <td>TAP3 mediation stub with BASED pointers; CAST PL/I coverage is a known gap</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h2>Application boundary split</h2>
+      <table>
+        <thead><tr><th>Application</th><th>Purpose</th><th>File Count</th><th>Owns VSAM Files</th></tr></thead>
+        <tbody>
+          <tr><td><strong>TELAPP1</strong></td><td>Billing, Rating, CDR, Online</td><td>47</td><td>TELSUBFN, TELBILLN, TELCDRSQ, TELCDRLD, TELRATFL, TELEXTFN</td></tr>
+          <tr><td><strong>TELAPP2</strong></td><td>Payments, Disputes</td><td>14</td><td>TELPAYFL, TELDISFL (reads TELAPP1 files)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Cross-application coupling points</h2>
+      <table>
+        <thead><tr><th>TELAPP2 Program</th><th>File Accessed</th><th>Owned by</th><th>Detection</th></tr></thead>
+        <tbody>
+          <tr><td>TELPAY01</td><td>TELSUBFN</td><td>TELAPP1</td><td><span class="badge-partial">PARTIAL</span> — visible in JCL DD + COBOL SELECT; dual-app load required in CAST</td></tr>
+          <tr><td>TELPAY01</td><td>TELBILLN</td><td>TELAPP1</td><td><span class="badge-partial">PARTIAL</span></td></tr>
+          <tr><td>TELDISP01</td><td>TELSUBFN</td><td>TELAPP1</td><td><span class="badge-partial">PARTIAL</span></td></tr>
+          <tr><td>TELDISP01</td><td>TELBILLN</td><td>TELAPP1</td><td><span class="badge-partial">PARTIAL</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div><!-- /landscape -->
+
+
+<!-- ══════════════════════════════════════════
+     TAB 3 — BUSINESS FLOWS
+══════════════════════════════════════════ -->
+<div class="tab-panel" id="tab-flows">
+
+  <div class="flow-container">
+    <div class="section-label">TELAPP1 — Daily Billing Batch Pipeline (TELDAY01.jcl)</div>
+    <div style="overflow-x:auto; padding-bottom:8px;">
+      <div class="flow-row" style="margin-bottom:16px;">
+        <div>
+          <div class="flow-node fn-rexx">TELJCGEN.rexx</div>
+          <div class="flow-label" style="text-align:center">JCL Generator</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-jcl">TELDAY01.jcl</div>
+          <div class="flow-label" style="text-align:center">Job Trigger</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-cobol">TELCDR01</div>
+          <div class="flow-label" style="text-align:center">CDR Load</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-cobol">TELAGG01</div>
+          <div class="flow-label" style="text-align:center">Aggregation</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-cobol" style="background:#C8E6FF">TELRAT01<br><span style="font-size:0.65rem">(RATEENGN)</span></div>
+          <div class="flow-label" style="text-align:center">Rating</div>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div>
+          <div class="flow-node fn-cobol">TELBIL01</div>
+          <div class="flow-label" style="text-align:center">Finalization</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-db2">DB2 BILLS</div>
+          <div class="flow-label" style="text-align:center">Write Bills</div>
+        </div>
+      </div>
+
+      <div style="margin:0 0 8px 260px; font-size:0.72rem; color:var(--mid);">↑ TELRAT01 calls via CALL chain:</div>
+      <div class="flow-row" style="margin-left:260px; margin-bottom:16px;">
+        <div>
+          <div class="flow-node fn-cobol" style="background:#C8E6FF">TELRAT01</div>
+          <div class="flow-label" style="text-align:center">Rate Engine</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-cobol">TELTAX01</div>
+          <div class="flow-label" style="text-align:center">Tax Calc</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-cobol">TELDSC01</div>
+          <div class="flow-label" style="text-align:center">Discount Calc</div>
+        </div>
+        <div class="flow-arrow">→ <span style="font-size:0.68rem;color:#C05050">DYNAMIC</span> →</div>
+        <div>
+          <div class="flow-node fn-cobol" style="background:#C8E6FF">TELRAT01</div>
+          <div class="flow-label" style="text-align:center">⚠ CIRCULAR</div>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;gap:20px;flex-wrap:wrap;margin-top:8px;">
+      <div style="font-size:0.72rem;color:#C05050;font-weight:700;">⚠ Anti-patterns active in this pipeline: ALTER statement · Paragraph fall-through · Circular dynamic CALL · 2-digit year · YYDDD dates · DB2+VSAM co-existence · Dead code (3 programs)</div>
+    </div>
+  </div>
+
+  <div class="flow-container">
+    <div class="section-label">TELAPP1 — Online CICS Flow (Inquiry and Payment)</div>
+    <div style="overflow-x:auto; padding-bottom:8px;">
+      <div class="flow-row">
+        <div>
+          <div class="flow-node fn-bms">TELBMS04<br><span style="font-size:0.65rem">Menu Map</span></div>
+          <div class="flow-label" style="text-align:center">Screen Display</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-cics">TELCMEN<br><span style="font-size:0.65rem">TMEN</span></div>
+          <div class="flow-label" style="text-align:center">Menu Router</div>
+        </div>
+        <div class="flow-arrow">→ XCTL →</div>
+        <div>
+          <div class="flow-node fn-cics">TELCICS1<br><span style="font-size:0.65rem">TINQ</span></div>
+          <div class="flow-label" style="text-align:center">Inquiry</div>
+        </div>
+        <div class="flow-arrow">→ XCTL →</div>
+        <div>
+          <div class="flow-node fn-cics">TELCICS2<br><span style="font-size:0.65rem">TPAY</span></div>
+          <div class="flow-label" style="text-align:center">Payment</div>
+        </div>
+        <div class="flow-arrow">→ XCTL →</div>
+        <div>
+          <div class="flow-node fn-cics">TELCICS3<br><span style="font-size:0.65rem">TCNF</span></div>
+          <div class="flow-label" style="text-align:center">Confirmation</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-vsam">TELAUDT TD</div>
+          <div class="flow-label" style="text-align:center">Audit Queue</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:10px;font-size:0.72rem;color:var(--mid);">COMMAREA (512 bytes) carries screen state across XCTL hops. CAST maps the XCTL chain automatically; COMMAREA lifecycle interpretation requires human analysis.</div>
+  </div>
+
+  <div class="flow-container">
+    <div class="section-label">TELAPP2 — Payments and Disputes (cross-application boundary)</div>
+    <div style="overflow-x:auto;padding-bottom:8px;">
+      <div class="flow-row">
+        <div>
+          <div class="flow-node fn-app2">TELPAY01.jcl<br><span style="font-size:0.65rem">TELAPP2</span></div>
+          <div class="flow-label" style="text-align:center">Payment Job</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div>
+          <div class="flow-node fn-app2">TELPAY01.cbl<br><span style="font-size:0.65rem">TELAPP2</span></div>
+          <div class="flow-label" style="text-align:center">Payment Batch</div>
+        </div>
+        <div class="flow-arrow">→ READS →</div>
+        <div>
+          <div class="flow-node fn-vsam" style="background:#FFD0D0">TELSUBFN<br><span style="font-size:0.65rem">OWNED: TELAPP1</span></div>
+          <div class="flow-label" style="text-align:center">⚠ Cross-App</div>
+        </div>
+        <div class="flow-arrow">+</div>
+        <div>
+          <div class="flow-node fn-vsam" style="background:#FFD0D0">TELBILLN<br><span style="font-size:0.65rem">OWNED: TELAPP1</span></div>
+          <div class="flow-label" style="text-align:center">⚠ Cross-App</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:10px;font-size:0.72rem;color:#C05050;font-weight:600;">CAST detects this coupling only when BOTH applications are loaded into a single CAST Imaging project. This is the primary reason the CAST load instructions specify two separate application loads followed by a combined analysis.</div>
+  </div>
+
+  <div class="card">
+    <h2>Month-end close and archival</h2>
+    <table>
+      <thead><tr><th>Step</th><th>Job</th><th>Action</th><th>Key Mechanism</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>TELMTH01.jcl</td><td>Merge GDG generations (0) and (-1) CDR archives</td><td>GDG relative generation reference</td></tr>
+        <tr><td>2</td><td>TELMTH01.jcl</td><td>Run DB2 RUNSTATS on all tablespaces</td><td>DSNUTILB utility</td></tr>
+        <tr><td>3</td><td>TELGDG01.jcl</td><td>Write new GDG generation (+1)</td><td>DEFINE GDG LIMIT(5) SCRATCH NOEMPTY</td></tr>
+        <tr><td>4</td><td>TELRST01.jcl</td><td>Checkpoint-restart capable job</td><td>CHKPTIN DD for restart position</td></tr>
+        <tr><td>5</td><td>TELAUTOM.rexx</td><td>Monitor SDSF job status; trigger downstream notifications</td><td>ISFCALLS interface</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div><!-- /flows -->
+
+
+<!-- ══════════════════════════════════════════
+     TAB 4 — ANTI-PATTERN GALLERY
+══════════════════════════════════════════ -->
+<div class="tab-panel" id="tab-antipatterns">
+
+  <div class="filter-bar" id="apFilters">
+    <button class="filter-btn f-all active" data-filter="all">All (16)</button>
+    <button class="filter-btn f-auto" data-filter="auto">CAST Auto-Detect (5)</button>
+    <button class="filter-btn f-partial" data-filter="partial">CAST Partial (6)</button>
+    <button class="filter-btn f-human" data-filter="human">Human Required (3)</button>
+    <button class="filter-btn f-miss" data-filter="miss">CAST Misses (2)</button>
+  </div>
+
+  <div class="ap-list" id="apList">
+
+    <div class="ap-card auto" data-cast="auto">
+      <div class="ap-card-header">
+        <span class="ap-card-title">1. ALTER Statement</span>
+        <span class="badge-auto">CAST AUTO</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELRAT01.cbl</span> | Batch Rating Engine</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> ALTER APPLY-RATE-PARA TO PROCEED TO SPECIAL-RATE-CALC when plan='ENT-UNLT'. Modifies jump targets at runtime, making static analysis of execution paths impossible without ALTER-aware tooling. CAST flags ALTER statements automatically as a high-severity code smell. Modernisation consequence: any refactoring must trace all ALTER targets and plan-type conditions before replacing with structured IF/EVALUATE logic.</div>
+    </div>
+
+    <div class="ap-card auto" data-cast="auto">
+      <div class="ap-card-header">
+        <span class="ap-card-title">2. Circular Call Chain</span>
+        <span class="badge-auto">CAST AUTO</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELRAT01.cbl</span> <span class="ap-card-file">TELDSC01.cbl</span> | Rating + Discount</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> TELRAT01 → TELTAX01 → TELDSC01 → (dynamic CALL) → TELRAT01. CAST builds call graphs and flags circular dependencies automatically. The catch: the final hop is a dynamic CALL (variable program name), so CAST shows a partial chain and marks the loop as "suspected circular." Human confirmation is needed to verify the dynamic target resolves to TELRAT01.</div>
+    </div>
+
+    <div class="ap-card auto" data-cast="auto">
+      <div class="ap-card-header">
+        <span class="ap-card-title">3. Orphaned Program (No JCL Reference)</span>
+        <span class="badge-auto">CAST AUTO</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELDEAD2.cbl</span> | Dead Code Category 2</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> Program exists in the source library but no JCL step executes it and no CALL statement in any other program references it. CAST flags disconnected nodes in its call/dependency graph automatically. This program has been orphaned for years and represents safe-to-delete dead code with zero modernisation obligation.</div>
+    </div>
+
+    <div class="ap-card auto" data-cast="auto">
+      <div class="ap-card-header">
+        <span class="ap-card-title">4. Nested Copybooks</span>
+        <span class="badge-auto">CAST AUTO</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">WRKSTORE.cpy</span> | Shared Working Storage</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> WRKSTORE.cpy contains COPY SUBRECRD and COPY ERRCODES statements — a copybook that includes other copybooks. CAST resolves and maps nested COPY hierarchies. The modernisation risk: any change to SUBRECRD or ERRCODES has downstream impact on every program that includes WRKSTORE, and that impact chain may not be obvious without the CAST dependency map.</div>
+    </div>
+
+    <div class="ap-card auto" data-cast="auto">
+      <div class="ap-card-header">
+        <span class="ap-card-title">5. REDEFINES Over Shared Record Area</span>
+        <span class="badge-auto">CAST AUTO</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">CDRRECRD.cpy</span> | CDR Record Layout</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> CDR-DETAIL-AREA (60 bytes) is REDEFINES'd by CDR-VOICE-DETAIL, CDR-DATA-DETAIL, and CDR-SMS-DETAIL — three different record interpretations of the same storage. CAST maps REDEFINES relationships in its data structure model. The gap: CAST cannot determine which REDEFINES branch is active at runtime without tracing the record-type selector field — a human analysis step.</div>
+    </div>
+
+    <div class="ap-card partial" data-cast="partial">
+      <div class="ap-card-header">
+        <span class="ap-card-title">6. Dynamic CALL with Variable Target</span>
+        <span class="badge-partial">CAST PARTIAL</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELBIL01.cbl</span> <span class="ap-card-file">TELDSC01.cbl</span> | Bill Finalization + Discount</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> TELBIL01 calls CALL WS-PACK-PGMNAME where the program name is set from the JCL PARM at runtime. TELDSC01 builds a name dynamically via STRING concatenation. CAST flags the variable CALL node; it cannot resolve the target. An analyst must trace JCL PARM='PACK_ROUTINE=TELPKDEC' and the STRING logic to confirm the called program. This is a modernisation blocker until resolved.</div>
+    </div>
+
+    <div class="ap-card partial" data-cast="partial">
+      <div class="ap-card-header">
+        <span class="ap-card-title">7. Paragraph Fall-Through</span>
+        <span class="badge-partial">CAST PARTIAL</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELCDR01.cbl</span> | CDR Loader</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> The INVALID-CDR paragraph lacks a GO TO or STOP RUN. Execution falls through to WRITE-CDR-RECORD, meaning invalid CDRs are silently written to output. CAST detects unreachable code and fall-through control structures; it may flag the paragraph as suspicious. The business consequence (bad CDRs in production) requires a human analyst to confirm the severity.</div>
+    </div>
+
+    <div class="ap-card partial" data-cast="partial">
+      <div class="ap-card-header">
+        <span class="ap-card-title">8. 2-Digit Year (Y2K Latent)</span>
+        <span class="badge-partial">CAST PARTIAL</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELAGG01.cbl</span> | Usage Aggregator</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> WS-PERIOD-YY is PIC 9(2). Pivot logic: IF WS-PERIOD-YY &lt; 70 MOVE 2000 TO WS-CENTURY ELSE MOVE 1900 TO WS-CENTURY. This produces correct results through 2069, then silently misclassifies 2070+ dates as 1970+. CAST can identify PIC 9(2) year-pattern fields through data quality rules. The pivot constant (70) and its expiry date (2069) require human interpretation of business impact.</div>
+    </div>
+
+    <div class="ap-card partial" data-cast="partial">
+      <div class="ap-card-header">
+        <span class="ap-card-title">9. Cross-Application VSAM Coupling</span>
+        <span class="badge-partial">CAST PARTIAL</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELPAY01.cbl</span> <span class="ap-card-file">TELDISP01.cbl</span> | TELAPP2</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> TELAPP2 programs open and read VSAM files (TELSUBFN, TELBILLN) that are defined and owned by TELAPP1. This coupling is visible in COBOL SELECT clauses and JCL DD statements but only becomes a cross-application dependency in CAST when both applications are loaded into a single project. If loaded separately, the coupling is invisible. This is the primary reason for the dual-load CAST strategy.</div>
+    </div>
+
+    <div class="ap-card partial" data-cast="partial">
+      <div class="ap-card-header">
+        <span class="ap-card-title">10. Dormant Dead Code — 19-Year-Old Flag</span>
+        <span class="badge-partial">CAST PARTIAL</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELDEAD1.cbl</span> | Dead Code Category 1</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> WS-SETTLEMENT-FLAG is initialized 'N' and never set to 'Y' anywhere in the program or in any calling program. The INTER-CARRIER-SETTLEMENT paragraph is therefore permanently unreachable. CAST detects unreachable paragraphs. The business context — that this was a settlement feature shelved 19 years ago after a regulatory change — is only accessible through institutional knowledge or source control history.</div>
+    </div>
+
+    <div class="ap-card partial" data-cast="partial">
+      <div class="ap-card-header">
+        <span class="ap-card-title">11. DB2 + VSAM in Same Batch Execution</span>
+        <span class="badge-partial">CAST PARTIAL</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELBIL01.cbl</span> | Bill Finalization</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> TELBIL01 opens a DB2 cursor (CSR-SUBSCRIBER) and reads/writes VSAM files (TELBILLN) in the same execution unit. DB2 and VSAM have separate commit protocols; there is no two-phase commit. A program abend mid-execution leaves DB2 in a rolled-back state but VSAM updates committed. CAST identifies both access types; the transactional inconsistency risk is a human interpretation layer.</div>
+    </div>
+
+    <div class="ap-card human" data-cast="human">
+      <div class="ap-card-header">
+        <span class="ap-card-title">12. YYDDD Julian Date Semantics</span>
+        <span class="badge-human">HUMAN REQUIRED</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELJUL01.cbl</span> | Julian Date Converter</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> YYDDD format throughout the program and Linkage Section. CAST can identify fields named with YY patterns and flag them as potential Y2K risks. The specific semantic meaning of YYDDD (year + day-of-year) and the implication for date arithmetic, leap year handling, and the 2069 cliff require a human domain expert. No automated rule covers this combination of format + arithmetic risk.</div>
+    </div>
+
+    <div class="ap-card human" data-cast="human">
+      <div class="ap-card-header">
+        <span class="ap-card-title">13. Doubly-Dead Hardcoded Disable Flag</span>
+        <span class="badge-human">HUMAN REQUIRED</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELDEAD3.cbl</span> | Dead Code Category 3</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> WS-PREMIUM-ENABLED is hardcoded 'N'. This makes the PREMIUM-CONTENT-CHARGE paragraph dead. But PREMIUM-CONTENT-CHARGE itself contains a call to REVERSE-CHARGE-CALC, which is therefore doubly dead — unreachable via two levels of disabled logic. CAST detects the first level (dead paragraph). The cascading second-level deadness requires a human analyst to trace the nested unreachability and confirm safe deletion scope.</div>
+    </div>
+
+    <div class="ap-card human" data-cast="human">
+      <div class="ap-card-header">
+        <span class="ap-card-title">14. CICS COMMAREA Lifecycle</span>
+        <span class="badge-human">HUMAN REQUIRED</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELCICS1.cbl</span> <span class="ap-card-file">TELCICS2.cbl</span> <span class="ap-card-file">TELCICS3.cbl</span> | CICS Online Chain</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> A 512-byte COMMAREA defined in COMMAREA.cpy carries screen number, function code, subscriber data, bill data, payment data, and audit trail across three XCTL hops. CAST maps the XCTL chain correctly. The lifecycle semantics — which fields are populated at which hop, which fields are validated vs. passed-through, and what happens if COMMAREA is corrupted mid-chain — require human CICS expertise to analyse and document for modernisation.</div>
+    </div>
+
+    <div class="ap-card miss" data-cast="miss">
+      <div class="ap-card-header">
+        <span class="ap-card-title">15. JCL Symbolic Parameter Override Pattern</span>
+        <span class="badge-miss">CAST MISSES</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELRATPR.jcl</span> <span class="ap-card-file">TELBILPR.jcl</span> | JCL PROCs</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> Symbolic parameters (INDSN, OUTDSN, PLANFILE, PACKRTN) are defined in PROCs and overridden at invocation time, creating runtime-variable dataset and program references that are invisible to static analysis. CAST does not evaluate JCL parametric substitution. The actual datasets and programs involved only become known by running the JCL or by reading the operational runbook — a complete CAST blind spot.</div>
+    </div>
+
+    <div class="ap-card miss" data-cast="miss">
+      <div class="ap-card-header">
+        <span class="ap-card-title">16. DFSORT Conditional Logic (INCLUDE/SUM/OUTREC)</span>
+        <span class="badge-miss">CAST MISSES</span>
+      </div>
+      <div class="ap-card-meta"><span class="ap-card-file">TELSRT01.jcl</span> | Sort Utility</div>
+      <div class="ap-card-why"><strong>Pattern:</strong> DFSORT control statements define INCLUDE conditions, SUM field aggregation, and OUTREC field reformatting. This is embedded business logic — filtering, aggregation, and transformation — expressed entirely in sort utility control cards rather than COBOL. CAST does not parse DFSORT semantics. An analyst must read the control cards manually to understand the data transformation and replicate it in modern code.</div>
+    </div>
+
+  </div>
+
+</div><!-- /antipatterns -->
+
+
+<!-- ══════════════════════════════════════════
+     TAB 5 — CAST ANALYSIS MATRIX
+══════════════════════════════════════════ -->
+<div class="tab-panel" id="tab-cast">
+
+  <div class="two-col">
+    <div class="chart-wrap">
+      <div class="section-label">Anti-pattern detection distribution</div>
+      <canvas id="chartCastDonut"></canvas>
+    </div>
+    <div class="card" style="margin-bottom:0">
+      <h2>CAST Imaging capability summary</h2>
+      <table>
+        <thead><tr><th>Detection Level</th><th style="text-align:center">Count</th><th>What it means</th></tr></thead>
+        <tbody>
+          <tr><td><span class="badge-auto">AUTO-DETECT</span></td><td style="text-align:center"><strong>5</strong></td><td>CAST finds and flags on day one — no human effort required to identify the pattern</td></tr>
+          <tr><td><span class="badge-partial">PARTIAL</span></td><td style="text-align:center"><strong>6</strong></td><td>CAST surfaces the structure; a human analyst is needed to confirm business impact and scope</td></tr>
+          <tr><td><span class="badge-human">HUMAN ONLY</span></td><td style="text-align:center"><strong>3</strong></td><td>CAST cannot detect the pattern at all; senior SME required to identify and document</td></tr>
+          <tr><td><span class="badge-miss">CAST MISSES</span></td><td style="text-align:center"><strong>2</strong></td><td>Complete blind spot: JCL parametrics and sort utility semantics are outside CAST's scope</td></tr>
+        </tbody>
+      </table>
+      <div style="margin-top:16px; font-size:0.78rem; line-height:1.6; color:var(--mid);">
+        CAST provides coverage on <strong>11 of 16 patterns</strong> (5 fully automatic + 6 partial). The remaining 5 patterns — representing CAST's known gaps — are the primary justification for pairing automated tooling with senior mainframe SME hours in any modernisation engagement.
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:20px;">
+    <h2>CAST capability by technology area</h2>
+    <table>
+      <thead>
+        <tr><th>Technology Area</th><th>CAST Coverage Level</th><th>What CAST detects</th><th>Known CAST Gaps</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>COBOL Batch</strong></td>
+          <td><span class="badge-auto">HIGH</span></td>
+          <td>Call graphs, data flow, dead code, REDEFINES, COPY hierarchy, ALTER, dynamic CALL flags, DB2 SQL extraction, VSAM file access patterns</td>
+          <td>Business context of dead code, dynamic CALL target resolution, runtime record type selection</td>
+        </tr>
+        <tr>
+          <td><strong>CICS Programs</strong></td>
+          <td><span class="badge-auto">HIGH</span></td>
+          <td>EXEC CICS commands, XCTL/LINK chains, transaction routing, file access via CICS READ/WRITE/BROWSE</td>
+          <td>COMMAREA field lifecycle, multi-hop state management, TDQUEUE consumer linkage</td>
+        </tr>
+        <tr>
+          <td><strong>JCL (Main Jobs)</strong></td>
+          <td><span class="badge-partial">MEDIUM</span></td>
+          <td>Job-step relationships, DD statement dataset references, PROC invocations, conditional execution (IF/THEN), GDG references</td>
+          <td>Symbolic parameter substitution, runtime JCL overrides, PARM-driven program name selection</td>
+        </tr>
+        <tr>
+          <td><strong>DB2 SQL</strong></td>
+          <td><span class="badge-partial">MEDIUM</span></td>
+          <td>Embedded SQL extraction, table/column references, cursor definitions, BIND plan linkage</td>
+          <td>Execution plan quality, buffer pool allocation, query performance characteristics</td>
+        </tr>
+        <tr>
+          <td><strong>VSAM Files</strong></td>
+          <td><span class="badge-partial">MEDIUM</span></td>
+          <td>File definition, access type (KSDS/ESDS), cross-program usage when both apps loaded together</td>
+          <td>AIX/PATH relationships, cross-application ownership without dual-app load strategy</td>
+        </tr>
+        <tr>
+          <td><strong>Copybooks</strong></td>
+          <td><span class="badge-auto">HIGH</span></td>
+          <td>Full COPY hierarchy, nested COPY detection, REDEFINES structure, 88-level condition names, shared data impact analysis</td>
+          <td>Nothing significant — copybook analysis is a CAST strength</td>
+        </tr>
+        <tr>
+          <td><strong>BMS Maps</strong></td>
+          <td><span class="badge-partial">MEDIUM</span></td>
+          <td>Map names, field definitions, linkage to CICS program references</td>
+          <td>Layout semantics, screen flow UX meaning, field validation rules expressed in BMS attributes</td>
+        </tr>
+        <tr>
+          <td><strong>REXX</strong></td>
+          <td><span class="badge-human">LOW</span></td>
+          <td>Basic program node in dependency graph; some string pattern analysis</td>
+          <td>EXECIO semantics, ISFCALLS interface, stem variable manipulation — almost entirely opaque to CAST</td>
+        </tr>
+        <tr>
+          <td><strong>HLASM</strong></td>
+          <td><span class="badge-human">LOW</span></td>
+          <td>Program node exists; called-by reference from COBOL dynamic CALL</td>
+          <td>Instruction-level semantics, UNPK/OI sign manipulation, OS linkage conventions — requires assembler SME</td>
+        </tr>
+        <tr>
+          <td><strong>PL/I</strong></td>
+          <td><span class="badge-miss">VERY LOW</span></td>
+          <td>File node only in some CAST versions</td>
+          <td>PL/I is a documented CAST gap: BASED pointer structures, FIXED BIN arithmetic, TAP3 mediation logic all require manual analysis</td>
+        </tr>
+        <tr>
+          <td><strong>DFSORT Control Cards</strong></td>
+          <td><span class="badge-miss">NONE</span></td>
+          <td>Not parsed</td>
+          <td>All INCLUDE conditions, SUM aggregations, OUTREC transformations are invisible to CAST — complete manual analysis required</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>CAST Imaging load strategy for this demo</h2>
+    <table>
+      <thead><tr><th>Step</th><th>Action</th><th>Why</th><th>Expected CAST Output</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Load TELAPP1 as Application 1 in CAST</td><td>Establishes baseline call graph for billing pipeline</td><td>19 COBOL programs, full call tree, 5 auto-detected anti-patterns flagged</td></tr>
+        <tr><td>2</td><td>Load TELAPP2 as Application 2 in CAST</td><td>Separate boundary makes cross-app coupling visible</td><td>2 COBOL programs with unresolved external file references</td></tr>
+        <tr><td>3</td><td>Link both applications in CAST project</td><td>Reveals VSAM coupling as cross-application dependency</td><td>4 cross-boundary VSAM access points flagged</td></tr>
+        <tr><td>4</td><td>Run CAST quality rules</td><td>Generates automated findings across all metrics</td><td>ALTER, circular calls, orphaned program, nested copybooks, REDEFINES flagged</td></tr>
+        <tr><td>5</td><td>Export call graph and dependency map</td><td>Leadership-visible evidence of complexity</td><td>Visual graph showing 61-node codebase with coupling lines</td></tr>
+        <tr><td>6</td><td>Annotate partial detections (manual)</td><td>Human SME adds business context to CAST findings</td><td>16-entry anti-pattern register with modernisation risk ratings</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div><!-- /cast -->
+
+
+<!-- ══════════════════════════════════════════
+     TAB 6 — DEMO PLAYBOOK
+══════════════════════════════════════════ -->
+<div class="tab-panel" id="tab-playbook">
+
+  <div class="two-col" style="margin-bottom:20px;">
+    <div class="card">
+      <h2>Demo prerequisites</h2>
+      <table>
+        <thead><tr><th>Requirement</th><th>Status</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Hercules / TK4- emulator</td><td><span class="badge-auto">REQUIRED</span></td><td>MVS 3.8j; COBOL, JCL, VSAM runnable; CICS + DB2 = reference only</td></tr>
+          <tr><td>CAST Imaging licence</td><td><span class="badge-auto">REQUIRED</span></td><td>Any version with mainframe module; 7.x or later recommended</td></tr>
+          <tr><td>Source files (61 files)</td><td><span class="badge-auto">READY</span></td><td>TELCO-MAINFRAME-DEMO-TIER4/ directory — all files committed</td></tr>
+          <tr><td>README.md with load instructions</td><td><span class="badge-auto">READY</span></td><td>Includes Hercules run order (10 steps) and CAST load strategy</td></tr>
+          <tr><td>Projector / screen share</td><td><span class="badge-partial">ARRANGE</span></td><td>CAST Imaging is visual-first; screen share quality matters</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Audience calibration</h2>
+      <table>
+        <thead><tr><th>Audience Type</th><th>Focus For This Group</th><th>Skip</th></tr></thead>
+        <tbody>
+          <tr><td>Executive / Sponsor</td><td>Stats slide, 3-tier insight table, CAST auto vs. human gap, modernisation target (6 microservices)</td><td>Individual anti-pattern code walk-through</td></tr>
+          <tr><td>Technical Leadership</td><td>Full anti-pattern gallery, CAST matrix, cross-app coupling, dynamic CALL chain</td><td>Stats overview (they can read it)</td></tr>
+          <tr><td>CAST / Tooling Team</td><td>Dual-app load strategy, partial detections, PL/I + REXX gaps, CAST blind spots</td><td>Hercules run order</td></tr>
+          <tr><td>Client Mainframe SME</td><td>Hercules run order, anti-patterns in code, dead code rationale, modernisation decomposition</td><td>CAST matrix (they know CAST)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="step-grid">
+
+    <div class="step-item">
+      <div class="step-num" style="background:var(--blue); color:#1A3A5A;">1</div>
+      <div class="step-body">
+        <h4>Open with the numbers</h4>
+        <p>Lead with the Overview tab stats: 61 files, 9 technologies, 16 anti-patterns, 2 application boundaries. Establish that this is not a simple COBOL-to-Java migration. The volume and diversity of technology is the first complexity argument.</p>
+      </div>
+      <div class="step-tool" style="background:var(--blue); color:#1A3A5A;">OVERVIEW TAB</div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num" style="background:var(--teal); color:#0A4A45;">2</div>
+      <div class="step-body">
+        <h4>Walk the technology landscape</h4>
+        <p>Show the bar chart: COBOL (19 programs) dominates, but JCL (14), Copybooks (11), VSAM (5), and REXX (3) are all significant. Point out PL/I and HLASM as the specialist tail. Ask the audience: "How many of your vendors can analyse all nine of these in a single pass?"</p>
+      </div>
+      <div class="step-tool" style="background:var(--teal); color:#0A4A45;">LANDSCAPE TAB</div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num" style="background:var(--amber); color:#7A5A00;">3</div>
+      <div class="step-body">
+        <h4>Show the business flow — not just code</h4>
+        <p>Walk the CDR → Rating → Bill pipeline on the Flows tab. Highlight the circular call chain (TELRAT01 → TELDSC01 → TELRAT01) visually. Then switch to the TELAPP2 flow and show the cross-application VSAM coupling. This establishes why the CAST dual-load strategy is non-negotiable.</p>
+      </div>
+      <div class="step-tool" style="background:var(--amber); color:#7A5A00;">FLOWS TAB</div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num" style="background:var(--rose); color:#7A2A30;">4</div>
+      <div class="step-body">
+        <h4>Run the anti-pattern gallery — filtered</h4>
+        <p>Start with "CAST AUTO" filter to show what the tool finds immediately. Then switch to "CAST Misses" to show the two complete blind spots (JCL symbolics, DFSORT). Finish with "Human Required" to justify the SME engagement model. Do not walk every card — pick one from each category as a representative example.</p>
+      </div>
+      <div class="step-tool" style="background:var(--rose); color:#7A2A30;">ANTI-PATTERNS TAB</div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num" style="background:var(--lavender); color:#3A1A7A;">5</div>
+      <div class="step-body">
+        <h4>Present the CAST matrix — capability vs. gap</h4>
+        <p>The donut chart makes the 5/6/3/2 split visual immediately. Spend time on the technology capability table: COBOL and CICS are HIGH coverage; REXX and HLASM are LOW; PL/I and DFSORT are blind spots. This is the clearest argument that CAST alone is insufficient and human expertise has a specific, bounded, non-negotiable role.</p>
+      </div>
+      <div class="step-tool" style="background:var(--lavender); color:#3A1A7A;">CAST TAB</div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num" style="background:var(--sage); color:#1A4A2A;">6</div>
+      <div class="step-body">
+        <h4>Live CAST demo (optional, high impact)</h4>
+        <p>If Hercules and CAST Imaging are set up: load TELAPP1, run the analysis, open the call graph, and point to the circular dependency flag. Then load TELAPP2, show the unresolved VSAM references. Link the two applications and show the cross-boundary coupling lines appear. This takes the conversation from "here is a chart" to "here is the tool running against real code."</p>
+      </div>
+      <div class="step-tool" style="background:var(--sage); color:#1A4A2A;">CAST IMAGING</div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num" style="background:var(--peach); color:#7A3A0A;">7</div>
+      <div class="step-body">
+        <h4>Close with the modernisation target</h4>
+        <p>The README documents six target Spring Boot microservices: CDR Ingestion, Rating Engine, Billing, Online Payments (CICS replacement), Payment Processing, and Dispute Management. Show this decomposition and tie each service back to the anti-patterns that must be resolved before migration is safe. This is the "so what" — complexity has a cost, and the cost is defined effort, not a guess.</p>
+      </div>
+      <div class="step-tool" style="background:var(--peach); color:#7A3A0A;">README / CLOSE</div>
+    </div>
+
+  </div>
+
+  <div class="card" style="margin-top:20px;">
+    <h2>Hercules run order (for technical demo)</h2>
+    <table>
+      <thead><tr><th>Step</th><th>Job / Action</th><th>Purpose</th><th>Expected Outcome</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>TELVSM01–05.jcl</td><td>Define all VSAM clusters, AIX, PATH, GDG</td><td>File structures allocated; ready for data</td></tr>
+        <tr><td>2</td><td>TELDDL01.sql (DB2 only)</td><td>Create tables — reference artifact only on Hercules</td><td>Schema defined (demonstrate as reference)</td></tr>
+        <tr><td>3</td><td>TELCDR01.jcl</td><td>Load CDR test data into VSAM ESDS</td><td>CDR records staged; demonstrate fall-through anti-pattern</td></tr>
+        <tr><td>4</td><td>TELAGG01.jcl</td><td>Aggregate usage by subscriber</td><td>Usage totals written to working VSAM; show 2-digit year field</td></tr>
+        <tr><td>5</td><td>TELRAT01.jcl via TELRATPR PROC</td><td>Run rating engine</td><td>Rated records produced; show ALTER and circular call in code</td></tr>
+        <tr><td>6</td><td>TELBIL01.jcl</td><td>Finalize bills (PARM-driven dynamic CALL)</td><td>Bills written; demonstrate PARM='PACK_ROUTINE=TELPKDEC' resolution</td></tr>
+        <tr><td>7</td><td>TELPAY01.jcl</td><td>Post a payment (TELAPP2)</td><td>Cross-app VSAM access executes; coupling visible in JES log DD names</td></tr>
+        <tr><td>8</td><td>TELSRT01.jcl</td><td>Run DFSORT extract</td><td>Demonstrate control cards — CAST cannot read these</td></tr>
+        <tr><td>9</td><td>TELAUTOM.rexx</td><td>Monitor job completion via SDSF</td><td>Show REXX automation; point out CAST REXX gap</td></tr>
+        <tr><td>10</td><td>TELMTH01.jcl</td><td>Month-end close: GDG merge + DB2 RUNSTATS</td><td>Archive rotation visible; close the pipeline loop</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div><!-- /playbook -->
+
+</main><!-- /main -->
+
+<script>
+// ── TAB NAVIGATION ──────────────────────────────────────────────────────────
+document.querySelectorAll('#tabs button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#tabs button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+  });
+});
+
+// ── ANIMATED COUNTERS ────────────────────────────────────────────────────────
+function animateCounter(id, target, duration) {
+  const el = document.getElementById(id);
+  const start = Date.now();
+  const timer = setInterval(() => {
+    const elapsed = Date.now() - start;
+    const progress = Math.min(elapsed / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.round(eased * target);
+    if (progress >= 1) clearInterval(timer);
+  }, 16);
+}
+animateCounter('stat-files', 61, 1200);
+animateCounter('stat-tech', 9, 900);
+animateCounter('stat-ap', 16, 1000);
+animateCounter('stat-cobol', 19, 900);
+animateCounter('stat-apps', 2, 600);
+animateCounter('stat-cast-auto', 5, 800);
+animateCounter('stat-cast-human', 5, 800);
+
+// ── CHARTS ───────────────────────────────────────────────────────────────────
+const pastel = ['#BDD7EE','#A8D5D1','#F9E4B7','#D4C5F9','#B7D7C2','#FAD4B4','#F2C4CE','#C8E6FF','#D8EFD8','#E8D5F9','#FFE4C0'];
+
+// Tech bar chart
+const ctxBar = document.getElementById('chartTechBar').getContext('2d');
+new Chart(ctxBar, {
+  type: 'bar',
+  data: {
+    labels: ['COBOL Batch','JCL Main','Copybooks','CICS','JCL PROCs','VSAM JCL','BMS Maps','REXX','DB2','HLASM','PL/I'],
+    datasets: [{
+      data: [15, 12, 11, 4, 2, 5, 4, 3, 2, 1, 1],
+      backgroundColor: pastel,
+      borderRadius: 5,
+      borderSkipped: false,
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: true,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { grid: { display: false }, ticks: { font: { size: 10 } } },
+      y: { grid: { color: '#EEF1F8' }, ticks: { stepSize: 3, font: { size: 10 } } }
+    }
+  }
+});
+
+// Tech pie chart
+const ctxPie = document.getElementById('chartTechPie').getContext('2d');
+new Chart(ctxPie, {
+  type: 'doughnut',
+  data: {
+    labels: ['COBOL Batch','JCL Main','Copybooks','CICS','JCL PROCs','VSAM JCL','BMS Maps','REXX','DB2','HLASM','PL/I'],
+    datasets: [{
+      data: [15, 12, 11, 4, 2, 5, 4, 3, 2, 1, 1],
+      backgroundColor: pastel,
+      borderWidth: 2, borderColor: '#fff'
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: true,
+    plugins: {
+      legend: { position: 'right', labels: { font: { size: 10 }, padding: 8, boxWidth: 12 } }
+    },
+    cutout: '60%'
+  }
+});
+
+// CAST donut chart
+const ctxDonut = document.getElementById('chartCastDonut').getContext('2d');
+new Chart(ctxDonut, {
+  type: 'doughnut',
+  data: {
+    labels: ['CAST Auto-Detect (5)','CAST Partial (6)','Human Required (3)','CAST Misses (2)'],
+    datasets: [{
+      data: [5, 6, 3, 2],
+      backgroundColor: ['#B7D7C2','#F9E4B7','#F2C4CE','#D4C5F9'],
+      borderWidth: 2, borderColor: '#fff'
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: true,
+    plugins: {
+      legend: { position: 'right', labels: { font: { size: 11 }, padding: 10, boxWidth: 14 } }
+    },
+    cutout: '55%'
+  }
+});
+
+// ── ANTI-PATTERN FILTER ──────────────────────────────────────────────────────
+document.querySelectorAll('#apFilters .filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#apFilters .filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    document.querySelectorAll('#apList .ap-card').forEach(card => {
+      if (filter === 'all' || card.dataset.cast === filter) {
+        card.classList.remove('hidden');
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+  });
+});
+</script>
+</body>
+</html>

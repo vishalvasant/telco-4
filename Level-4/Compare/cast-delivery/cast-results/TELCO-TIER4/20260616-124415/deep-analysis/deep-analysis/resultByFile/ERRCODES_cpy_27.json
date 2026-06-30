@@ -1,0 +1,38 @@
+{
+    "file": "/home/carl/extras/source/COPYBOOKS/ERRCODES.cpy",
+    "ViolationList": [
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 184,
+                    "violator": 1156,
+                    "violatorAipId": 1538,
+                    "bookmarks": [
+                        {
+                            "lineStart": 23,
+                            "colStart": 8,
+                            "lineEnd": 29,
+                            "colEnd": 51
+                        }
+                    ]
+                },
+                {
+                    "ID": 185,
+                    "violator": 1156,
+                    "violatorAipId": 1538,
+                    "bookmarks": [
+                        {
+                            "lineStart": 6,
+                            "colStart": 8,
+                            "lineEnd": 11,
+                            "colEnd": 50
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

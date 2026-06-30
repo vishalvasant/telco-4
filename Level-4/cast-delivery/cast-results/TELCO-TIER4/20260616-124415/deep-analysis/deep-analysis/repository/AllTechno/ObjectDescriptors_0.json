@@ -1,0 +1,505 @@
+{
+    "objects": [
+        {
+            "id": 30,
+            "AipId": 1717,
+            "fullname": "TELCO-TIER4/com.castsoftware.sqlanalyzer",
+            "name": "TELCO-TIER4/com.castsoftware.sqlanalyzer",
+            "techno": "AllTechno",
+            "type": 141887,
+            "typeStr": "CAST_ApplicationPluginProject",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "AipId": 1718,
+            "fullname": "TELDB.TELDB.SUPGROUP",
+            "name": "SUPGROUP",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 4,
+            "AipId": 1719,
+            "fullname": "TELDB.TELDB.UACC",
+            "name": "UACC",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 5,
+            "AipId": 1720,
+            "fullname": "TELDB.TELDB.OWNER",
+            "name": "OWNER",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 6,
+            "AipId": 1721,
+            "fullname": "TELDB.TELDB.ID",
+            "name": "ID",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 7,
+            "AipId": 1722,
+            "fullname": "TELDB.TELDB.ACCESS",
+            "name": "ACCESS",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 8,
+            "AipId": 1723,
+            "fullname": "TELDB.TELDB.CLASS",
+            "name": "CLASS",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 9,
+            "AipId": 1724,
+            "fullname": "TELDB.TELDB.RACLIST",
+            "name": "RACLIST",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 10,
+            "AipId": 1725,
+            "fullname": "TELDB.TELDB.TRANSACTION",
+            "name": "TRANSACTION",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 11,
+            "AipId": 1726,
+            "fullname": "TELDB.TELDB.PROGRAM",
+            "name": "PROGRAM",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 12,
+            "AipId": 1727,
+            "fullname": "TELDB.TELDB.TWASIZE",
+            "name": "TWASIZE",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 13,
+            "AipId": 1728,
+            "fullname": "TELDB.TELDB.TASKDATALOC",
+            "name": "TASKDATALOC",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 14,
+            "AipId": 1729,
+            "fullname": "TELDB.TELDB.DESCRIPTION",
+            "name": "DESCRIPTION",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 15,
+            "AipId": 1730,
+            "fullname": "TELDB.TELDB.LANGUAGE",
+            "name": "LANGUAGE",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 16,
+            "AipId": 1731,
+            "fullname": "TELDB.TELDB.RELOAD",
+            "name": "RELOAD",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 17,
+            "AipId": 1732,
+            "fullname": "TELDB.TELDB.FILES",
+            "name": "FILES",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 18,
+            "AipId": 1733,
+            "fullname": "TELDB.TELDB.FILE",
+            "name": "FILE",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 19,
+            "AipId": 1734,
+            "fullname": "TELDB.TELDB.DSNAME",
+            "name": "DSNAME",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 20,
+            "AipId": 1735,
+            "fullname": "TELDB.TELDB.RLSACCESS",
+            "name": "RLSACCESS",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 21,
+            "AipId": 1736,
+            "fullname": "TELDB.TELDB.READINTEG",
+            "name": "READINTEG",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 22,
+            "AipId": 1737,
+            "fullname": "TELDB.TELDB.ADD",
+            "name": "ADD",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 23,
+            "AipId": 1738,
+            "fullname": "TELDB.TELDB.BROWSE",
+            "name": "BROWSE",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 24,
+            "AipId": 1739,
+            "fullname": "TELDB.TELDB.STRINGS",
+            "name": "STRINGS",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 25,
+            "AipId": 1740,
+            "fullname": "TELDB.TELDB.LSRPOOLID",
+            "name": "LSRPOOLID",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 26,
+            "AipId": 1741,
+            "fullname": "TELDB.TELDB.TDQUEUE",
+            "name": "TDQUEUE",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 27,
+            "AipId": 1742,
+            "fullname": "TELDB.TELDB.DDNAME",
+            "name": "DDNAME",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 28,
+            "AipId": 1743,
+            "fullname": "TELDB.TELDB.OPENTIME",
+            "name": "OPENTIME",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        },
+        {
+            "id": 29,
+            "AipId": 1744,
+            "fullname": "TELDB.TELDB.DISPOSITION",
+            "name": "DISPOSITION",
+            "techno": "AllTechno",
+            "type": 1101119,
+            "typeStr": "SQLScript_Missing_Procedure",
+            "project": [
+                {
+                    "id": 1717,
+                    "external": 0
+                }
+            ],
+            "parent": [
+                7
+            ]
+        }
+    ]
+}

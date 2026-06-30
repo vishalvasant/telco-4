@@ -1,0 +1,57 @@
+{
+    "objects": [
+        {
+            "id": 1152,
+            "ptyNumeric": [
+                {
+                    "ptyId": 137287,
+                    "value": 1,
+                    "bookmarks": [
+                        {
+                            "fileId": 62,
+                            "filePath": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                            "pos": [
+                                89,
+                                12,
+                                96,
+                                25
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ptyId": 137289,
+                    "value": 1,
+                    "bookmarks": [
+                        {
+                            "fileId": 53,
+                            "filePath": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+                            "pos": [
+                                94,
+                                16,
+                                94,
+                                20
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "ptyId": 137293,
+                    "value": 1,
+                    "bookmarks": [
+                        {
+                            "fileId": 53,
+                            "filePath": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+                            "pos": [
+                                95,
+                                16,
+                                95,
+                                21
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,81 @@
+[Cobol] Scan Tue Jun 16 12:47:22 2026
+[dir project] /home/carl/extras/source
+
+Alert;Path;LineNumberPos;Url_doc;Kind
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELAGG01.cbl;137[5,12]|182[5,12]|183[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELBIL01.cbl;122[5,12]|129[9,16]|152[13,20]|187[13,20]|203[9,16]|217[5,12]|218[5,12]|219[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELCDR01.cbl;97[9,16]|106[5,12]|117[9,16]|173[13,20]|176[13,20]|191[5,12]|192[5,12]|193[5,12]|194[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/ONLINE/TELCICS1.cbl;71[28,35]|78[12,19]|114[13,20]|176[1,8];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/ONLINE/TELCICS2.cbl;50[25,32]|65[1,8];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/ONLINE/TELCICS3.cbl;39[13,20]|55[1,8]|70[9,16];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELDEAD1.cbl;127[5,12]|132[5,12]|133[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELDEAD2.cbl;137[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELDEAD3.cbl;141[5,12]|142[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELDISP01.cbl;103[5,12]|117[9,16]|125[9,16]|151[5,12]|152[5,12]|153[5,12]|154[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELDSC01.cbl;93[17,24];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELEXT01.cbl;85[9,16]|105[5,12]|106[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELGDG01.cbl;75[5,12]|105[5,12]|106[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELMTH01.cbl;42[5,12]|53[5,12]|57[5,12]|60[13,20]|71[5,12]|75[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELPAY01.cbl;118[5,12]|134[9,16]|158[5,12]|159[5,12]|160[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid code that can accidentally get skipped";/home/carl/extras/source/BATCH/TELRAT01.cbl;135[9,16]|200[13,20]|208[5,12];https://doc.casthighlight.com/cloudmaturity/#Avoid_Code_Skipped;BLOCKER
+"Avoid using ALTER statements in mainframes";/home/carl/extras/source/BATCH/TELRAT01.cbl;146[9,14];https://doc.casthighlight.com/cloudmaturity/#Use_ALTER_statement;BLOCKER
+"Avoid using GOTO statements in mainframes";/home/carl/extras/source/BATCH/TELCDR01.cbl;136[9,14]|146[9,14]|152[9,14];https://doc.casthighlight.com/cloudmaturity/#Use_GOTO_statement;BLOCKER
+"Avoid using GOTO statements in mainframes";/home/carl/extras/source/BATCH/TELRAT01.cbl;151[5,10]|174[5,10];https://doc.casthighlight.com/cloudmaturity/#Use_GOTO_statement;BLOCKER
+"Avoid using OCCURS clause in mainframes";/home/carl/extras/source/BATCH/TELDEAD3.cbl;63[23,29];https://doc.casthighlight.com/cloudmaturity/#Use_OccurClause;BLOCKER
+"Avoid using OCCURS clause in mainframes";/home/carl/extras/source/BATCH/TELJUL01.cbl;35[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_OccurClause;BLOCKER
+"Avoid using REDEFINES clause in mainframes";/home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy;22[26,35]|34[25,34]|45[24,33];https://doc.casthighlight.com/cloudmaturity/#Use_RedefinesClause;BLOCKER
+"Avoid using REDEFINES clause in mainframes";/home/carl/extras/source/BATCH/TELJUL01.cbl;34[19,28];https://doc.casthighlight.com/cloudmaturity/#Use_RedefinesClause;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/BILLREC.cpy;40[45,51]|41[45,51]|42[45,51]|43[45,51];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy;8[46,52]|24[45,51]|36[46,52]|37[46,52]|38[45,51];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy;39[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/DCLRATES.cpy;23[42,48]|28[42,48]|30[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/DCLSUBS.cpy;40[42,48]|43[42,48]|51[42,48]|53[42,48]|54[42,48]|55[42,48]|56[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/ERRCODES.cpy;6[42,48]|23[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/PLANREC.cpy;14[45,51]|16[45,51]|18[45,51]|20[45,51];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy;41[45,51]|42[45,51]|43[45,51]|44[45,51]|45[45,51]|46[45,51]|49[45,51];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELAGG01.cbl;48[41,47]|49[41,47]|72[41,47]|73[41,47]|74[41,47]|75[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELBIL01.cbl;58[41,47]|59[41,47]|60[41,47]|78[41,47]|81[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/ONLINE/TELCICS1.cbl;47[42,48]|48[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/ONLINE/TELCICS2.cbl;19[42,48]|20[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/ONLINE/TELCICS3.cbl;17[42,48]|18[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/ONLINE/TELCMEN.cbl;18[42,48]|19[42,48];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELDEAD1.cbl;58[41,47]|59[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELDEAD2.cbl;52[41,47]|53[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELDEAD3.cbl;51[41,47]|52[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELDISP01.cbl;65[41,47]|66[41,47]|67[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELDSC01.cbl;29[41,47]|47[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELEXT01.cbl;45[41,47]|46[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELGDG01.cbl;45[41,47]|47[41,47]|48[41,47]|49[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELMTH01.cbl;20[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELPAY01.cbl;74[41,47]|75[41,47]|76[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELRAT01.cbl;65[41,47]|74[41,47]|75[41,47]|76[41,47]|77[41,47]|93[41,47]|96[41,47]|97[41,47]|98[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/BATCH/TELTAX01.cbl;42[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using binary data type in mainframes";/home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy;19[41,47]|20[41,47]|21[41,47]|22[41,47]|23[41,47]|43[41,47]|44[41,47]|45[41,47];https://doc.casthighlight.com/cloudmaturity/#Use_Binary;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/BILLREC.cpy;22[49,56]|23[49,56]|24[49,56]|25[49,56]|26[49,56]|27[49,56]|28[49,56]|29[49,56]|30[49,56]|31[49,56]|32[49,56]|33[49,56]|34[49,56]|35[49,56]|36[49,56]|37[49,56];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy;55[49,56]|56[49,56]|57[49,56];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/COMMAREA.cpy;33[49,56]|38[49,56]|39[49,56]|43[49,56];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy;33[45,52]|34[45,52]|35[45,52]|36[45,52]|37[45,52]|38[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/DCLPAYS.cpy;22[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/DCLRATES.cpy;25[45,52]|31[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/DCLSUBS.cpy;49[45,52]|50[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/PLANREC.cpy;9[49,56]|25[49,56];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy;31[49,56]|32[49,56];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELAGG01.cbl;71[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELBIL01.cbl;68[45,52]|69[45,52]|70[45,52]|71[45,52]|72[45,52]|73[45,52]|74[45,52]|75[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/ONLINE/TELCICS2.cbl;23[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELDEAD1.cbl;56[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELDEAD2.cbl;60[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELDEAD3.cbl;57[45,52]|58[45,52]|65[45,52]|69[45,52]|70[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELDISP01.cbl;68[45,52]|84[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELDSC01.cbl;28[45,52]|30[45,52]|31[45,52]|37[45,52]|38[45,52]|39[45,52]|40[45,52]|41[45,52]|42[45,52]|43[45,52]|44[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELEXT01.cbl;56[45,52]|57[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELGDG01.cbl;46[46,53]|57[46,53];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELMTH01.cbl;21[46,53]|27[46,53];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELPAY01.cbl;86[45,52]|97[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELRAT01.cbl;73[45,52]|83[45,52]|84[45,52]|85[45,52]|86[45,52]|87[45,52]|88[45,52]|89[45,52]|90[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Avoid using packed Decimal unique way of representation of decimal data in mainframes";/home/carl/extras/source/BATCH/TELTAX01.cbl;32[45,52]|33[45,52]|34[45,52]|35[45,52]|36[45,52]|37[45,52]|38[45,52]|39[45,52];https://doc.casthighlight.com/cloudmaturity/#Use_PackedDecimal;BLOCKER
+"Using a connection to DB2 in mainframes";/home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy;5[5,13];https://doc.casthighlight.com/cloudmaturity/#Use_DB2Connect;BOOSTER
+"Using a connection to DB2 in mainframes";/home/carl/extras/source/COPYBOOKS/DCLPAYS.cpy;5[5,13];https://doc.casthighlight.com/cloudmaturity/#Use_DB2Connect;BOOSTER
+"Using a connection to DB2 in mainframes";/home/carl/extras/source/COPYBOOKS/DCLRATES.cpy;5[5,13];https://doc.casthighlight.com/cloudmaturity/#Use_DB2Connect;BOOSTER
+"Using a connection to DB2 in mainframes";/home/carl/extras/source/COPYBOOKS/DCLSUBS.cpy;14[5,13];https://doc.casthighlight.com/cloudmaturity/#Use_DB2Connect;BOOSTER
+"Using a connection to DB2 in mainframes";/home/carl/extras/source/BATCH/TELBIL01.cbl;46[5,13]|88[1,9]|125[5,13]|136[5,13]|192[5,13]|211[5,13];https://doc.casthighlight.com/cloudmaturity/#Use_DB2Connect;BOOSTER

@@ -1,0 +1,123 @@
+2026-06-16 12:47:04.275 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:47:04.276 - Current Configuration:
+2026-06-16 12:47:04.277 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:47:04.277 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:47:04.278 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:47:04.278 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:47:04.279 - LSA Relative Folder: com.castsoftware.perl.runtime.1.1.2/
+2026-06-16 12:47:04.279 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:47:04.280 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:47:04.282 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:47:04.285 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:47:04.286 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:47:04.287 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:47:04.287 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:47:04.288 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:47:04.289 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:47:04.289 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:47:04.290 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:47:04.290 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:47:04.302 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:47:04.302 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:47:04.305 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:47:04.306 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:47:04.306 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:47:04.307 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:47:05.462 - Loading MetaModel from cache.
+2026-06-16 12:47:06.664 - [START] load python
+2026-06-16 12:47:06.837 - [END] load python
+2026-06-16 12:47:06.872 - [START] register callback
+2026-06-16 12:47:07.954 - [END] register callback
+2026-06-16 12:47:07.955 - ----------------------------------------------------------
+2026-06-16 12:47:07.955 - [START] start_application of module perl of class PerlRuntime
+2026-06-16 12:48:57.834 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:47:09,036 	INFO	MODULMSG ; Body	Broadcasting perl runtime path on Linux
+ 2026-06-16 12:47:09,036 	INFO	MODULMSG ; Body	Successfully received Perl install path
+ 2026-06-16 12:47:09,037 	INFO	MODULMSG ; Body	Scanning application code...
+ 2026-06-16 12:47:09,037 	INFO	MODULMSG ; Body	Found JRE: /opt/java/openjdk/bin/java
+ 2026-06-16 12:47:09,102 	INFO	MODULMSG ; Body	Cloud context detected
+ 2026-06-16 12:47:09,102 	INFO	MODULMSG ; Body	SOURCE dir> /home/carl/extras/source
+ 2026-06-16 12:47:09,103 	INFO	MODULMSG ; Body	Cloud context detected
+ 2026-06-16 12:47:09,103 	INFO	MODULMSG ; Body	OUTPUT dir> /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4
+ 2026-06-16 12:47:09,104 	INFO	MODULMSG ; Body	Cloud context detected
+ 2026-06-16 12:47:11,001 	INFO	MODULMSG ; Body	Highlight Application ID [1472] has been created with name [TELCO-TIER4_CAST Imaging/Console] in domain [CAST Imaging/Console]
+ 2026-06-16 12:47:11,798 	INFO	MODULMSG ; Body	Cloud context detected
+ 2026-06-16 12:47:11,800 	INFO	MODULMSG ; Body	Looking for file highlight.configuration.xml in /home/carl/extras/source
+ 2026-06-16 12:47:11,807 	INFO	MODULMSG ; Body	CONFIGURATION :
+ 2026-06-16 12:47:11,807 	INFO	MODULMSG ; Body	 - snapshotLabel : Console analysis on 2026_06_16
+ 2026-06-16 12:47:11,808 	INFO	MODULMSG ; Body	 - ignoreDirectories : node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea
+ 2026-06-16 12:47:11,808 	INFO	MODULMSG ; Body	 - ignoreFiles : .*\.min\.js
+ 2026-06-16 12:47:11,808 	INFO	MODULMSG ; Body	 - dbgMatchPatternDetail : True
+ 2026-06-16 12:47:11,809 	INFO	MODULMSG ; Body	Automation JAR dir>/home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel/hl_automation
+ 2026-06-16 12:47:11,809 	INFO	MODULMSG ; Body	Perl bin folder : /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2/perl_linux/bin
+ 2026-06-16 12:47:11,810 	INFO	MODULMSG ; Body	Perl lib folder : /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2/perl_linux/lib/perl5
+ 2026-06-16 12:47:11,810 	INFO	MODULMSG ; Body	Found JRE: /opt/java/openjdk/bin/java
+ 2026-06-16 12:47:12,174 	INFO	MODULMSG ; Body	12:47:12.171 [main] INFO console -- starting
+ 2026-06-16 12:47:12,189 	INFO	MODULMSG ; Body	12:47:12.189 [main] INFO console -- run
+ 2026-06-16 12:47:12,260 	INFO	MODULMSG ; Body	12:47:12.260 [main] INFO console -- config logger
+ 2026-06-16 12:47:12,735 	INFO	MODULMSG ; Body	logger done
+ 2026-06-16 12:47:14,871 	INFO	MODULMSG ; Body	Command Line version : 5.12.0-RELEASE
+ 2026-06-16 12:47:14,873 	INFO	MODULMSG ; Body	Preparing analysis...
+ 2026-06-16 12:47:14,884 	INFO	MODULMSG ; Body	Preparation stage completed.
+ 2026-06-16 12:47:14,884 	INFO	MODULMSG ; Body	Execution context initial
+ 2026-06-16 12:47:14,885 	INFO	MODULMSG ; Body	=================
+ 2026-06-16 12:47:14,886 	INFO	MODULMSG ; Body	Perl Command:null
+ 2026-06-16 12:47:14,887 	INFO	MODULMSG ; Body	Perl analyzer dir:/home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel/hl_automation/perl
+ 2026-06-16 12:47:14,887 	INFO	MODULMSG ; Body	Analysing...
+ 2026-06-16 12:47:14,888 	INFO	MODULMSG ; Body	Start discovering
+ 2026-06-16 12:47:15,608 	INFO	MODULMSG ; Body	Start analyzing
+ 2026-06-16 12:47:15,613 	INFO	MODULMSG ; Body	Processing technos: JCL,PL1,Rexx,Cobol,CICS,Assembly
+ 2026-06-16 12:47:15,619 	INFO	MODULMSG ; Body	Processing: JCL for 20 files
+ 2026-06-16 12:47:17,131 	INFO	MODULMSG ; Body	Processing: PL1 for 1 files
+ 2026-06-16 12:47:18,085 	INFO	MODULMSG ; Body	Processing: Rexx for 3 files
+ 2026-06-16 12:47:18,928 	INFO	MODULMSG ; Body	Processing: Cobol for 30 files
+ 2026-06-16 12:47:22,174 	INFO	MODULMSG ; Body	Processing: CICS for 4 files
+ 2026-06-16 12:47:23,115 	INFO	MODULMSG ; Body	Processing: Assembly for 1 files
+ 2026-06-16 12:47:24,025 	INFO	MODULMSG ; Body	Analysis stage completed.
+ 2026-06-16 12:47:24,026 	INFO	MODULMSG ; Body	Uploading...
+ 2026-06-16 12:47:27,014 	INFO	MODULMSG ; Body	Upload fileAssembly-20260616_1247.csv size: 650
+ 2026-06-16 12:47:27,420 	INFO	MODULMSG ; Body	Uploading file 'Assembly-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:47:32,421 	INFO	MODULMSG ; Body	Upload fileRexx-progession size: 96
+ 2026-06-16 12:47:32,422 	INFO	MODULMSG ; Body	Upload fileCICS-progession size: 96
+ 2026-06-16 12:47:32,423 	INFO	MODULMSG ; Body	Upload fileJCL-20260616_1247.ThirdParties.csv size: 152
+ 2026-06-16 12:47:33,173 	INFO	MODULMSG ; Body	Uploading file 'JCL-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:47:38,174 	INFO	MODULMSG ; Body	Upload filePL1-20260616_1247.ThirdParties.csv size: 152
+ 2026-06-16 12:47:38,927 	INFO	MODULMSG ; Body	Uploading file 'PL1-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:47:43,930 	INFO	MODULMSG ; Body	Upload filePL1-20260616_1247.csv size: 1074
+ 2026-06-16 12:47:44,271 	INFO	MODULMSG ; Body	Uploading file 'PL1-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:47:49,272 	INFO	MODULMSG ; Body	Upload fileAssembly-20260616_1247.ThirdParties.csv size: 152
+ 2026-06-16 12:47:50,082 	INFO	MODULMSG ; Body	Uploading file 'Assembly-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:47:55,084 	INFO	MODULMSG ; Body	Upload fileBinaryLibraries.csv size: 87
+ 2026-06-16 12:47:55,835 	INFO	MODULMSG ; Body	Uploading file 'BinaryLibraries.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:00,836 	INFO	MODULMSG ; Body	Upload fileRexx-20260616_1247.csv size: 959
+ 2026-06-16 12:48:01,576 	INFO	MODULMSG ; Body	Uploading file 'Rexx-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:06,578 	INFO	MODULMSG ; Body	Upload fileCICS-20260616_1247.csv size: 1127
+ 2026-06-16 12:48:07,341 	INFO	MODULMSG ; Body	Uploading file 'CICS-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:12,343 	INFO	MODULMSG ; Body	Upload fileCobol-progession size: 96
+ 2026-06-16 12:48:12,344 	INFO	MODULMSG ; Body	Upload fileCICS-20260616_1247.ThirdParties.csv size: 152
+ 2026-06-16 12:48:13,121 	INFO	MODULMSG ; Body	Uploading file 'CICS-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:18,123 	INFO	MODULMSG ; Body	Upload filePL1-progession size: 96
+ 2026-06-16 12:48:18,123 	INFO	MODULMSG ; Body	Upload fileRexx-20260616_1247.ThirdParties.csv size: 152
+ 2026-06-16 12:48:18,859 	INFO	MODULMSG ; Body	Uploading file 'Rexx-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:23,860 	INFO	MODULMSG ; Body	Upload fileJCL-progession size: 96
+ 2026-06-16 12:48:23,862 	INFO	MODULMSG ; Body	Upload fileJCL-20260616_1247.csv size: 3504
+ 2026-06-16 12:48:24,596 	INFO	MODULMSG ; Body	Uploading file 'JCL-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:29,599 	INFO	MODULMSG ; Body	Upload fileframework.validated.csv size: 277
+ 2026-06-16 12:48:29,933 	INFO	MODULMSG ; Body	Uploading file 'framework.validated.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:34,934 	INFO	MODULMSG ; Body	Upload fileAssembly-progession size: 96
+ 2026-06-16 12:48:34,939 	INFO	MODULMSG ; Body	Upload filedebug size: 96
+ 2026-06-16 12:48:34,940 	INFO	MODULMSG ; Body	Upload fileCobol-20260616_1247.ThirdParties.csv size: 152
+ 2026-06-16 12:48:35,673 	INFO	MODULMSG ; Body	Uploading file 'Cobol-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:40,673 	INFO	MODULMSG ; Body	Upload fileCobol-20260616_1247.csv size: 11014
+ 2026-06-16 12:48:41,032 	INFO	MODULMSG ; Body	Uploading file 'Cobol-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:46,034 	INFO	MODULMSG ; Body	Upload fileCobol-20260616_1247.CloudReady.csv size: 3426
+ 2026-06-16 12:48:46,371 	INFO	MODULMSG ; Body	Uploading file 'Cobol-20260616_1247.CloudReady.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:51,373 	INFO	MODULMSG ; Body	Upload fileCobol-20260616_1247.GreenIT.csv size: 1514
+ 2026-06-16 12:48:52,104 	INFO	MODULMSG ; Body	Uploading file 'Cobol-20260616_1247.GreenIT.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:57,814 	INFO	MODULMSG ; Body	Uploading submission for application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+ 2026-06-16 12:48:57,815 	INFO	MODULMSG ; Body	Upload stage completed.
+ 2026-06-16 12:48:57,815 	INFO	MODULMSG ; Body	Highlight automation completed successfully!
+ 2026-06-16 12:48:57,828 	INFO	MODULMSG ; Body	Scanning Done
+
+2026-06-16 12:48:57.835 - [END] start_application of module perl of class PerlRuntime

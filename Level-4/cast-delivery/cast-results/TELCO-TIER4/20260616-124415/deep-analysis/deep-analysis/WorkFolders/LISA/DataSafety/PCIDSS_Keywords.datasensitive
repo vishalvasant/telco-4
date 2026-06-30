@@ -1,0 +1,46 @@
+#=================================================
+# Category 1 - Cardholder Data
+#=================================================
+# Primary Account Number: "Very sensitive" data
+#=================================================
+PAN=Very sensitive
+#=================================================
+# Cardholder Name: "Very sensitive" data
+#=================================================
+CardholderName=Very sensitive
+Cardholder-Name=Very sensitive
+#=================================================
+# Expiration Date: "Very sensitive" data
+#=================================================
+ExpirationDate=Very sensitive
+Expiration-Date=Very sensitive
+#=================================================
+# Service Code: "Very sensitive" data
+#=================================================
+ServiceCode=Very sensitive
+Service-Code=Very sensitive
+#
+#=================================================
+# Category 2 - Sensitive Authentication Data
+#=================================================
+# Track data (magnetic-stripe data or equivalent on a chip): "Sensitive" data
+#=================================================
+FullTrackData=Sensitive
+Full-Track-Data=Sensitive
+MagneticData=Sensitive
+Magnetic-Data=Sensitive
+ChipData=Sensitive
+Chip-Data=Sensitive
+#=================================================
+# CVV numbers: "Sensitive' data
+#=================================================
+CAV2=Sensitive
+CVC2=Sensitive
+CVV2=Sensitive
+CID=Sensitive
+#=================================================
+# PIN/PIN blocks: "Sensitive' data
+#=================================================
+PIN=Sensitive
+PIBLOCK=Sensitive
+PIN-BLOCK=Sensitive

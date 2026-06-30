@@ -1,0 +1,4 @@
+# msisdn|voice_secs|data_sessions|cdr_count
+15551234001|600|1|2
+15551234002|120|0|1
+15551234003|300|0|1

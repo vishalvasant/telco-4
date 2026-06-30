@@ -1,0 +1,42 @@
+{
+    "PropertyName": "CAST_COBOL_Metric_CopybookShouldNotIncludeCopybook.number",
+    "PropertyId": 139564,
+    "ViolationName": "A copybook should not includes other copybooks",
+    "ViolationId": 7696,
+    "Violations": [
+        {
+            "violator": 1026,
+            "violatorAipId": 1506,
+            "bookmarks": [
+                {
+                    "ID": 391,
+                    "file": "/home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy",
+                    "fileId": 1026,
+                    "fileAipId": 1506,
+                    "objectAipId": 1506,
+                    "lineStart": 31,
+                    "colStart": 7,
+                    "lineEnd": 31,
+                    "colEnd": 25
+                }
+            ]
+        },
+        {
+            "violator": 1026,
+            "violatorAipId": 1506,
+            "bookmarks": [
+                {
+                    "ID": 392,
+                    "file": "/home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy",
+                    "fileId": 1026,
+                    "fileAipId": 1506,
+                    "objectAipId": 1506,
+                    "lineStart": 27,
+                    "colStart": 7,
+                    "lineEnd": 27,
+                    "colEnd": 25
+                }
+            ]
+        }
+    ]
+}

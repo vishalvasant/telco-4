@@ -1,0 +1,68 @@
+#=================================================
+# Name: "Sensitive" data
+#=================================================
+Name=Sensitive
+FirstName=Sensitive
+First-Name=Sensitive
+LastName=Sensitive
+Last-Name=Sensitive
+#=================================================
+# Phone numbers: "Sensitive" data
+#=================================================
+Phone=Sensitive
+PhoneNo=Sensitive
+Phone-No=Sensitive
+PhoneNb=Sensitive
+Phone-Number=Sensitive
+#=================================================
+# Payment card data: "Very sensitive" data
+#=================================================
+#---- Primary Account Number
+PAN=Very sensitive
+#---- Cardholder Name
+CardholderName=Very sensitive
+Cardholder-Name=Very sensitive
+#---- Expiration Date
+ExpirationDate=Very sensitive
+Expiration-Date=Very sensitive
+#---- Service Code
+ServiceCode=Very sensitive
+Service-Code=Very sensitive
+#=================================================
+# ID numbers: "Very sensitive" data
+#=================================================
+IdCard=Very sensitive
+Passport=Very sensitive
+SSID=Very sensitive
+#=================================================
+# Location data: "Sensitive" data
+#=================================================
+Address=Sensitive
+#=================================================
+# Online identifiers: "Very sensitive" data
+#=================================================
+Login=Very sensitive
+Password=Very sensitive
+#=================================================
+# Criminal convictions: "Highly sensitive" data
+#=================================================
+CriminalRecord=Highly sensitive
+Criminal-Record=Highly sensitive
+Offences=Highly sensitive
+#=================================================
+# Race, Gender, Birthdate: "Very sensitive" data
+#=================================================
+Race=Very sensitive
+Sex=Very sensitive
+Gender=Very sensitive
+Birthday=Very sensitive
+Birthdate=Very sensitive
+#=================================================
+# Medical information: "Very sensitive" data
+#=================================================
+MedicalExamination=Very sensitive
+Medical-Examination=Very sensitive
+MedicalReport=Very sensitive
+Medical-Report=Very sensitive
+MedicalIssue=Very sensitive
+Medical-Issue=Very sensitive

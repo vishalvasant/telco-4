@@ -1,0 +1,17 @@
+# Build arg: MODULE_NAME e.g. telco-subscriber-service
+ARG MODULE_NAME
+FROM maven:3.9-eclipse-temurin-17 AS build
+ARG MODULE_NAME
+WORKDIR /build
+COPY pom.xml .
+COPY ${MODULE_NAME}/pom.xml ${MODULE_NAME}/
+RUN mvn -q -pl ${MODULE_NAME} -am dependency:go-offline || true
+COPY ${MODULE_NAME} ${MODULE_NAME}/
+RUN mvn -q -pl ${MODULE_NAME} -am package -DskipTests
+
+FROM eclipse-temurin:17-jre
+ARG MODULE_NAME
+WORKDIR /app
+COPY --from=build /build/${MODULE_NAME}/target/*.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "app.jar"]

@@ -1,0 +1,87 @@
+2026-06-16 12:49:37.420 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:37.423 - Current Configuration:
+2026-06-16 12:49:37.424 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:49:37.425 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:49:37.427 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:49:37.428 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:49:37.429 - LSA Relative Folder: com.castsoftware.highlight2mri.1.1.3-funcrel/
+2026-06-16 12:49:37.430 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:49:37.431 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:49:37.432 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:49:37.432 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:37.433 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:37.434 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:49:37.434 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:49:37.435 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:37.436 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:37.437 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:49:37.437 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:49:37.438 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:49:37.438 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:49:37.439 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:49:37.439 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:37.440 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:37.441 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:49:37.443 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:38.791 - Loading MetaModel from cache.
+2026-06-16 12:49:39.488 - [START] load python
+2026-06-16 12:49:39.573 - [END] load python
+2026-06-16 12:49:39.574 - [START] register callback
+2026-06-16 12:49:40.270 - [END] register callback
+2026-06-16 12:49:40.271 - ----------------------------------------------------------
+2026-06-16 12:49:40.271 - [START] end_application of module main of class Extension
+2026-06-16 12:49:43.376 - [START] load object, links and properties
+2026-06-16 12:49:43.418 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:43.454 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:43.470 -   Total loaded: 
+2026-06-16 12:49:43.471 -     441 objects
+2026-06-16 12:49:43.472 -     535 links
+2026-06-16 12:49:43.472 -     4126 properties
+2026-06-16 12:49:43.473 - [END] [Duration=82ms] load object, links and properties
+2026-06-16 12:49:44.126 - [WARNING] problem in python script
+2026-06-16 12:49:44.150 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:40,563 	INFO	MODULMSG ; Body	Found JRE: /opt/java/openjdk/bin/java
+ 2026-06-16 12:49:40,688 	INFO	MODULMSG ; Body	Cloud context detected
+ 2026-06-16 12:49:40,689 	INFO	MODULMSG ; Body	OUTPUT dir> /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4
+ 2026-06-16 12:49:40,690 	INFO	MODULMSG ; Body	Cloud context detected
+ 2026-06-16 12:49:40,690 	INFO	MODULMSG ; Body	SOURCE dir> /home/carl/extras/source
+ 2026-06-16 12:49:40,692 	INFO	MODULMSG ; Body	Looking for file highlight.configuration.xml in /home/carl/extras/source
+ 2026-06-16 12:49:40,693 	INFO	MODULMSG ; Body	CONFIGURATION :
+ 2026-06-16 12:49:40,697 	INFO	MODULMSG ; Body	 - snapshotLabel : Console analysis on 2026_06_16
+ 2026-06-16 12:49:40,700 	INFO	MODULMSG ; Body	 - ignoreDirectories : node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea
+ 2026-06-16 12:49:40,701 	INFO	MODULMSG ; Body	 - ignoreFiles : .*\.min\.js
+ 2026-06-16 12:49:40,701 	INFO	MODULMSG ; Body	 - dbgMatchPatternDetail : True
+ 2026-06-16 12:49:40,702 	INFO	MODULMSG ; Body	Cloud context detected
+ 2026-06-16 12:49:42,427 	INFO	MODULMSG ; Body	Highlight application ID [1472] has been found in domain CAST Imaging/Console for name [TELCO-TIER4_CAST Imaging/Console]
+ 2026-06-16 12:49:43,263 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/cloudDetail_Cobol.csv
+ 2026-06-16 12:49:43,295 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/cloudDetail_Assembly.csv
+ 2026-06-16 12:49:43,299 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/cloudDetail_PL1.csv
+ 2026-06-16 12:49:43,301 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/cloudDetail_JCL.csv
+ 2026-06-16 12:49:43,305 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/cloudDetail_CICS.csv
+ 2026-06-16 12:49:43,317 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/cloudDetail_Rexx.csv
+ 2026-06-16 12:49:43,321 	INFO	MODULMSG ; Body	Processing CloudReady data...
+ 2026-06-16 12:49:43,551 	INFO	MODULMSG ; Body	Found #75 objects having CloudReady patterns.
+ 2026-06-16 12:49:43,551 	INFO	MODULMSG ; Body	End of CloudReady data processing.
+ 2026-06-16 12:49:43,556 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/greenDetail_JCL.csv
+ 2026-06-16 12:49:43,566 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/greenDetail_PL1.csv
+ 2026-06-16 12:49:43,570 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/greenDetail_Assembly.csv
+ 2026-06-16 12:49:43,573 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/greenDetail_CICS.csv
+ 2026-06-16 12:49:43,579 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/greenDetail_Rexx.csv
+ 2026-06-16 12:49:43,582 	INFO	MODULMSG ; Body	Output CSV file>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/greenDetail_Cobol.csv
+ 2026-06-16 12:49:43,587 	INFO	MODULMSG ; Body	Processing Green data...
+ 2026-06-16 12:49:43,588 	WARNING	MODULMSG ; Body	No Green patterns found.
+ 2026-06-16 12:49:43,589 	INFO	MODULMSG ; Body	End of Green data processing.
+ 2026-06-16 12:49:44,123 	INFO	MODULMSG ; Body	Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/cast/application/carlapplevel.py", line 104, in runAppLevelExtension
+    clsObject.end_application(application)
+  File "/home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel/main.py", line 773, in end_application
+    ok = ThirdPartyAnalyzer().transfer_to_csv(api, application_id,  application.name, os.path.normpath(self.output_folder))
+  File "/home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel/thirdparty_analyzer.py", line 311, in transfer_to_csv
+    ret = api.poll_processing(application_id)
+  File "/home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel/thirdparty_analyzer.py", line 159, in poll_processing
+    if not reponse:
+NameError: name 'reponse' is not defined
+
+
+2026-06-16 12:49:44.155 - [END] end_application of module main of class Extension

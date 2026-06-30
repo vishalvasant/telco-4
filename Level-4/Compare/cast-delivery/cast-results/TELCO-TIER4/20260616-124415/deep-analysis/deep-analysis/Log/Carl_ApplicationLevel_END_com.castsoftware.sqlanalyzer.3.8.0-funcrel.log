@@ -1,0 +1,315 @@
+2026-06-16 12:49:37.410 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:37.415 - Current Configuration:
+2026-06-16 12:49:37.417 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:49:37.418 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:49:37.418 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:49:37.419 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:49:37.420 - LSA Relative Folder: com.castsoftware.sqlanalyzer.3.8.0-funcrel/
+2026-06-16 12:49:37.421 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:49:37.423 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:49:37.424 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:49:37.425 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:37.426 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:37.428 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:49:37.429 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:49:37.430 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:37.430 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:37.431 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:49:37.432 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:49:37.433 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:49:37.433 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:49:37.434 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:49:37.435 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:37.435 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:37.436 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:49:37.437 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:38.787 - Loading MetaModel from cache.
+2026-06-16 12:49:39.416 - [START] load python
+2026-06-16 12:49:39.519 - [END] load python
+2026-06-16 12:49:39.520 - [START] register callback
+2026-06-16 12:49:40.252 - [END] register callback
+2026-06-16 12:49:40.252 - ----------------------------------------------------------
+2026-06-16 12:49:40.253 - [START] end_application of module copy_dept_of_code_from_1101009to9 of class CopyDepthOfCode
+2026-06-16 12:49:42.130 - [START] load object, links and properties
+2026-06-16 12:49:42.151 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:42.183 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:42.197 -   Total loaded: 
+2026-06-16 12:49:42.198 -     441 objects
+2026-06-16 12:49:42.199 -     535 links
+2026-06-16 12:49:42.199 -     4126 properties
+2026-06-16 12:49:42.201 - [END] [Duration=67ms] load object, links and properties
+2026-06-16 12:49:42.205 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:42.205 - [END] end_application of module copy_dept_of_code_from_1101009to9 of class CopyDepthOfCode
+2026-06-16 12:49:42.205 - ----------------------------------------------------------
+2026-06-16 12:49:42.206 - [START] end_application of module copy_length_of_the_longest_line of class CopyLengthOfTheLongestLine
+2026-06-16 12:49:43.077 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:43.078 - [END] end_application of module copy_length_of_the_longest_line of class CopyLengthOfTheLongestLine
+2026-06-16 12:49:43.079 - ----------------------------------------------------------
+2026-06-16 12:49:43.080 - [START] end_application of module copy_maxdepth_for_missing_subqueries of class CopyMaxDepthToNumberOfSubqueries
+2026-06-16 12:49:43.753 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:43.753 - [END] end_application of module copy_maxdepth_for_missing_subqueries of class CopyMaxDepthToNumberOfSubqueries
+2026-06-16 12:49:43.754 - ----------------------------------------------------------
+2026-06-16 12:49:43.755 - [START] end_application of module copy_maxdepth_from_150to9 of class CopyMaxDepthToMaxSQLSubqueriesNestedLevels
+2026-06-16 12:49:45.055 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:45.056 - [END] end_application of module copy_maxdepth_from_150to9 of class CopyMaxDepthToMaxSQLSubqueriesNestedLevels
+2026-06-16 12:49:45.057 - ----------------------------------------------------------
+2026-06-16 12:49:45.058 - [START] end_application of module copy_union_values of class CopypreferUnionAllToUnion
+2026-06-16 12:49:46.098 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:46.099 - [END] end_application of module copy_union_values of class CopypreferUnionAllToUnion
+2026-06-16 12:49:46.099 - ----------------------------------------------------------
+2026-06-16 12:49:46.100 - [START] end_application of module fix_apm_sources of class LineOfCodeExtension
+2026-06-16 12:49:47.134 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:47.134 - [WARNING] request : delete from TypCat where IdCatParent = 10048 and IdTyp >= 1101000 and IdTyp <= 1101999
+2026-06-16 12:49:47.135 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:47.135 - [WARNING] request : 
+        update ObjInf set InfVal = 0 where
+        IdObj in (select IdKey from Keys
+                  where ObjTyp = 1000007 and (LOWER(KeyNam) like '%.sqltablesize' or LOWER(KeyNam) like '%.uaxdirectory' or LOWER(KeyNam) like '%.gdpr'))
+        and InfTyp = 1 and InfSubTyp=0
+                
+2026-06-16 12:49:47.139 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:47,132 	INFO	MODULMSG ; Body	Start fixing LOC for sqltablesize and uaxdirectory files
+ 2026-06-16 12:49:47,136 	INFO	MODULMSG ; Body	End fixing LOC for sqltablesize and uaxdirectory files
+
+2026-06-16 12:49:47.147 - [END] end_application of module fix_apm_sources of class LineOfCodeExtension
+2026-06-16 12:49:47.149 - ----------------------------------------------------------
+2026-06-16 12:49:47.150 - [START] end_application of module fix_index_order of class IndexExtension
+2026-06-16 12:49:47.651 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:47,647 	INFO	MODULMSG ; Body	Start fixing order on index links
+ 2026-06-16 12:49:47,648 	INFO	MODULMSG ; Body	End fixing order on index links
+
+2026-06-16 12:49:47.651 - [END] end_application of module fix_index_order of class IndexExtension
+2026-06-16 12:49:47.651 - ----------------------------------------------------------
+2026-06-16 12:49:47.652 - [START] end_application of module fix_select_all_ua of class FixSelectAll
+2026-06-16 12:49:48.081 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:48.082 - [WARNING] request : select count(1)
+                        from
+                          Keys k
+                            join ObjInf oi
+                            on k.IdKey = oi.IdObj
+                           and oi.InfTyp = 9 
+                           and oi.InfSubTyp in (256, 2067)
+                           and k.ObjTyp between 1101000 and 1101999
+2026-06-16 12:49:48.084 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:48,080 	INFO	MODULMSG ; Body	Start removing UA select all properties for SQL Analyzer Objects and  object's from languages having SQL Named Queries objects
+
+2026-06-16 12:49:48.084 - [END] end_application of module fix_select_all_ua of class FixSelectAll
+2026-06-16 12:49:48.085 - ----------------------------------------------------------
+2026-06-16 12:49:48.085 - [START] end_application of module fix_vendor_of_dds_files of class UpdateVariant
+2026-06-16 12:49:48.538 - [WARNING] API  not implemented.
+2026-06-16 12:49:48.542 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:48,537 	INFO	MODULMSG ; Body	Start fixing Vendor for dds files
+ 2026-06-16 12:49:48,539 	INFO	MODULMSG ; Body	End fixing Vendor for dds files
+
+2026-06-16 12:49:48.542 - [END] end_application of module fix_vendor_of_dds_files of class UpdateVariant
+2026-06-16 12:49:48.543 - ----------------------------------------------------------
+2026-06-16 12:49:48.543 - [START] end_application of module fix_views_complexity of class ViewsCyclomaticComplexity
+2026-06-16 12:49:49.107 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:49.107 - [END] end_application of module fix_views_complexity of class ViewsCyclomaticComplexity
+2026-06-16 12:49:49.108 - ----------------------------------------------------------
+2026-06-16 12:49:49.110 - [START] end_application of module migrate_squirrel_applications of class MigrateSQuirreLApplications
+2026-06-16 12:49:49.774 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:49.775 - [END] end_application of module migrate_squirrel_applications of class MigrateSQuirreLApplications
+2026-06-16 12:49:49.776 - ----------------------------------------------------------
+2026-06-16 12:49:49.777 - [START] end_application of module patch of class PatchingExtension
+2026-06-16 12:49:50.315 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:50.316 - [WARNING] request : 
+        insert into ObjPro
+        select IdObj, IdPro, 0 from (
+        select IdObj, dep.IdPro from ObjPro p, (select IdProMain, IdPro from ProDep where IdPro in (select IdKey from Keys where ObjTyp = 1101005)) dep
+                           where p.IdPro = IdProMain and p.IdObj != IdProMain and IdObj in (select IdKey from Keys where ObjTyp in (select IdTyp from TypCat where IdCatParent = 1101004))
+        except
+        select IdObj, IdPro from ObjPro where IdPro in (select IdPro from ProDep where IdPro in (select IdKey from Keys where ObjTyp = 1101005))) temp
+        ;
+        
+2026-06-16 12:49:50.322 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:50.323 - [END] end_application of module patch of class PatchingExtension
+2026-06-16 12:49:50.325 - ----------------------------------------------------------
+2026-06-16 12:49:50.328 - [START] end_application of module patch_objinf of class ExtensionApplication
+2026-06-16 12:49:50.862 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:50.863 - [WARNING] request : 
+                update ObjInf
+                set InfVal = (select oioi.InfVal
+                                from ObjInf oioi
+                                where ObjInf.IdObj = oioi.IdObj
+                                and ObjInf.InfTyp = 1 and ObjInf.InfSubTyp = 0
+                                and oioi.InfTyp = 1101000 and oioi.InfSubTyp = 6
+                                )
+                where exists(select 1
+                                from ObjInf oioi
+                                where ObjInf.IdObj = oioi.IdObj
+                                and ObjInf.InfTyp = 1 and ObjInf.InfSubTyp = 0
+                                and oioi.InfTyp = 1101000 and oioi.InfSubTyp = 6
+                )
+                
+2026-06-16 12:49:50.864 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:50.864 - [WARNING] request : 
+                update ObjInf
+                set InfVal = (select oioi.InfVal
+                                from ObjInf oioi
+                                where ObjInf.IdObj = oioi.IdObj
+                                and ObjInf.InfTyp = 114 and ObjInf.InfSubTyp = 1
+                                and oioi.InfTyp = 1101000 and oioi.InfSubTyp = 59
+                                )
+                where exists(select 1
+                                from ObjInf oioi
+                                where ObjInf.IdObj = oioi.IdObj
+                                and ObjInf.InfTyp = 114 and ObjInf.InfSubTyp = 1
+                                and oioi.InfTyp = 1101000 and oioi.InfSubTyp = 59
+                )
+                
+2026-06-16 12:49:50.866 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:50.867 - [END] end_application of module patch_objinf of class ExtensionApplication
+2026-06-16 12:49:50.867 - ----------------------------------------------------------
+2026-06-16 12:49:50.867 - [START] end_application of module patch_source_files of class ExtensionApplication
+2026-06-16 12:49:51.416 - [WARNING] API update_cast_knowledge_base not implemented.
+2026-06-16 12:49:51.416 - [WARNING] request : insert into CI_NO_OBJECTS (OBJECT_ID, ERROR_ID)
+            select k.IdKey, 0 from Keys k
+            where ObjTyp = 1000007
+            and KeyNam ~* '.plsql|.ddl|.mysql|.db2|.pgsql|.tsql|.pkg|.trg|.pck|.fnc|.spc|.tpb|.tps|.udf|.pls|.bdy|.tab|.vw|.viw|.pkb|.pks|.plb|.viewddl|.trigddl|.dml'
+            and IdKey not in ( select distinct IdParent from KeyPar )
+            and k.IdKey in  (select distinct op1.IdObj 
+                               from ObjPro op1
+                               join Keys k1
+                                 on k1.IdKey = op1.IdPro
+                                and k1.ObjTyp in (1101005) 
+                                )
+            and not k.IdKey in (select IdObj 
+                                  from ObjDsc 
+                                 where InfTyp = 1101000 
+                                   and InfSubTyp = 38
+                               )
+            and k.IdKey not in (select distinct op2.IdObj 
+                                  from ObjPro op2
+                                  join Keys k2
+                                    on k2.IdKey = op2.IdPro
+                                   and k2.ObjTyp not in (1000001, 1101005) 
+                                )
+2026-06-16 12:49:51.417 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:51.418 - [WARNING] request : 
+            delete from KeyPar
+            where exists (select 1
+                                from Keys, Typ
+                                where ObjTyp = IdTyp
+                                and TypNam in ( 'SQLScriptSchema', 'SQLScriptDatabase')
+                                and Keys.IdKey = KeyPar.IdKey)
+                 and exists(select 1
+                 from Keys, Typ
+                 where ObjTyp = IdTyp
+                 and TypNam = 'sourceFile'
+                 and Keys.IdKey = KeyPar.IdParent)
+            
+2026-06-16 12:49:51.423 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:51,415 	INFO	MODULMSG ; Body	Start removing SQL source files without childrens
+ 2026-06-16 12:49:51,417 	INFO	MODULMSG ; Body	End removing SQL source files without childrens
+
+2026-06-16 12:49:51.423 - [END] end_application of module patch_source_files of class ExtensionApplication
+2026-06-16 12:49:51.424 - ----------------------------------------------------------
+2026-06-16 12:49:51.424 - [START] end_application of module patch_typcat of class ExtensionApplication
+2026-06-16 12:49:51.988 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:51.989 - [WARNING] request : 
+        delete from TypCat where IdTyp = 1101005 and IdCatParent in (5020, 5023, 5024)
+        
+2026-06-16 12:49:51.992 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:51.993 - [END] end_application of module patch_typcat of class ExtensionApplication
+2026-06-16 12:49:51.994 - ----------------------------------------------------------
+2026-06-16 12:49:51.995 - [START] end_application of module post_missing_objects of class MissingSQLObjects
+2026-06-16 12:49:54.116 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:52,751 	INFO	MODULMSG ; Body	Start end_application_create_objects for application TELCO-TIER4
+ 2026-06-16 12:49:52,753 	INFO	MODULMSG ; Body	 Start create_missing_objects for Cobol ... 
+ 2026-06-16 12:49:52,754 	INFO	MODULMSG ; Body	Start adding Missing Tables / Views / Procedures / Functions and links between Missing Tables / Views / Procedures / Functions and SQL embedded queries/Oracle Forms and Reports objects with procedural PL/SQL code/ORM CRUD operations for the application TELCO-TIER4 (language Cobol)
+ 2026-06-16 12:49:52,755 	INFO	MODULMSG ; Body	1. Loading SQL embedded queries (CAST_SQL_MetricableQuery) and Oracle Forms and Reports objects with procedural PL/SQL code ... 
+ 2026-06-16 12:49:52,779 	INFO	MODULMSG ; Body	There is no alter/drop/replace/rename tables queries SQL embedded queries to be scanned.
+ 2026-06-16 12:49:52,779 	INFO	MODULMSG ; Body	There is no Oracle Forms and Reports objects with procedural PL/SQL code to be scanned.
+ 2026-06-16 12:49:52,780 	INFO	MODULMSG ; Body	2. Loading ORM CRUD operations  ... 
+ 2026-06-16 12:49:52,781 	INFO	MODULMSG ; Body	There is no ORM CRUD operations to be linked.
+ 2026-06-16 12:49:52,782 	INFO	MODULMSG ; Body	3. Loading database ... 
+ 2026-06-16 12:49:52,793 	INFO	MODULMSG ; Body	Database has been loaded.
+ 2026-06-16 12:49:53,057 	INFO	MODULMSG ; Body	Detected 0 objects.
+ 2026-06-16 12:49:53,058 	INFO	MODULMSG ; Body	End adding Missing Tables / Views / Procedures / Functions and links between Missing Tables / Views / Procedures / Functions and SQL embedded queries/Oracle Forms and Reports objects with procedural PL/SQL code/ORM CRUD operations for the application TELCO-TIER4 (language Cobol).
+ 2026-06-16 12:49:53,058 	INFO	MODULMSG ; Body	 End create_missing_objects  for Cobol ... 
+ 2026-06-16 12:49:53,060 	INFO	MODULMSG ; Body	 Start create_missing_objects for JCL ... 
+ 2026-06-16 12:49:53,061 	INFO	MODULMSG ; Body	Start adding Missing Tables / Views / Procedures / Functions and links between Missing Tables / Views / Procedures / Functions and SQL embedded queries/Oracle Forms and Reports objects with procedural PL/SQL code/ORM CRUD operations for the application TELCO-TIER4 (language JCL)
+ 2026-06-16 12:49:53,061 	INFO	MODULMSG ; Body	1. Loading SQL embedded queries (CAST_SQL_MetricableQuery) and Oracle Forms and Reports objects with procedural PL/SQL code ... 
+ 2026-06-16 12:49:53,064 	INFO	MODULMSG ; Body	There is no create tables queries SQL embedded queries to be scanned.
+ 2026-06-16 12:49:53,064 	INFO	MODULMSG ; Body	There is no alter/drop/replace/rename tables queries SQL embedded queries to be scanned.
+ 2026-06-16 12:49:53,065 	INFO	MODULMSG ; Body	There is no Oracle Forms and Reports objects with procedural PL/SQL code to be scanned.
+ 2026-06-16 12:49:53,065 	INFO	MODULMSG ; Body	2. Loading ORM CRUD operations  ... 
+ 2026-06-16 12:49:53,066 	INFO	MODULMSG ; Body	There is no ORM CRUD operations to be linked.
+ 2026-06-16 12:49:53,066 	INFO	MODULMSG ; Body	3. Loading database ... 
+ 2026-06-16 12:49:53,074 	INFO	MODULMSG ; Body	Database has been loaded.
+ 2026-06-16 12:49:54,101 	INFO	MODULMSG ; Body	Detected 0 objects.
+ 2026-06-16 12:49:54,111 	INFO	MODULMSG ; Body	End adding Missing Tables / Views / Procedures / Functions and links between Missing Tables / Views / Procedures / Functions and SQL embedded queries/Oracle Forms and Reports objects with procedural PL/SQL code/ORM CRUD operations for the application TELCO-TIER4 (language JCL).
+ 2026-06-16 12:49:54,112 	INFO	MODULMSG ; Body	 End create_missing_objects for JCL ... 
+ 2026-06-16 12:49:54,112 	INFO	MODULMSG ; Body	End end_application_create_objects for application TELCO-TIER4
+ 2026-06-16 12:49:54,113 	INFO	MODULMSG ; Body	Start loading Custom Data Sensitivity / GDPR and PCI-DSS safety indicators.
+ 2026-06-16 12:49:54,113 	INFO	MODULMSG ; Body	There is no Embedded / Missing Table candidate for Custom Data Sensitivity / GDPR and PCI-DSS safety indicators.
+ 2026-06-16 12:49:54,113 	INFO	MODULMSG ; Body	End loading Custom Data Sensitivity / GDPR and PCI-DSS safety indicators.
+
+2026-06-16 12:49:54.117 - [END] end_application of module post_missing_objects of class MissingSQLObjects
+2026-06-16 12:49:54.118 - ----------------------------------------------------------
+2026-06-16 12:49:54.118 - [START] end_application of module postapplication_linkschanges of class LinksChanges
+2026-06-16 12:49:56.325 - [WARNING] API  not implemented.
+2026-06-16 12:49:56.337 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:54,606 	INFO	MODULMSG ; Body	Start pushing links from synonyms to aliased objects
+ 2026-06-16 12:49:54,609 	INFO	MODULMSG ; Body	End pushing links from synonyms to aliased objects. No new link have been pushed.
+ 2026-06-16 12:49:54,609 	INFO	MODULMSG ; Body	Start removing temporary objects
+ 2026-06-16 12:49:54,610 	INFO	MODULMSG ; Body	End removing temporary objects
+ 2026-06-16 12:49:54,610 	INFO	MODULMSG ; Body	Start adding missing links between SQL embedded queries and SQL Tables / Views / Procedures / Functions for the application TELCO-TIER4
+ 2026-06-16 12:49:54,611 	INFO	MODULMSG ; Body	1. Loading database
+ 2026-06-16 12:49:54,626 	INFO	MODULMSG ; Body	Start loading SQL Named and Java Property Mapping Queries for the application TELCO-TIER4
+ 2026-06-16 12:49:54,632 	INFO	MODULMSG ; Body	Loaded 9 query object(s).
+ 2026-06-16 12:49:54,640 	INFO	MODULMSG ; Body	There are 9 SQL queries to be processed.
+ 2026-06-16 12:49:55,551 	INFO	MODULMSG ; Body	End adding missing links between SQL embedded queries and SQL Tables / Views / Procedures / Functions for the application TELCO-TIER4. Added 3 new links.
+ 2026-06-16 12:49:55,552 	INFO	MODULMSG ; Body	Start loading Inference Engine Queries for the application TELCO-TIER4
+ 2026-06-16 12:49:55,554 	INFO	MODULMSG ; Body	Loaded 0 Inference Engine Queries.
+ 2026-06-16 12:49:55,554 	INFO	MODULMSG ; Body	End loading Inference Engine Queries for the application TELCO-TIER4
+ 2026-06-16 12:49:55,555 	INFO	MODULMSG ; Body	Start calculating client server quality rules for the application TELCO-TIER4
+ 2026-06-16 12:49:55,556 	INFO	MODULMSG ; Body	Data Column Access is activated
+ 2026-06-16 12:49:55,556 	INFO	MODULMSG ; Body	Quality Rules for Embedded SQL queries in Cobol are activated
+ 2026-06-16 12:49:55,557 	INFO	MODULMSG ; Body	Avoid database parameter tampering rule is activated
+ 2026-06-16 12:49:55,557 	INFO	MODULMSG ; Body	Specific set of checks before moving to Cloud are activated
+ 2026-06-16 12:49:55,561 	INFO	MODULMSG ; Body	2. Scanning Cobol Queries (7).
+ 2026-06-16 12:49:55,561 	INFO	MODULMSG ; Body	Access links between Cobol Data and SQL Columns is activated
+ 2026-06-16 12:49:55,562 	INFO	MODULMSG ; Body	2.1. Start scanning Embedded SQL queries in Cobol
+ 2026-06-16 12:49:56,320 	INFO	MODULMSG ; Body	2.1. End scanning Embedded SQL queries in Cobol
+ 2026-06-16 12:49:56,321 	INFO	MODULMSG ; Body	End calculating client server quality rules for the application TELCO-TIER4
+ 2026-06-16 12:49:56,321 	INFO	MODULMSG ; Body	Start linking CRUD to SQL
+ 2026-06-16 12:49:56,322 	INFO	MODULMSG ; Body	No CRUD operation to link: nothing to do
+ 2026-06-16 12:49:56,322 	INFO	MODULMSG ; Body	Start adding call links between Client code and SQL Tables / Views for application TELCO-TIER4
+ 2026-06-16 12:49:56,324 	INFO	MODULMSG ; Body	End adding call links between Client code and SQL Tables / Views for application TELCO-TIER4. No new link have been added.
+ 2026-06-16 12:49:56,326 	INFO	MODULMSG ; Body	Database subset strategy is None.
+ 2026-06-16 12:49:56,327 	INFO	MODULMSG ; Body	Start database subset calculation for application TELCO-TIER4. Database strategy is None.
+ 2026-06-16 12:49:56,327 	INFO	MODULMSG ; Body	End database subset calculations for application TELCO-TIER4. There is no client-server links to be considered for database subset calculation.
+ 2026-06-16 12:49:56,328 	INFO	MODULMSG ; Body	Start adding missing links between IMS embedded queries and IMS Segments for the application TELCO-TIER4
+ 2026-06-16 12:49:56,328 	INFO	MODULMSG ; Body	1. Loading IMS
+ 2026-06-16 12:49:56,329 	INFO	MODULMSG ; Body	End adding missing links between IMS embedded queries and IMS Segments for the application TELCO-TIER4. No new link have been added.
+
+2026-06-16 12:49:56.337 - [END] end_application of module postapplication_linkschanges of class LinksChanges

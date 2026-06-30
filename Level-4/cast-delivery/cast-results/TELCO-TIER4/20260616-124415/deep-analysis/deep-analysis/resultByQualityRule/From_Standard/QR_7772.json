@@ -1,0 +1,23 @@
+{
+    "ViolationName": "Avoid Artifacts with High Essential Complexity",
+    "ViolationId": 7772,
+    "Violations": [
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 565,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1148,
+                    "objectAipId": 1536,
+                    "lineStart": 1,
+                    "colStart": 1,
+                    "lineEnd": 2,
+                    "colEnd": 1
+                }
+            ]
+        }
+    ]
+}

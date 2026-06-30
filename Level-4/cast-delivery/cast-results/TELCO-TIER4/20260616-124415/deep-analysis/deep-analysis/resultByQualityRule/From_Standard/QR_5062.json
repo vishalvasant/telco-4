@@ -1,0 +1,25 @@
+{
+    "PropertyName": "CAST_MetricAssistant_numberOfAlter.numberOfAlter",
+    "PropertyId": 138899,
+    "ViolationName": "Avoid using ALTER",
+    "ViolationId": 5062,
+    "Violations": [
+        {
+            "violator": 1104,
+            "violatorAipId": 1525,
+            "bookmarks": [
+                {
+                    "ID": 40,
+                    "file": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+                    "fileId": 1104,
+                    "fileAipId": 1525,
+                    "objectAipId": 1525,
+                    "lineStart": 146,
+                    "colStart": 16,
+                    "lineEnd": 146,
+                    "colEnd": 69
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,229 @@
+[
+    {
+        "file": "ObjectDescriptors_0.json",
+        "ids": [
+            {
+                "id": 30,
+                "AipId": 1717,
+                "type": 141887,
+                "parents": []
+            },
+            {
+                "id": 3,
+                "AipId": 1718,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 4,
+                "AipId": 1719,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 5,
+                "AipId": 1720,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 6,
+                "AipId": 1721,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 7,
+                "AipId": 1722,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 8,
+                "AipId": 1723,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 9,
+                "AipId": 1724,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 10,
+                "AipId": 1725,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 11,
+                "AipId": 1726,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 12,
+                "AipId": 1727,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 13,
+                "AipId": 1728,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 14,
+                "AipId": 1729,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 15,
+                "AipId": 1730,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 16,
+                "AipId": 1731,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 17,
+                "AipId": 1732,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 18,
+                "AipId": 1733,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 19,
+                "AipId": 1734,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 20,
+                "AipId": 1735,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 21,
+                "AipId": 1736,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 22,
+                "AipId": 1737,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 23,
+                "AipId": 1738,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 24,
+                "AipId": 1739,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 25,
+                "AipId": 1740,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 26,
+                "AipId": 1741,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 27,
+                "AipId": 1742,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 28,
+                "AipId": 1743,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            },
+            {
+                "id": 29,
+                "AipId": 1744,
+                "type": 1101119,
+                "parents": [
+                    7
+                ]
+            }
+        ]
+    }
+]

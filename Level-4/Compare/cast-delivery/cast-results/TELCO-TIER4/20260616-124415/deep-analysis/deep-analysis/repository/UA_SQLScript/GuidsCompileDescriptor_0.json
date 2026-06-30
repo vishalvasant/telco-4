@@ -1,0 +1,1107 @@
+{
+    "dictionnary": [
+        {
+            "id": 8,
+            "name": "/"
+        },
+        {
+            "id": 9,
+            "name": "/DB2"
+        },
+        {
+            "id": 10,
+            "name": "/DB2/TELDDL01.sql"
+        },
+        {
+            "id": 105,
+            "name": "ALLOW"
+        },
+        {
+            "id": 102,
+            "name": "ALLOWANCE"
+        },
+        {
+            "id": 42,
+            "name": "AMOUNT"
+        },
+        {
+            "id": 40,
+            "name": "AMT"
+        },
+        {
+            "id": 95,
+            "name": "BALANCE"
+        },
+        {
+            "id": 34,
+            "name": "CHARGE"
+        },
+        {
+            "id": 32,
+            "name": "CODE"
+        },
+        {
+            "id": 48,
+            "name": "COUNT"
+        },
+        {
+            "id": 29,
+            "name": "DATE"
+        },
+        {
+            "id": 97,
+            "name": "DAY"
+        },
+        {
+            "id": 60,
+            "name": "DESC"
+        },
+        {
+            "id": 46,
+            "name": "DUE"
+        },
+        {
+            "id": 1,
+            "name": "Database"
+        },
+        {
+            "id": 14,
+            "name": "Database.TELDB"
+        },
+        {
+            "id": 16,
+            "name": "Database.TELDB.TELDB"
+        },
+        {
+            "id": 18,
+            "name": "Database.TELDB.TELDB.BILLS"
+        },
+        {
+            "id": 23,
+            "name": "Database.TELDB.TELDB.BILLS.ACCOUNT_"
+        },
+        {
+            "id": 44,
+            "name": "Database.TELDB.TELDB.BILLS.AMOUNT_"
+        },
+        {
+            "id": 33,
+            "name": "Database.TELDB.TELDB.BILLS.BASE_"
+        },
+        {
+            "id": 52,
+            "name": "Database.TELDB.TELDB.BILLS.BILLS_"
+        },
+        {
+            "id": 20,
+            "name": "Database.TELDB.TELDB.BILLS.BILL_"
+        },
+        {
+            "id": 47,
+            "name": "Database.TELDB.TELDB.BILLS.CDR_"
+        },
+        {
+            "id": 49,
+            "name": "Database.TELDB.TELDB.BILLS.CREATED_"
+        },
+        {
+            "id": 36,
+            "name": "Database.TELDB.TELDB.BILLS.DATA_"
+        },
+        {
+            "id": 39,
+            "name": "Database.TELDB.TELDB.BILLS.DISCOUNT_"
+        },
+        {
+            "id": 30,
+            "name": "Database.TELDB.TELDB.BILLS.DUE_"
+        },
+        {
+            "id": 28,
+            "name": "Database.TELDB.TELDB.BILLS.ISSUE_"
+        },
+        {
+            "id": 22,
+            "name": "Database.TELDB.TELDB.BILLS.MSISDN"
+        },
+        {
+            "id": 25,
+            "name": "Database.TELDB.TELDB.BILLS.PERIOD_"
+        },
+        {
+            "id": 38,
+            "name": "Database.TELDB.TELDB.BILLS.ROAMING_"
+        },
+        {
+            "id": 37,
+            "name": "Database.TELDB.TELDB.BILLS.SMS_"
+        },
+        {
+            "id": 31,
+            "name": "Database.TELDB.TELDB.BILLS.STATUS_"
+        },
+        {
+            "id": 41,
+            "name": "Database.TELDB.TELDB.BILLS.TAX_"
+        },
+        {
+            "id": 43,
+            "name": "Database.TELDB.TELDB.BILLS.TOTAL_"
+        },
+        {
+            "id": 35,
+            "name": "Database.TELDB.TELDB.BILLS.VOICE_"
+        },
+        {
+            "id": 57,
+            "name": "Database.TELDB.TELDB.RATE_"
+        },
+        {
+            "id": 82,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS"
+        },
+        {
+            "id": 84,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.ACCOUNT_"
+        },
+        {
+            "id": 90,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.ACTIVATION_"
+        },
+        {
+            "id": 96,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.BILLING_"
+        },
+        {
+            "id": 92,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.CREDIT_"
+        },
+        {
+            "id": 94,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.CURRENT_"
+        },
+        {
+            "id": 101,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.DATA_"
+        },
+        {
+            "id": 91,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.EXPIRY_"
+        },
+        {
+            "id": 87,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.FIRST_"
+        },
+        {
+            "id": 85,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.LAST_"
+        },
+        {
+            "id": 83,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.MSISDN"
+        },
+        {
+            "id": 88,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.PLAN_"
+        },
+        {
+            "id": 89,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.STATUS_"
+        },
+        {
+            "id": 107,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.SUBS_"
+        },
+        {
+            "id": 98,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.TAX_"
+        },
+        {
+            "id": 104,
+            "name": "Database.TELDB.TELDB.SUBSCRIBERS.VOICE_"
+        },
+        {
+            "id": 109,
+            "name": "Database.TELDB.TELDB.XBILLS1"
+        },
+        {
+            "id": 110,
+            "name": "Database.TELDB.TELDB.XBILLS2"
+        },
+        {
+            "id": 111,
+            "name": "Database.TELDB.TELDB.XSUBS1"
+        },
+        {
+            "id": 112,
+            "name": "Database.TELDB.TELDB.XSUBS2"
+        },
+        {
+            "id": 2,
+            "name": "Database_"
+        },
+        {
+            "id": 27,
+            "name": "END"
+        },
+        {
+            "id": 99,
+            "name": "EXEMPT_"
+        },
+        {
+            "id": 62,
+            "name": "FEE"
+        },
+        {
+            "id": 56,
+            "name": "FK"
+        },
+        {
+            "id": 100,
+            "name": "FLAG"
+        },
+        {
+            "id": 21,
+            "name": "ID"
+        },
+        {
+            "id": 75,
+            "name": "INCLUDED"
+        },
+        {
+            "id": 68,
+            "name": "INCL_"
+        },
+        {
+            "id": 67,
+            "name": "INTL_"
+        },
+        {
+            "id": 66,
+            "name": "LD_"
+        },
+        {
+            "id": 93,
+            "name": "LIMIT"
+        },
+        {
+            "id": 64,
+            "name": "LOCAL_"
+        },
+        {
+            "id": 71,
+            "name": "MB"
+        },
+        {
+            "id": 69,
+            "name": "MINS"
+        },
+        {
+            "id": 86,
+            "name": "NAME"
+        },
+        {
+            "id": 24,
+            "name": "NUM"
+        },
+        {
+            "id": 72,
+            "name": "OVERAGE_"
+        },
+        {
+            "id": 45,
+            "name": "PAID"
+        },
+        {
+            "id": 77,
+            "name": "PCT"
+        },
+        {
+            "id": 53,
+            "name": "PK"
+        },
+        {
+            "id": 58,
+            "name": "PLANS"
+        },
+        {
+            "id": 70,
+            "name": "PLANS.DATA_"
+        },
+        {
+            "id": 76,
+            "name": "PLANS.DISCOUNT_"
+        },
+        {
+            "id": 79,
+            "name": "PLANS.EFFECTIVE_"
+        },
+        {
+            "id": 61,
+            "name": "PLANS.MONTHLY_"
+        },
+        {
+            "id": 81,
+            "name": "PLANS.PLANS_"
+        },
+        {
+            "id": 59,
+            "name": "PLANS.PLAN_"
+        },
+        {
+            "id": 74,
+            "name": "PLANS.SMS_"
+        },
+        {
+            "id": 80,
+            "name": "PLANS.STATUS_"
+        },
+        {
+            "id": 78,
+            "name": "PLANS.TAX_"
+        },
+        {
+            "id": 63,
+            "name": "PLANS.VOICE_"
+        },
+        {
+            "id": 65,
+            "name": "RATE"
+        },
+        {
+            "id": 73,
+            "name": "RT"
+        },
+        {
+            "id": 3,
+            "name": "SQLScript"
+        },
+        {
+            "id": 13,
+            "name": "SQLScriptDatabase?source-"
+        },
+        {
+            "id": 54,
+            "name": "SQLScriptForeignKey?source-"
+        },
+        {
+            "id": 108,
+            "name": "SQLScriptIndex?source-"
+        },
+        {
+            "id": 15,
+            "name": "SQLScriptSchema?source-"
+        },
+        {
+            "id": 17,
+            "name": "SQLScriptTable?source-"
+        },
+        {
+            "id": 19,
+            "name": "SQLScriptTableColumn?source-"
+        },
+        {
+            "id": 51,
+            "name": "SQLScriptUniqueConstraint?source-"
+        },
+        {
+            "id": 11,
+            "name": "SQLScript_"
+        },
+        {
+            "id": 26,
+            "name": "START"
+        },
+        {
+            "id": 55,
+            "name": "SUB_"
+        },
+        {
+            "id": 50,
+            "name": "TS"
+        },
+        {
+            "id": 106,
+            "name": "UPDATED"
+        },
+        {
+            "id": 103,
+            "name": "USED"
+        },
+        {
+            "id": 12,
+            "name": "com.castsoftware.sqlanalyzer"
+        },
+        {
+            "id": 0,
+            "name": "source-"
+        },
+        {
+            "id": 6,
+            "name": "source}"
+        },
+        {
+            "id": 4,
+            "name": "universalDirectory.§"
+        },
+        {
+            "id": 5,
+            "name": "{"
+        },
+        {
+            "id": 7,
+            "name": "§"
+        }
+    ],
+    "guids": [
+        {
+            "id": 1,
+            "AipId": 0,
+            "guid": [
+                0,
+                1
+            ]
+        },
+        {
+            "id": 3,
+            "AipId": 1,
+            "guid": [
+                0,
+                2,
+                3
+            ]
+        },
+        {
+            "id": 6,
+            "AipId": 2,
+            "guid": [
+                4,
+                5,
+                6,
+                7,
+                8
+            ]
+        },
+        {
+            "id": 7,
+            "AipId": 3,
+            "guid": [
+                4,
+                5,
+                6,
+                7,
+                9
+            ]
+        },
+        {
+            "id": 12,
+            "AipId": 4,
+            "guid": [
+                7,
+                5,
+                6,
+                7,
+                10
+            ]
+        },
+        {
+            "id": 17,
+            "AipId": 5,
+            "guid": [
+                0,
+                2,
+                11,
+                12
+            ]
+        },
+        {
+            "id": 20,
+            "AipId": 6,
+            "guid": [
+                13,
+                14
+            ]
+        },
+        {
+            "id": 26,
+            "AipId": 7,
+            "guid": [
+                15,
+                16
+            ]
+        },
+        {
+            "id": 31,
+            "AipId": 8,
+            "guid": [
+                17,
+                18
+            ]
+        },
+        {
+            "id": 37,
+            "AipId": 9,
+            "guid": [
+                19,
+                20,
+                21
+            ]
+        },
+        {
+            "id": 42,
+            "AipId": 10,
+            "guid": [
+                19,
+                22
+            ]
+        },
+        {
+            "id": 47,
+            "AipId": 11,
+            "guid": [
+                19,
+                23,
+                24
+            ]
+        },
+        {
+            "id": 52,
+            "AipId": 12,
+            "guid": [
+                19,
+                25,
+                26
+            ]
+        },
+        {
+            "id": 57,
+            "AipId": 13,
+            "guid": [
+                19,
+                25,
+                27
+            ]
+        },
+        {
+            "id": 62,
+            "AipId": 14,
+            "guid": [
+                19,
+                28,
+                29
+            ]
+        },
+        {
+            "id": 67,
+            "AipId": 15,
+            "guid": [
+                19,
+                30,
+                29
+            ]
+        },
+        {
+            "id": 72,
+            "AipId": 16,
+            "guid": [
+                19,
+                31,
+                32
+            ]
+        },
+        {
+            "id": 77,
+            "AipId": 17,
+            "guid": [
+                19,
+                33,
+                34
+            ]
+        },
+        {
+            "id": 82,
+            "AipId": 18,
+            "guid": [
+                19,
+                35,
+                34
+            ]
+        },
+        {
+            "id": 87,
+            "AipId": 19,
+            "guid": [
+                19,
+                36,
+                34
+            ]
+        },
+        {
+            "id": 92,
+            "AipId": 20,
+            "guid": [
+                19,
+                37,
+                34
+            ]
+        },
+        {
+            "id": 97,
+            "AipId": 21,
+            "guid": [
+                19,
+                38,
+                34
+            ]
+        },
+        {
+            "id": 102,
+            "AipId": 22,
+            "guid": [
+                19,
+                39,
+                40
+            ]
+        },
+        {
+            "id": 107,
+            "AipId": 23,
+            "guid": [
+                19,
+                41,
+                42
+            ]
+        },
+        {
+            "id": 112,
+            "AipId": 24,
+            "guid": [
+                19,
+                43,
+                42
+            ]
+        },
+        {
+            "id": 117,
+            "AipId": 25,
+            "guid": [
+                19,
+                44,
+                45
+            ]
+        },
+        {
+            "id": 122,
+            "AipId": 26,
+            "guid": [
+                19,
+                44,
+                46
+            ]
+        },
+        {
+            "id": 127,
+            "AipId": 27,
+            "guid": [
+                19,
+                47,
+                48
+            ]
+        },
+        {
+            "id": 132,
+            "AipId": 28,
+            "guid": [
+                19,
+                49,
+                50
+            ]
+        },
+        {
+            "id": 137,
+            "AipId": 29,
+            "guid": [
+                51,
+                52,
+                53
+            ]
+        },
+        {
+            "id": 143,
+            "AipId": 30,
+            "guid": [
+                54,
+                52,
+                55,
+                56
+            ]
+        },
+        {
+            "id": 149,
+            "AipId": 31,
+            "guid": [
+                17,
+                57,
+                58
+            ]
+        },
+        {
+            "id": 155,
+            "AipId": 32,
+            "guid": [
+                19,
+                57,
+                59,
+                32
+            ]
+        },
+        {
+            "id": 160,
+            "AipId": 33,
+            "guid": [
+                19,
+                57,
+                59,
+                60
+            ]
+        },
+        {
+            "id": 165,
+            "AipId": 34,
+            "guid": [
+                19,
+                57,
+                61,
+                62
+            ]
+        },
+        {
+            "id": 170,
+            "AipId": 35,
+            "guid": [
+                19,
+                57,
+                63,
+                64,
+                65
+            ]
+        },
+        {
+            "id": 175,
+            "AipId": 36,
+            "guid": [
+                19,
+                57,
+                63,
+                66,
+                65
+            ]
+        },
+        {
+            "id": 180,
+            "AipId": 37,
+            "guid": [
+                19,
+                57,
+                63,
+                67,
+                65
+            ]
+        },
+        {
+            "id": 185,
+            "AipId": 38,
+            "guid": [
+                19,
+                57,
+                63,
+                68,
+                69
+            ]
+        },
+        {
+            "id": 190,
+            "AipId": 39,
+            "guid": [
+                19,
+                57,
+                70,
+                68,
+                71
+            ]
+        },
+        {
+            "id": 195,
+            "AipId": 40,
+            "guid": [
+                19,
+                57,
+                70,
+                72,
+                73
+            ]
+        },
+        {
+            "id": 200,
+            "AipId": 41,
+            "guid": [
+                19,
+                57,
+                74,
+                75
+            ]
+        },
+        {
+            "id": 205,
+            "AipId": 42,
+            "guid": [
+                19,
+                57,
+                76,
+                77
+            ]
+        },
+        {
+            "id": 210,
+            "AipId": 43,
+            "guid": [
+                19,
+                57,
+                78,
+                32
+            ]
+        },
+        {
+            "id": 215,
+            "AipId": 44,
+            "guid": [
+                19,
+                57,
+                79,
+                29
+            ]
+        },
+        {
+            "id": 220,
+            "AipId": 45,
+            "guid": [
+                19,
+                57,
+                80,
+                32
+            ]
+        },
+        {
+            "id": 225,
+            "AipId": 46,
+            "guid": [
+                51,
+                57,
+                81,
+                53
+            ]
+        },
+        {
+            "id": 231,
+            "AipId": 47,
+            "guid": [
+                17,
+                82
+            ]
+        },
+        {
+            "id": 237,
+            "AipId": 48,
+            "guid": [
+                19,
+                83
+            ]
+        },
+        {
+            "id": 242,
+            "AipId": 49,
+            "guid": [
+                19,
+                84,
+                24
+            ]
+        },
+        {
+            "id": 247,
+            "AipId": 50,
+            "guid": [
+                19,
+                85,
+                86
+            ]
+        },
+        {
+            "id": 252,
+            "AipId": 51,
+            "guid": [
+                19,
+                87,
+                86
+            ]
+        },
+        {
+            "id": 257,
+            "AipId": 52,
+            "guid": [
+                19,
+                88,
+                32
+            ]
+        },
+        {
+            "id": 262,
+            "AipId": 53,
+            "guid": [
+                19,
+                89,
+                32
+            ]
+        },
+        {
+            "id": 267,
+            "AipId": 54,
+            "guid": [
+                19,
+                90,
+                29
+            ]
+        },
+        {
+            "id": 272,
+            "AipId": 55,
+            "guid": [
+                19,
+                91,
+                29
+            ]
+        },
+        {
+            "id": 277,
+            "AipId": 56,
+            "guid": [
+                19,
+                92,
+                93
+            ]
+        },
+        {
+            "id": 282,
+            "AipId": 57,
+            "guid": [
+                19,
+                94,
+                95
+            ]
+        },
+        {
+            "id": 287,
+            "AipId": 58,
+            "guid": [
+                19,
+                96,
+                97
+            ]
+        },
+        {
+            "id": 292,
+            "AipId": 59,
+            "guid": [
+                19,
+                98,
+                99,
+                100
+            ]
+        },
+        {
+            "id": 297,
+            "AipId": 60,
+            "guid": [
+                19,
+                101,
+                102
+            ]
+        },
+        {
+            "id": 302,
+            "AipId": 61,
+            "guid": [
+                19,
+                101,
+                103
+            ]
+        },
+        {
+            "id": 307,
+            "AipId": 62,
+            "guid": [
+                19,
+                104,
+                105
+            ]
+        },
+        {
+            "id": 312,
+            "AipId": 63,
+            "guid": [
+                19,
+                104,
+                103
+            ]
+        },
+        {
+            "id": 317,
+            "AipId": 64,
+            "guid": [
+                19,
+                85,
+                106
+            ]
+        },
+        {
+            "id": 322,
+            "AipId": 65,
+            "guid": [
+                51,
+                107,
+                53
+            ]
+        },
+        {
+            "id": 328,
+            "AipId": 66,
+            "guid": [
+                108,
+                109
+            ]
+        },
+        {
+            "id": 334,
+            "AipId": 67,
+            "guid": [
+                108,
+                110
+            ]
+        },
+        {
+            "id": 340,
+            "AipId": 68,
+            "guid": [
+                108,
+                111
+            ]
+        },
+        {
+            "id": 346,
+            "AipId": 69,
+            "guid": [
+                108,
+                112
+            ]
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "PropertyName": "CAST_COBOL_Metric_UsingStringuWithoutOverflowCheck.number",
+    "PropertyId": 141009,
+    "ViolationName": "Avoid using STRING without overflow check",
+    "ViolationId": 8470,
+    "Violations": [
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 450,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1536,
+                    "lineStart": 182,
+                    "colStart": 12,
+                    "lineEnd": 186,
+                    "colEnd": 34
+                }
+            ]
+        },
+        {
+            "violator": 1128,
+            "violatorAipId": 1531,
+            "bookmarks": [
+                {
+                    "ID": 451,
+                    "file": "/home/carl/extras/source/BATCH/TELDSC01.cbl",
+                    "fileId": 1128,
+                    "fileAipId": 1531,
+                    "objectAipId": 1531,
+                    "lineStart": 85,
+                    "colStart": 16,
+                    "lineEnd": 87,
+                    "colEnd": 41
+                }
+            ]
+        },
+        {
+            "violator": 1093,
+            "violatorAipId": 1522,
+            "bookmarks": [
+                {
+                    "ID": 452,
+                    "file": "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                    "fileId": 1093,
+                    "fileAipId": 1522,
+                    "objectAipId": 1522,
+                    "lineStart": 133,
+                    "colStart": 20,
+                    "lineEnd": 136,
+                    "colEnd": 47
+                }
+            ]
+        }
+    ]
+}

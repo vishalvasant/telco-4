@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<Configuration>
+  <master name="com.castsoftware.sqlanalyzer" version="3.8.0-funcrel" />
+  <second name="com.castsoftware.mainframe.missingtable" version="1.0.4-funcrel" id="1" />
+</Configuration>

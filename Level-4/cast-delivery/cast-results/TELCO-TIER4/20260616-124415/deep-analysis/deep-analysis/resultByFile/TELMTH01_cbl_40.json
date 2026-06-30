@@ -1,0 +1,223 @@
+{
+    "file": "/home/carl/extras/source/BATCH/TELMTH01.cbl",
+    "ViolationList": [
+        {
+            "ViolationName": "Avoid Programs with a very low comment/code ratio (COBOL)",
+            "ViolationId": 5110,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 510,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Programs (COBOL)",
+            "ViolationId": 5114,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 522,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid undocumented Paragraphs",
+            "ViolationId": 5116,
+            "ViolationsCount": 6,
+            "Violations": [
+                {
+                    "ID": 311,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 74,
+                            "colStart": 8,
+                            "lineEnd": 75,
+                            "colEnd": 51
+                        }
+                    ]
+                },
+                {
+                    "ID": 312,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 64,
+                            "colStart": 8,
+                            "lineEnd": 72,
+                            "colEnd": 49
+                        }
+                    ]
+                },
+                {
+                    "ID": 313,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 56,
+                            "colStart": 8,
+                            "lineEnd": 62,
+                            "colEnd": 21
+                        }
+                    ]
+                },
+                {
+                    "ID": 314,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 44,
+                            "colStart": 8,
+                            "lineEnd": 54,
+                            "colEnd": 51
+                        }
+                    ]
+                },
+                {
+                    "ID": 315,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 39,
+                            "colStart": 8,
+                            "lineEnd": 42,
+                            "colEnd": 72
+                        }
+                    ]
+                },
+                {
+                    "ID": 316,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 31,
+                            "colStart": 8,
+                            "lineEnd": 37,
+                            "colEnd": 21
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid Artifacts with high Commented-out Code Lines Code Lines ratio",
+            "ViolationId": 7126,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 552,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 1,
+                            "colStart": 1,
+                            "lineEnd": 2,
+                            "colEnd": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "ViolationId": 7368,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 239,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 20,
+                            "colStart": 8,
+                            "lineEnd": 20,
+                            "colEnd": 54
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid accessing data by using the position and length",
+            "ViolationId": 7558,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 98,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 46,
+                            "colStart": 17,
+                            "lineEnd": 46,
+                            "colEnd": 39
+                        }
+                    ]
+                },
+                {
+                    "ID": 99,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 45,
+                            "colStart": 17,
+                            "lineEnd": 45,
+                            "colEnd": 39
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid calling programs statically",
+            "ViolationId": 8146,
+            "ViolationsCount": 1,
+            "Violations": [
+                {
+                    "ID": 416,
+                    "violator": 1112,
+                    "violatorAipId": 1527,
+                    "bookmarks": [
+                        {
+                            "lineStart": 58,
+                            "colStart": 12,
+                            "lineEnd": 62,
+                            "colEnd": 20
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

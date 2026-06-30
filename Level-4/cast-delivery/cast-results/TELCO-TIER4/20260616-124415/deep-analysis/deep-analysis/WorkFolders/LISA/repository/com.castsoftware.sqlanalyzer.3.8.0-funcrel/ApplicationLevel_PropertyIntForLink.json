@@ -1,0 +1,84 @@
+{
+    "PropertyList": [
+        {
+            "callerId": 29,
+            "calleeId": 9,
+            "Values": [
+                {
+                    "id": 137663,
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "callerId": 46,
+            "calleeId": 32,
+            "Values": [
+                {
+                    "id": 137663,
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "callerId": 65,
+            "calleeId": 48,
+            "Values": [
+                {
+                    "id": 137663,
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "callerId": 66,
+            "calleeId": 9,
+            "Values": [
+                {
+                    "id": 137663,
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "callerId": 67,
+            "calleeId": 10,
+            "Values": [
+                {
+                    "id": 137663,
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "callerId": 67,
+            "calleeId": 12,
+            "Values": [
+                {
+                    "id": 137663,
+                    "value": 2
+                }
+            ]
+        },
+        {
+            "callerId": 68,
+            "calleeId": 48,
+            "Values": [
+                {
+                    "id": 137663,
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "callerId": 69,
+            "calleeId": 49,
+            "Values": [
+                {
+                    "id": 137663,
+                    "value": 1
+                }
+            ]
+        }
+    ]
+}

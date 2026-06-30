@@ -1,0 +1,84 @@
+{
+    "file": "/home/carl/extras/source/COPYBOOKS/COMMAREA.cpy",
+    "ViolationList": [
+        {
+            "ViolationName": "Never truncate data in MOVE statements",
+            "ViolationId": 7688,
+            "ViolationsCount": 8,
+            "Violations": [
+                {
+                    "ID": 17,
+                    "violator": 1093,
+                    "violatorAipId": 1522,
+                    "bookmarks": [
+                        {
+                            "lineStart": 39,
+                            "colStart": 16,
+                            "lineEnd": 39,
+                            "colEnd": 64
+                        }
+                    ]
+                },
+                {
+                    "ID": 20,
+                    "violator": 1093,
+                    "violatorAipId": 1522,
+                    "bookmarks": [
+                        {
+                            "lineStart": 33,
+                            "colStart": 16,
+                            "lineEnd": 33,
+                            "colEnd": 64
+                        }
+                    ]
+                },
+                {
+                    "ID": 24,
+                    "violator": 1093,
+                    "violatorAipId": 1522,
+                    "bookmarks": [
+                        {
+                            "lineStart": 8,
+                            "colStart": 8,
+                            "lineEnd": 55,
+                            "colEnd": 54
+                        }
+                    ]
+                },
+                {
+                    "ID": 32,
+                    "violator": 1085,
+                    "violatorAipId": 1520,
+                    "bookmarks": [
+                        {
+                            "lineStart": 43,
+                            "colStart": 16,
+                            "lineEnd": 43,
+                            "colEnd": 64
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "ViolationName": "Avoid using INITIALIZE statement on data structures",
+            "ViolationId": 8144,
+            "ViolationsCount": 2,
+            "Violations": [
+                {
+                    "ID": 411,
+                    "violator": 1093,
+                    "violatorAipId": 1522,
+                    "bookmarks": [
+                        {
+                            "lineStart": 8,
+                            "colStart": 8,
+                            "lineEnd": 55,
+                            "colEnd": 54
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+Universal language
+	Extensions used in jobSettings : *.bdy;*.datasensitive;*.db2;*.ddl;*.dml;*.fnc;*.gdpr;*.lf;*.lf38;*.mysql;*.pck;*.pf;*.pf38;*.pgsql;*.pkb;*.pkg;*.pks;*.plb;*.pls;*.plsql;*.spc;*.sql;*.sqlt;*.sqltablesize;*.src;*.tab;*.tpb;*.tps;*.trg;*.trigddl;*.tsql;*.uaxdirectory;*.udf;*.viewddl;*.viw;*.vw
+	Name : SQLScript
+Sources
+	File Path : /home/carl/extras/source/DB2/TELDDL01.sql
+	Permission : Include

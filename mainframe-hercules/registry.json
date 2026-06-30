@@ -1,0 +1,79 @@
+{
+  "mvsImage": "mhardingdk/mvs:tk5",
+  "mvsFlavor": "TK5",
+  "mvsVersion": "MVS 3.8j",
+  "emulator": "SDL Hercules 390",
+  "defaultPorts": {
+    "tn3270": 3270,
+    "herculesHttp": 8038,
+    "mvsHttpd": 8081,
+    "jesReader": 3505
+  },
+  "mvsCredentials": {
+    "user": "HERC01",
+    "password": "CUL8TR",
+    "altUsers": [
+      { "user": "HERC02", "password": "CUL8TR" },
+      { "user": "HERC03", "password": "PASS4U" }
+    ]
+  },
+  "bootWaitSeconds": 120,
+  "projects": {
+    "payroll": {
+      "displayName": "Payroll Processing System",
+      "description": "PAYROLL.cbl batch pipeline — JCL: ALLOCALL, LOADIN, CLGPRUN, RUNPAY",
+      "context": "Payroll-Processing-System",
+      "projectDir": "projects/payroll",
+      "hlq": "PAYROLL",
+      "compatibility": "partial",
+      "compatibilityNote": "Source targets z/OS conventions; compile and run on TK5 after upload via TSO.",
+      "jclDir": "jcl",
+      "sourcePaths": ["COBOL/*.cbl", "COPY/*.cpy", "JCL/*.jcl"]
+    },
+    "carddemo": {
+      "displayName": "AWS CardDemo",
+      "description": "Credit card CICS/VSAM application — z/OS Enterprise COBOL + CICS TS",
+      "context": "aws-mainframe-modernization-carddemo",
+      "projectDir": "projects/carddemo",
+      "hlq": "CARDEM",
+      "compatibility": "reference",
+      "compatibilityNote": "Full CardDemo requires z/OS + CICS. TK5 runs batch subset labs and JCL references only.",
+      "jclDir": "jcl",
+      "sourcePaths": ["app/cbl/*.cbl", "app/jcl/*", "app/cpy/*.cpy"]
+    },
+    "telecom": {
+      "displayName": "Telecom Billing Demo",
+      "description": "Tier-3 telecom billing — COBOL batch, CICS, DB2, JCL, REXX",
+      "context": "TelecomBillingDemo",
+      "projectDir": "projects/telecom",
+      "hlq": "TELECOM",
+      "compatibility": "reference",
+      "compatibilityNote": "Artifacts for analysis; DB2/CICS/REXX require porting for TK5.",
+      "jclDir": "jcl",
+      "sourcePaths": ["COBOL-BATCH/*.CBL", "CICS/*.CBL", "JCL/*.JCL", "JCL/*.PROC"]
+    },
+    "level4": {
+      "displayName": "Telco Tier-4 Demo",
+      "description": "Level-4 telco billing estate — 63 files, CAST anti-patterns, VSAM/GDG labs",
+      "context": "Level-4/TELCO-MAINFRAME-DEMO-TIER4",
+      "projectDir": "projects/level4",
+      "hlq": "TEL4",
+      "compatibility": "partial",
+      "compatibilityNote": "16 TK5 lab jobs (Playbook names via *-LAB.jcl); stubs prove JES scheduling — full COBOL/DB2 = reference. Leadership viz in Level-4/.",
+      "jclDir": "jcl",
+      "demoGuide": "projects/level4/DEMO.md",
+      "vizHtml": "Level-4/TELCO-DEMO-LEADERSHIP-VIZ.html",
+      "sourcePaths": [
+        "BATCH/*.cbl",
+        "ONLINE/*.cbl",
+        "COPYBOOKS/*.cpy",
+        "JCL/*.jcl",
+        "JCL/PROCS/*.jcl",
+        "VSAM/*.jcl",
+        "REXX/*.rexx",
+        "HLASM/*.asm",
+        "PLI/*.pli"
+      ]
+    }
+  }
+}

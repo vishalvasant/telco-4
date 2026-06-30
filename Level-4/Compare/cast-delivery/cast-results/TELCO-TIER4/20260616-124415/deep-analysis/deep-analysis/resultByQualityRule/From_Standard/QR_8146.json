@@ -1,0 +1,42 @@
+{
+    "PropertyName": "CAST_COBOL_Metric_AvoidCallingProgramsStatically.number",
+    "PropertyId": 140734,
+    "ViolationName": "Avoid calling programs statically",
+    "ViolationId": 8146,
+    "Violations": [
+        {
+            "violator": 1128,
+            "violatorAipId": 1531,
+            "bookmarks": [
+                {
+                    "ID": 415,
+                    "file": "/home/carl/extras/source/BATCH/TELDSC01.cbl",
+                    "fileId": 1128,
+                    "fileAipId": 1531,
+                    "objectAipId": 1531,
+                    "lineStart": 56,
+                    "colStart": 12,
+                    "lineEnd": 56,
+                    "colEnd": 61
+                }
+            ]
+        },
+        {
+            "violator": 1112,
+            "violatorAipId": 1527,
+            "bookmarks": [
+                {
+                    "ID": 416,
+                    "file": "/home/carl/extras/source/BATCH/TELMTH01.cbl",
+                    "fileId": 1112,
+                    "fileAipId": 1527,
+                    "objectAipId": 1527,
+                    "lineStart": 58,
+                    "colStart": 12,
+                    "lineEnd": 62,
+                    "colEnd": 20
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,98 @@
+{
+    "PropertyName": "CAST_COBOL_Metric_GoToOutOfPerform.number",
+    "PropertyId": 138589,
+    "ViolationName": "Avoid GOTO jumps out of PERFORM range",
+    "ViolationId": 7274,
+    "Violations": [
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 1,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1536,
+                    "lineStart": 115,
+                    "colStart": 16,
+                    "lineEnd": 115,
+                    "colEnd": 43
+                }
+            ],
+            "secondaryBookmarks": [
+                {
+                    "ID": 2,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1591,
+                    "lineStart": 152,
+                    "colStart": 16,
+                    "lineEnd": 152,
+                    "colEnd": 33
+                }
+            ]
+        },
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 3,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1536,
+                    "lineStart": 115,
+                    "colStart": 16,
+                    "lineEnd": 115,
+                    "colEnd": 43
+                }
+            ],
+            "secondaryBookmarks": [
+                {
+                    "ID": 4,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1591,
+                    "lineStart": 146,
+                    "colStart": 16,
+                    "lineEnd": 146,
+                    "colEnd": 33
+                }
+            ]
+        },
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 5,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1536,
+                    "lineStart": 115,
+                    "colStart": 16,
+                    "lineEnd": 115,
+                    "colEnd": 43
+                }
+            ],
+            "secondaryBookmarks": [
+                {
+                    "ID": 6,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1591,
+                    "lineStart": 136,
+                    "colStart": 16,
+                    "lineEnd": 136,
+                    "colEnd": 33
+                }
+            ]
+        }
+    ]
+}

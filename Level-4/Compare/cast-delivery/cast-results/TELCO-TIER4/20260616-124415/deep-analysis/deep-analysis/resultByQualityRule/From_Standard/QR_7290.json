@@ -1,0 +1,42 @@
+{
+    "PropertyName": "CAST_COBOL_Metric_UnreferencedSectionAndParagraph.number",
+    "PropertyId": 139335,
+    "ViolationName": "Avoid unreferenced Sections and Paragraphs",
+    "ViolationId": 7290,
+    "Violations": [
+        {
+            "violator": 1104,
+            "violatorAipId": 1525,
+            "bookmarks": [
+                {
+                    "ID": 352,
+                    "file": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+                    "fileId": 1104,
+                    "fileAipId": 1525,
+                    "objectAipId": 1525,
+                    "lineStart": 176,
+                    "colStart": 8,
+                    "lineEnd": 180,
+                    "colEnd": 53
+                }
+            ]
+        },
+        {
+            "violator": 1104,
+            "violatorAipId": 1525,
+            "bookmarks": [
+                {
+                    "ID": 353,
+                    "file": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+                    "fileId": 1104,
+                    "fileAipId": 1525,
+                    "objectAipId": 1525,
+                    "lineStart": 149,
+                    "colStart": 7,
+                    "lineEnd": 151,
+                    "colEnd": 37
+                }
+            ]
+        }
+    ]
+}

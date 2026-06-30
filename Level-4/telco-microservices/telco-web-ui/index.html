@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Telco Billing Platform — Tier 4</title>
+  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 20v-8"/><path d="M12 20V8"/><path d="M19 20V4"/>
+            <path d="M2 20h20"/><circle cx="12" cy="4" r="2"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="logo">Telco Billing</span>
+          <span class="subtitle">Tier-4 Operations Console</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-section">Operations</div>
+    <nav>
+      <button class="nav active" data-view="dashboard">
+        <span class="nav-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/>
+            <rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/>
+          </svg>
+        </span>
+        Dashboard
+      </button>
+      <button class="nav" data-view="subscribers">
+        <span class="nav-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </span>
+        Subscribers
+      </button>
+      <button class="nav" data-view="pipeline">
+        <span class="nav-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v6c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/>
+            <path d="M3 11v6c0 1.66 4.03 3 9 3s9-1.34 9-3v-6"/>
+          </svg>
+        </span>
+        CDR Pipeline
+      </button>
+      <div class="nav-section">Revenue</div>
+      <button class="nav" data-view="bills">
+        <span class="nav-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <path d="M14 2v6h6"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+            <line x1="10" y1="9" x2="8" y2="9"/>
+          </svg>
+        </span>
+        Bills &amp; Payments
+      </button>
+      <button class="nav" data-view="disputes">
+        <span class="nav-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+            <line x1="4" y1="22" x2="4" y2="15"/>
+          </svg>
+        </span>
+        Disputes
+      </button>
+      <button class="nav" data-view="ops">
+        <span class="nav-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/>
+            <line x1="12" y1="17" x2="12" y2="21"/><path d="M7 8h2"/><path d="M7 12h6"/>
+          </svg>
+        </span>
+        Platform Ops
+      </button>
+    </nav>
+    <footer class="sidebar-foot">
+      <strong>TELAPP1</strong> Billing · <strong>TELAPP2</strong> Payments<br />
+      Spring Boot microservices · PostgreSQL
+    </footer>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div class="topbar-titles">
+        <h1 id="view-title">Operations Dashboard</h1>
+        <p class="page-sub" id="view-subtitle">Real-time billing platform health and KPIs</p>
+      </div>
+      <div class="topbar-actions">
+        <span id="health-pill" class="pill">Checking…</span>
+        <button id="btn-refresh" class="btn secondary btn-compact">Refresh</button>
+      </div>
+    </header>
+
+    <section id="view-dashboard" class="view active">
+      <div class="cards" id="stat-cards"></div>
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Microservices Health</h2>
+            <p class="panel-desc">Live status of the modernization stack — maps to legacy <code>TEL4LAB</code> environment check.</p>
+          </div>
+        </div>
+        <div id="health-grid" class="health-grid"></div>
+        <pre id="platform-health" class="code-block hidden">Loading…</pre>
+      </div>
+    </section>
+
+    <section id="view-subscribers" class="view">
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Subscriber Master</h2>
+              <p class="panel-desc"><span class="legacy-tag">TELSUBFN</span> VSAM KSDS — customer accounts and balances</p>
+            </div>
+          </div>
+          <div class="table-wrap"><table id="tbl-subscribers"><thead><tr>
+            <th>MSISDN</th><th>Subscriber</th><th>Plan</th><th>Status</th><th>Balance</th>
+          </tr></thead><tbody></tbody></table></div>
+        </div>
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Rate Plans</h2>
+              <p class="panel-desc"><span class="legacy-tag">PLANFILE</span> Plan catalog for rating engine</p>
+            </div>
+          </div>
+          <div class="table-wrap"><table id="tbl-plans"><thead><tr>
+            <th>Code</th><th>Description</th><th>Monthly</th><th>Voice</th><th>Data MB</th>
+          </tr></thead><tbody></tbody></table></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-pipeline" class="view">
+      <div class="panel hero job-panel">
+        <div class="panel-header">
+          <div>
+            <h2>Daily Batch Pipeline</h2>
+            <p class="panel-desc">Ingest CDRs, aggregate usage, apply rating rules, and finalize bills — modern equivalent of the mainframe nightly cycle.</p>
+          </div>
+          <span class="job-badge">Batch Job</span>
+        </div>
+        <div class="pipeline-flow" aria-label="Pipeline steps">
+          <div class="flow-step"><span class="num">1</span><span class="flow-label"><strong>TELDAY01</strong> CDR Load</span></div>
+          <span class="flow-arrow" aria-hidden="true">›</span>
+          <div class="flow-step"><span class="num">2</span><span class="flow-label"><strong>TELAGG01</strong> Aggregate</span></div>
+          <span class="flow-arrow" aria-hidden="true">›</span>
+          <div class="flow-step"><span class="num">3</span><span class="flow-label"><strong>TELRAT01</strong> Rate</span></div>
+          <span class="flow-arrow" aria-hidden="true">›</span>
+          <div class="flow-step"><span class="num">4</span><span class="flow-label"><strong>TELBIL01</strong> Bill</span></div>
+        </div>
+        <div class="action-bar">
+          <div class="action-meta">
+            <span class="action-label">Trigger</span>
+            <span class="action-desc">Runs the full nightly CDR → rating → billing chain via REST orchestration</span>
+          </div>
+          <button id="btn-pipeline" class="btn primary btn-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            <span class="btn-label">Run Daily Pipeline</span>
+          </button>
+        </div>
+        <pre id="pipeline-result" class="code-block hidden job-output"></pre>
+      </div>
+      <div class="panel job-panel">
+        <div class="panel-header">
+          <div>
+            <h2>CDR Statistics</h2>
+            <p class="panel-desc">Unrated records and error queue — invalid CDRs excluded from rated output.</p>
+          </div>
+          <span class="job-badge muted">GDG Archive</span>
+        </div>
+        <pre id="cdr-stats" class="code-block stats-output"></pre>
+        <div class="action-bar compact">
+          <div class="action-meta">
+            <span class="action-label">Archive</span>
+            <span class="action-desc">Roll CDR generation dataset — legacy GDG equivalent</span>
+          </div>
+          <button id="btn-archive" class="btn secondary btn-action">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg>
+            Archive GDG
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-bills" class="view">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Open Bills</h2>
+            <p class="panel-desc"><span class="legacy-tag">TELBILLN</span> Bill master — amounts due and payment status</p>
+          </div>
+        </div>
+        <div class="table-wrap"><table id="tbl-bills"><thead><tr>
+          <th>Bill ID</th><th>MSISDN</th><th>Total</th><th>Due</th><th>Paid</th><th>Status</th><th></th>
+        </tr></thead><tbody></tbody></table></div>
+      </div>
+      <div class="panel payment-flow form-panel">
+        <div class="panel-header">
+          <div>
+            <h2>CSR Payment Entry</h2>
+            <p class="panel-desc">Online payment flow — legacy <span class="legacy-tag">TINQ</span> <span class="legacy-tag">TPAY</span> <span class="legacy-tag">TCNF</span> · batch <span class="legacy-tag">TELPAY01</span></p>
+          </div>
+        </div>
+        <form id="pay-form" class="form-layout">
+          <div class="form-body form-grid">
+            <label class="field">
+              <span class="field-label">Bill ID</span>
+              <input name="billId" required placeholder="BILL00001000" />
+            </label>
+            <label class="field">
+              <span class="field-label">MSISDN</span>
+              <input name="msisdn" placeholder="15551234001" />
+            </label>
+            <label class="field">
+              <span class="field-label">Amount</span>
+              <input name="amount" type="number" step="0.01" required placeholder="0.00" />
+            </label>
+            <label class="field">
+              <span class="field-label">Payment Method</span>
+              <select name="method">
+                <option value="CC">Credit Card</option>
+                <option value="DC">Debit Card</option>
+                <option value="AC">ACH / Bank</option>
+              </select>
+            </label>
+            <label class="field field-wide">
+              <span class="field-label">Reference</span>
+              <input name="reference" placeholder="AUTH-12345" />
+            </label>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Post Payment</button>
+          </div>
+        </form>
+        <p id="pay-msg" class="msg"></p>
+      </div>
+    </section>
+
+    <section id="view-disputes" class="view">
+      <div class="grid-2">
+        <div class="panel form-panel">
+          <div class="panel-header">
+            <div>
+              <h2>File Dispute</h2>
+              <p class="panel-desc"><span class="legacy-tag">TELDISP01</span> TELAPP2 — billing adjustment request</p>
+            </div>
+          </div>
+          <form id="dispute-form" class="form-layout">
+            <div class="form-body form-grid single-col">
+              <label class="field">
+                <span class="field-label">Bill ID</span>
+                <input name="billId" required placeholder="BILL00001000" />
+              </label>
+              <label class="field">
+                <span class="field-label">MSISDN</span>
+                <input name="msisdn" required placeholder="15551234001" />
+              </label>
+              <label class="field">
+                <span class="field-label">Reason</span>
+                <input name="reason" required placeholder="Incorrect roaming charge" />
+              </label>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Submit Dispute</button>
+            </div>
+          </form>
+        </div>
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Dispute Queue</h2>
+          </div>
+          <div class="table-wrap"><table id="tbl-disputes"><thead><tr>
+            <th>ID</th><th>Bill</th><th>MSISDN</th><th>Reason</th><th>Status</th>
+          </tr></thead><tbody></tbody></table></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-ops" class="view">
+      <div class="grid-2">
+        <div class="panel job-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Environment Catalog</h2>
+              <p class="panel-desc">Service discovery scan — equivalent to Hercules <code>TEL4LAB.jcl</code> / LISTCAT.</p>
+            </div>
+            <span class="job-badge">Health Check</span>
+          </div>
+          <pre id="ops-health" class="code-block job-output empty-hint">Click "Run Catalog Scan" to fetch platform health details.</pre>
+          <div class="action-bar compact">
+            <div class="action-meta">
+              <span class="action-label">Catalog Scan</span>
+              <span class="action-desc">Probe all microservices and gateway endpoints</span>
+            </div>
+            <button id="btn-health" class="btn secondary btn-action">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              Run Catalog Scan
+            </button>
+          </div>
+        </div>
+        <div class="panel job-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Month-End Close</h2>
+              <p class="panel-desc"><span class="legacy-tag">TELMTH01</span> Period close, archive roll, and reporting.</p>
+            </div>
+            <span class="job-badge">Batch Job</span>
+          </div>
+          <pre id="monthend-result" class="code-block hidden job-output"></pre>
+          <div class="action-bar compact">
+            <div class="action-meta">
+              <span class="action-label">Month-End</span>
+              <span class="action-desc">Close billing period and roll archives</span>
+            </div>
+            <button id="btn-monthend" class="btn secondary btn-action">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Run Month-End
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+    "ViolationName": "Avoid Artifacts with High Cyclomatic Complexity",
+    "ViolationId": 7766,
+    "Violations": [
+        {
+            "violator": 1156,
+            "violatorAipId": 1538,
+            "bookmarks": [
+                {
+                    "ID": 564,
+                    "file": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+                    "fileId": 1156,
+                    "fileAipId": 1156,
+                    "objectAipId": 1538,
+                    "lineStart": 1,
+                    "colStart": 1,
+                    "lineEnd": 2,
+                    "colEnd": 1
+                }
+            ]
+        }
+    ]
+}

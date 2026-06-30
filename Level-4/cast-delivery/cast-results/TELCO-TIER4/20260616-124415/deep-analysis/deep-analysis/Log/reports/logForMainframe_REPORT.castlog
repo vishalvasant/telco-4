@@ -1,0 +1,16 @@
+{
+    "errors": [
+        {
+            "path": "logForMainframe.castlog",
+            "line": 47,
+            "time": "2026-06-16 12:49:23.623",
+            "text": "Cannot read file content whose path is '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/DataSafety/PCIDSS_Keywords.datasensitive'. The file could not be located."
+        },
+        {
+            "path": "logForMainframe.castlog",
+            "line": 49,
+            "time": "2026-06-16 12:49:23.626",
+            "text": "Cannot read file content whose path is '/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/DataSafety/GDPR_Keywords.datasensitive'. The file could not be located."
+        }
+    ]
+}

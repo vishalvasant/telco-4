@@ -1,0 +1,10 @@
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:47,631 	INFO	MODULMSG ; Body	[automaticlinksvalidator] Auto validating dynamic links
+ 2026-06-16 12:49:47,632 	INFO	MODULMSG ; Body	[automaticlinksvalidator] Create empty report
+ 2026-06-16 12:49:47,635 	INFO	MODULMSG ; Body	[automaticlinksvalidator] Get dynamic links
+ 2026-06-16 12:49:47,706 	INFO	MODULMSG ; Body	[automaticlinksvalidator] Apply rules
+ 2026-06-16 12:49:47,707 	INFO	MODULMSG ; Body	[automaticlinksvalidator] Finalize report
+ 2026-06-16 12:49:47,708 	INFO	MODULMSG ; Body	[automaticlinksvalidator] On 0 dynamic links (0 of which are without bookmarks), 0 have been handled, 0 have been validated (0 of which are without bookmarks), 0 have been ignored (0 of which are without bookmarks). 100 have been auto-validated. 0 remain to be examined.
+ 2026-06-16 12:49:47,712 	INFO	MODULMSG ; Body	[automaticlinksvalidator] Publish report
+ 2026-06-16 12:49:47,712 	INFO	MODULMSG ; Body	[automaticlinksvalidator] Report published
+ 2026-06-16 12:49:47,737 	INFO	MODULMSG ; Body	[automaticlinksvalidator] Generated report /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/dlm_report_2026-06-16_12-49-47.xlsx

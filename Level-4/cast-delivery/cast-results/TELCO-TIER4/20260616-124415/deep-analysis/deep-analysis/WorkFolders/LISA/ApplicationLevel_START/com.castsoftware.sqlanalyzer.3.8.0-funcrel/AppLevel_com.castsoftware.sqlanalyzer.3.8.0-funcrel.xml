@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<analysis formatVersion="1">
+  <global>
+    <AipLightDirectory>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis</AipLightDirectory>
+    <logFile>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log/Carl_ApplicationLevel_START_com.castsoftware.sqlanalyzer.3.8.0-funcrel.log</logFile>
+    <LISA>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA</LISA>
+    <LTSA>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA</LTSA>
+    <storageRelativeFolder></storageRelativeFolder>
+    <LocalInstanceName>com.castsoftware.sqlanalyzer.3.8.0-funcrel</LocalInstanceName>
+    <carlVersionStr>3.1.25-funcrel</carlVersionStr>
+    <coreVersionStr>CAST 8.3.43 ( Build 10292 )</coreVersionStr>
+    <coreVersion major="8" minor="3" release="43" />
+    <corePath>/opt/carl</corePath>
+    <technology>CrossTechno</technology>
+    <metaModelCacheDir>/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/</metaModelCacheDir>
+    <castMSMode>false</castMSMode>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51</plugin>
+    <plugin>/home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel</plugin>
+    <FilteredProps></FilteredProps>
+    <name>com.castsoftware.sqlanalyzer.3.8.0-funcrel</name>
+    <jobId>1</jobId>
+    <userProjectId>2</userProjectId>
+    <amtInstanceThreshold>200000</amtInstanceThreshold>
+    <amtInfEngTrace>No</amtInfEngTrace>
+    <activeExtension>Yes</activeExtension>
+    <securityAnalyzer>Yes</securityAnalyzer>
+    <connectionProfile>NoConnection</connectionProfile>
+    <sessionId>185</sessionId>
+  </global>
+  <applicationlevel>
+    <applicationName name="TELCO-TIER4" />
+    <start_or_end_application type="start" />
+    <ModuleClass ModuleName="copy_dept_of_code_from_1101009to9" ClassName="CopyDepthOfCode" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="copy_length_of_the_longest_line" ClassName="CopyLengthOfTheLongestLine" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="copy_maxdepth_for_missing_subqueries" ClassName="CopyMaxDepthToNumberOfSubqueries" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="copy_maxdepth_from_150to9" ClassName="CopyMaxDepthToMaxSQLSubqueriesNestedLevels" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="copy_union_values" ClassName="CopypreferUnionAllToUnion" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="fix_apm_sources" ClassName="LineOfCodeExtension" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="fix_index_order" ClassName="IndexExtension" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="fix_metamodel" ClassName="SQLAnalyzerMetamodelChanges" end_application="false" start_application="false" />
+    <ModuleClass ModuleName="fix_select_all_ua" ClassName="FixSelectAll" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="fix_vendor_of_dds_files" ClassName="UpdateVariant" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="fix_views_complexity" ClassName="ViewsCyclomaticComplexity" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="migrate_squirrel_applications" ClassName="MigrateSQuirreLApplications" end_application="true" start_application="true" />
+    <ModuleClass ModuleName="patch" ClassName="PatchingExtension" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="patch_objinf" ClassName="ExtensionApplication" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="patch_source_files" ClassName="ExtensionApplication" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="patch_typcat" ClassName="ExtensionApplication" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="post_missing_objects" ClassName="MissingSQLObjects" end_application="true" start_application="false" />
+    <ModuleClass ModuleName="postapplication_linkschanges" ClassName="LinksChanges" end_application="true" start_application="false" />
+    <RootPath path="/home/carl/extras/source" />
+    <Highlight>
+      <url value="https://castimaging.io/highlight" />
+      <key value="cast_0047bf85bc6b22a7d2914ef5e1ad45d41ad843ae" />
+      <company_id value="2" />
+    </Highlight>
+  </applicationlevel>
+</analysis>

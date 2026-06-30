@@ -1,0 +1,314 @@
+{
+    "dictionnary": [
+        {
+            "id": 0,
+            "name": "TELCO-TIER4/com.castsoftware.sqlanalyzer"
+        },
+        {
+            "id": 1,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.SUPGROUP"
+        },
+        {
+            "id": 2,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.UACC"
+        },
+        {
+            "id": 3,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.OWNER"
+        },
+        {
+            "id": 4,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.ID"
+        },
+        {
+            "id": 5,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.ACCESS"
+        },
+        {
+            "id": 6,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.CLASS"
+        },
+        {
+            "id": 7,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.RACLIST"
+        },
+        {
+            "id": 8,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.TRANSACTION"
+        },
+        {
+            "id": 9,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.PROGRAM"
+        },
+        {
+            "id": 10,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.TWASIZE"
+        },
+        {
+            "id": 11,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.TASKDATALOC"
+        },
+        {
+            "id": 12,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.DESCRIPTION"
+        },
+        {
+            "id": 13,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.LANGUAGE"
+        },
+        {
+            "id": 14,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.RELOAD"
+        },
+        {
+            "id": 15,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.FILES"
+        },
+        {
+            "id": 16,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.FILE"
+        },
+        {
+            "id": 17,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.DSNAME"
+        },
+        {
+            "id": 18,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.RLSACCESS"
+        },
+        {
+            "id": 19,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.READINTEG"
+        },
+        {
+            "id": 20,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.ADD"
+        },
+        {
+            "id": 21,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.BROWSE"
+        },
+        {
+            "id": 22,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.STRINGS"
+        },
+        {
+            "id": 23,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.LSRPOOLID"
+        },
+        {
+            "id": 24,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.TDQUEUE"
+        },
+        {
+            "id": 25,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.DDNAME"
+        },
+        {
+            "id": 26,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.OPENTIME"
+        },
+        {
+            "id": 27,
+            "name": "SQLScript_Missing_Procedure?TELDB.TELDB.DISPOSITION"
+        }
+    ],
+    "guids": [
+        {
+            "id": 30,
+            "AipId": 1717,
+            "guid": [
+                0
+            ]
+        },
+        {
+            "id": 3,
+            "AipId": 1718,
+            "guid": [
+                1
+            ]
+        },
+        {
+            "id": 4,
+            "AipId": 1719,
+            "guid": [
+                2
+            ]
+        },
+        {
+            "id": 5,
+            "AipId": 1720,
+            "guid": [
+                3
+            ]
+        },
+        {
+            "id": 6,
+            "AipId": 1721,
+            "guid": [
+                4
+            ]
+        },
+        {
+            "id": 7,
+            "AipId": 1722,
+            "guid": [
+                5
+            ]
+        },
+        {
+            "id": 8,
+            "AipId": 1723,
+            "guid": [
+                6
+            ]
+        },
+        {
+            "id": 9,
+            "AipId": 1724,
+            "guid": [
+                7
+            ]
+        },
+        {
+            "id": 10,
+            "AipId": 1725,
+            "guid": [
+                8
+            ]
+        },
+        {
+            "id": 11,
+            "AipId": 1726,
+            "guid": [
+                9
+            ]
+        },
+        {
+            "id": 12,
+            "AipId": 1727,
+            "guid": [
+                10
+            ]
+        },
+        {
+            "id": 13,
+            "AipId": 1728,
+            "guid": [
+                11
+            ]
+        },
+        {
+            "id": 14,
+            "AipId": 1729,
+            "guid": [
+                12
+            ]
+        },
+        {
+            "id": 15,
+            "AipId": 1730,
+            "guid": [
+                13
+            ]
+        },
+        {
+            "id": 16,
+            "AipId": 1731,
+            "guid": [
+                14
+            ]
+        },
+        {
+            "id": 17,
+            "AipId": 1732,
+            "guid": [
+                15
+            ]
+        },
+        {
+            "id": 18,
+            "AipId": 1733,
+            "guid": [
+                16
+            ]
+        },
+        {
+            "id": 19,
+            "AipId": 1734,
+            "guid": [
+                17
+            ]
+        },
+        {
+            "id": 20,
+            "AipId": 1735,
+            "guid": [
+                18
+            ]
+        },
+        {
+            "id": 21,
+            "AipId": 1736,
+            "guid": [
+                19
+            ]
+        },
+        {
+            "id": 22,
+            "AipId": 1737,
+            "guid": [
+                20
+            ]
+        },
+        {
+            "id": 23,
+            "AipId": 1738,
+            "guid": [
+                21
+            ]
+        },
+        {
+            "id": 24,
+            "AipId": 1739,
+            "guid": [
+                22
+            ]
+        },
+        {
+            "id": 25,
+            "AipId": 1740,
+            "guid": [
+                23
+            ]
+        },
+        {
+            "id": 26,
+            "AipId": 1741,
+            "guid": [
+                24
+            ]
+        },
+        {
+            "id": 27,
+            "AipId": 1742,
+            "guid": [
+                25
+            ]
+        },
+        {
+            "id": 28,
+            "AipId": 1743,
+            "guid": [
+                26
+            ]
+        },
+        {
+            "id": 29,
+            "AipId": 1744,
+            "guid": [
+                27
+            ]
+        }
+    ]
+}

@@ -1,0 +1,145 @@
+2026-06-16 12:49:37.390 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:37.393 - Current Configuration:
+2026-06-16 12:49:37.394 - CARL Version: 3.1.25-funcrel
+2026-06-16 12:49:37.394 - CAIP Version: CAST 8.3.43 ( Build 10292 )
+2026-06-16 12:49:37.395 - LISA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/
+2026-06-16 12:49:37.395 - LTSA Folder: /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LTSA/
+2026-06-16 12:49:37.396 - LSA Relative Folder: com.castsoftware.html5.2.3.20-funcrel/
+2026-06-16 12:49:37.396 - Registering extension /home/carl/extras/extensions/com.castsoftware.jeerules.2.1.6-funcrel
+2026-06-16 12:49:37.397 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.sensitivedata.1.0.0-funcrel
+2026-06-16 12:49:37.397 - Registering extension /home/carl/extras/extensions/com.castsoftware.perl.runtime.1.1.2
+2026-06-16 12:49:37.398 - Registering extension /home/carl/extras/extensions/com.castsoftware.html5.2.3.20-funcrel
+2026-06-16 12:49:37.399 - Registering extension /home/carl/extras/extensions/com.castsoftware.sqlanalyzer.3.8.0-funcrel
+2026-06-16 12:49:37.400 - Registering extension /home/carl/extras/extensions/com.castsoftware.qualitystandards.20260615.0.0-funcrel
+2026-06-16 12:49:37.401 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.missingtable.1.0.4-funcrel
+2026-06-16 12:49:37.402 - Registering extension /home/carl/extras/extensions/com.castsoftware.internal.platform.0.9.35
+2026-06-16 12:49:37.403 - Registering extension /home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel
+2026-06-16 12:49:37.404 - Registering extension /home/carl/extras/extensions/com.castsoftware.mainframe.2.2.9-funcrel
+2026-06-16 12:49:37.404 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.config.tcc.1.3.1-funcrel
+2026-06-16 12:49:37.405 - Registering extension /home/carl/extras/extensions/com.castsoftware.jee.2.0.17-funcrel
+2026-06-16 12:49:37.406 - Registering extension /home/carl/extras/extensions/com.castsoftware.securityanalyzer.1.2.0-funcrel
+2026-06-16 12:49:37.406 - Registering extension /home/carl/extras/extensions/com.castsoftware.java.internal.grep.1.0.1-funcrel
+2026-06-16 12:49:37.407 - Registering extension /home/carl/extras/extensions/com.castsoftware.automaticlinksvalidator.1.0.19-funcrel
+2026-06-16 12:49:37.407 - Registering extension /home/carl/extras/extensions/com.castsoftware.wbslinker.1.7.51
+2026-06-16 12:49:37.408 - Registering extension /home/carl/extras/extensions/com.castsoftware.datacolumnaccess.2.2.4-funcrel
+2026-06-16 12:49:37.410 - ----------------------------------------------------------------------------------------------------
+2026-06-16 12:49:38.787 - Loading MetaModel from cache.
+2026-06-16 12:49:39.374 - [START] load python
+2026-06-16 12:49:39.489 - [END] load python
+2026-06-16 12:49:39.490 - [START] register callback
+2026-06-16 12:49:40.215 - [END] register callback
+2026-06-16 12:49:40.216 - ----------------------------------------------------------
+2026-06-16 12:49:40.216 - [START] end_application of module app_level of class ExtensionApplication
+2026-06-16 12:49:42.561 - [START] load object, links and properties
+2026-06-16 12:49:42.592 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/UA_SQLScript/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:42.663 -   -> loading links from file:/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/repository/Mainframe/ObjectDescriptors_0.json (1/1)
+2026-06-16 12:49:42.693 -   Total loaded: 
+2026-06-16 12:49:42.695 -     441 objects
+2026-06-16 12:49:42.696 -     535 links
+2026-06-16 12:49:42.697 -     4126 properties
+2026-06-16 12:49:42.698 - [END] [Duration=129ms] load object, links and properties
+2026-06-16 12:49:42.702 - [WARNING] API update_cast_knowledge_base not implemented.
+2026-06-16 12:49:42.703 - [WARNING] request : insert into CI_NO_OBJECTS (OBJECT_ID, ERROR_ID)
+        select k.IdKey, 0 from Keys k
+        where ObjTyp = 1000007
+        and KeyNam ~* '.xhtml|.jsp|.jsf|.jsff|.jspx|.jspf|.jsi|.tag|.tags|.tagf|.tagx|.inc|.asp|.aspx|.ascx|.htc|.cshtml|.html|.htm|.ftl|.ftlh|.vm|.vt|.vtl|.js|.jsx|.mjs|.mts|.cts|.jsm|.cjs|.ts|.tsx|.xml|.json|.jade|.pug|.haml|.yml|.yaml|.vue|.properties|.template|.ngt|.hbs|.handlebars|.ejs|.tml|.jst|.mustache|.liquid|.njk|.nunjucks|.shtml|.sshtml|.ssi|.shtm|.stm|.prisma|.lock|.es6|.css|.scss|.less|.sass|.styl|.stylus|.pcss|.postcss|.cssm'
+        and IdKey not in ( select distinct IdParent from KeyPar )
+        and k.IdKey in  (select distinct op1.IdObj 
+                           from ObjPro op1
+                           join Keys k1
+                             on k1.IdKey = op1.IdPro
+                            and k1.ObjTyp in (1020005) 
+                            )
+        and not k.IdKey in (select IdObj 
+                              from ObjInf 
+                             where InfTyp = 1020000 
+                               and InfSubTyp = 5
+                           )
+        and k.IdKey not in (select distinct op2.IdObj 
+                              from ObjPro op2
+                              join Keys k2
+                                on k2.IdKey = op2.IdPro
+                               and k2.ObjTyp not in (1000001, 1020005) 
+                            )
+2026-06-16 12:49:42.705 - [WARNING] API update_cast_knowledge_base not implemented.
+2026-06-16 12:49:42.705 - [WARNING] request : insert into CI_NO_OBJECTS (OBJECT_ID, ERROR_ID)
+        select k.IdKey, 0 from Keys k
+        where ObjTyp = 1000007
+        and KeyNam ~* '.html|.htm|.ftl|.ftlh|.vm|.vt|.vtl|.js|.jsx|.mjs|.mts|.cts|.jsm|.cjs|.ts|.tsx|.xml|.json|.jade|.pug|.haml|.yml|.yaml|.vue|.properties|.template|.ngt|.hbs|.handlebars|.ejs|.tml|.jst|.mustache|.liquid|.njk|.nunjucks|.shtml|.sshtml|.ssi|.shtm|.stm|.prisma|.lock|.es6|.css|.scss|.less|.sass|.styl|.stylus|.pcss|.postcss|.cssm'
+        and IdKey not in ( select distinct IdParent from KeyPar )
+        and not IdKey in
+            (select IdObj from ObjInf where InfTyp = 1020000 and InfSubTyp = 5 
+        )
+        and not exists (
+                    select 1 from AnaPro a1
+                    where 
+                        a1.IdJob in (
+                            select a2.IdJob from Anapro a2
+                            where a2.IdPro in ( select o1.IdPro from Objpro o1 where o1.IdObj = k.IdKey)
+                                 
+                        )
+                        and a1.IdPro not in (select k2.IdKey from Keys k2 where k2.IdKey = a1.IdPro and k2.ObjTyp in (1020005, 1000001, 141813))
+        )
+2026-06-16 12:49:42.715 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+ 2026-06-16 12:49:42,516 	INFO	MODULMSG ; Body	jspExtensions ('.jsp', '.jsf', '.jsff', '.jspx', '*.jspf', '.jsi', '*.tag', '*.tags', '*.tagf', '*.tagx', '.inc', '.xhtml')
+ 2026-06-16 12:49:42,700 	INFO	MODULMSG ; Body	Matching applet references...
+ 2026-06-16 12:49:42,701 	INFO	MODULMSG ; Body	extensions .xhtml|.jsp|.jsf|.jsff|.jspx|.jspf|.jsi|.tag|.tags|.tagf|.tagx|.inc|.asp|.aspx|.ascx|.htc|.cshtml|.html|.htm|.ftl|.ftlh|.vm|.vt|.vtl|.js|.jsx|.mjs|.mts|.cts|.jsm|.cjs|.ts|.tsx|.xml|.json|.jade|.pug|.haml|.yml|.yaml|.vue|.properties|.template|.ngt|.hbs|.handlebars|.ejs|.tml|.jst|.mustache|.liquid|.njk|.nunjucks|.shtml|.sshtml|.ssi|.shtm|.stm|.prisma|.lock|.es6|.css|.scss|.less|.sass|.styl|.stylus|.pcss|.postcss|.cssm
+ 2026-06-16 12:49:42,701 	INFO	MODULMSG ; Body	removing objects without children insert into CI_NO_OBJECTS (OBJECT_ID, ERROR_ID)
+        select k.IdKey, 0 from Keys k
+        where ObjTyp = 1000007
+        and KeyNam ~* '.xhtml|.jsp|.jsf|.jsff|.jspx|.jspf|.jsi|.tag|.tags|.tagf|.tagx|.inc|.asp|.aspx|.ascx|.htc|.cshtml|.html|.htm|.ftl|.ftlh|.vm|.vt|.vtl|.js|.jsx|.mjs|.mts|.cts|.jsm|.cjs|.ts|.tsx|.xml|.json|.jade|.pug|.haml|.yml|.yaml|.vue|.properties|.template|.ngt|.hbs|.handlebars|.ejs|.tml|.jst|.mustache|.liquid|.njk|.nunjucks|.shtml|.sshtml|.ssi|.shtm|.stm|.prisma|.lock|.es6|.css|.scss|.less|.sass|.styl|.stylus|.pcss|.postcss|.cssm'
+        and IdKey not in ( select distinct IdParent from KeyPar )
+        and k.IdKey in  (select distinct op1.IdObj 
+                           from ObjPro op1
+                           join Keys k1
+                             on k1.IdKey = op1.IdPro
+                            and k1.ObjTyp in (1020005) 
+                            )
+        and not k.IdKey in (select IdObj 
+                              from ObjInf 
+                             where InfTyp = 1020000 
+                               and InfSubTyp = 5
+                           )
+        and k.IdKey not in (select distinct op2.IdObj 
+                              from ObjPro op2
+                              join Keys k2
+                                on k2.IdKey = op2.IdPro
+                               and k2.ObjTyp not in (1000001, 1020005) 
+                            )
+ 2026-06-16 12:49:42,704 	INFO	MODULMSG ; Body	removing objects without children (second step) insert into CI_NO_OBJECTS (OBJECT_ID, ERROR_ID)
+        select k.IdKey, 0 from Keys k
+        where ObjTyp = 1000007
+        and KeyNam ~* '.html|.htm|.ftl|.ftlh|.vm|.vt|.vtl|.js|.jsx|.mjs|.mts|.cts|.jsm|.cjs|.ts|.tsx|.xml|.json|.jade|.pug|.haml|.yml|.yaml|.vue|.properties|.template|.ngt|.hbs|.handlebars|.ejs|.tml|.jst|.mustache|.liquid|.njk|.nunjucks|.shtml|.sshtml|.ssi|.shtm|.stm|.prisma|.lock|.es6|.css|.scss|.less|.sass|.styl|.stylus|.pcss|.postcss|.cssm'
+        and IdKey not in ( select distinct IdParent from KeyPar )
+        and not IdKey in
+            (select IdObj from ObjInf where InfTyp = 1020000 and InfSubTyp = 5 
+        )
+        and not exists (
+                    select 1 from AnaPro a1
+                    where 
+                        a1.IdJob in (
+                            select a2.IdJob from Anapro a2
+                            where a2.IdPro in ( select o1.IdPro from Objpro o1 where o1.IdObj = k.IdKey)
+                                 
+                        )
+                        and a1.IdPro not in (select k2.IdKey from Keys k2 where k2.IdKey = a1.IdPro and k2.ObjTyp in (1020005, 1000001, 141813))
+        )
+
+2026-06-16 12:49:42.717 - [END] end_application of module app_level of class ExtensionApplication
+2026-06-16 12:49:42.717 - ----------------------------------------------------------
+2026-06-16 12:49:42.718 - [START] end_application of module patch of class PatchingExtension
+2026-06-16 12:49:42.733 - [WARNING] API sql_tool not implemented.
+2026-06-16 12:49:42.733 - [WARNING] request : 
+        insert into ObjPro
+        select IdObj, IdPro, 0 from (
+        select IdObj, dep.IdPro from ObjPro p, (select IdProMain, IdPro from ProDep where IdPro in (select IdKey from Keys where ObjTyp = 1020005)) dep
+                           where p.IdPro = IdProMain and p.IdObj != IdProMain and IdObj in (select IdKey from Keys where ObjTyp in (select IdTyp from TypCat where IdCatParent = 1020004))
+        except
+        select IdObj, IdPro from ObjPro where IdPro in (select IdPro from ProDep where IdPro in (select IdKey from Keys where ObjTyp = 1020005))) temp
+        ;
+        
+2026-06-16 12:49:42.738 - 
+Timestamp	Level	Topic	Body	Who	Error Number	Runtime File	Line	Module	Source Line	Source Column	Runtime Context	Source
+
+2026-06-16 12:49:42.740 - [END] end_application of module patch of class PatchingExtension

@@ -1,0 +1,15 @@
+#Info 
+# app_version;undefined
+# version_count;unspecified ( perl 5.42.0 x86_64-linux-thread-multi )
+# app_type;exhaustive
+# version_highlight;5.12.0-RELEASE
+# csv_base_filename;Rexx
+# start_date;20260616_1247
+# guid;undefined
+# uuid;9df3a665-c161-4794-8c98-14a7b7ac2ea0
+# base_name;Rexx
+section=Rexx
+Dat_FileName;Dat_Language;Dat_CRC;Dat_SHA256;Dat_AnalysisDate;Dat_AnalysisStatus;Dat_AbortCause;Dat_AnaModel;Dat_Lines;Nbr_Lines;Dat_ContextType;Id_037;Id_251;Id_271;Id_335;Id_371;
+REXX/TELEXEIO.rexx;Rexx;1429699726;b4e8618ef1d7afa9d7612377367cb3ace116a1d748d5e40365cf875c5ce506f0;20260616124718;0;None;unspecified;46;46;;4;8;10;28;8;
+REXX/TELAUTOM.rexx;Rexx;2034932618;907954e51957d146ba7447eda245454c29c6a5071d48e436ddc9197f5b5c78d9;20260616124718;0;None;unspecified;59;59;;5;10;12;41;7;
+REXX/TELJCGEN.rexx;Rexx;1683583566;9e4f9327f2c38dc68237eb97fbaff363cf17a460dfddf82ecb342da75ad2a7f5;20260616124718;512;SyntaxError;unspecified;74;74;-1;-1;-1;-1;-1;-1;

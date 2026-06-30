@@ -1,0 +1,740 @@
+[
+    {
+        "id": 60011,
+        "category": "Transferability",
+        "totalViolations": 225,
+        "listOfRules": [
+            {
+                "id": 5062,
+                "violationName": "Avoid using ALTER",
+                "violationCount": 1
+            },
+            {
+                "id": 5068,
+                "violationName": "Avoid STOP RUN (use GOBACK instead)",
+                "violationCount": 3
+            },
+            {
+                "id": 5080,
+                "violationName": "Avoid Procedure Paragraphs that contains no statements",
+                "violationCount": 1
+            },
+            {
+                "id": 5110,
+                "violationName": "Avoid Programs with a very low comment/code ratio",
+                "violationCount": 12
+            },
+            {
+                "id": 5114,
+                "violationName": "Avoid undocumented Programs",
+                "violationCount": 9
+            },
+            {
+                "id": 5116,
+                "violationName": "Avoid undocumented Paragraphs",
+                "violationCount": 90
+            },
+            {
+                "id": 5144,
+                "violationName": "Avoid using GOTO statement",
+                "violationCount": 5
+            },
+            {
+                "id": 7126,
+                "violationName": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                "violationCount": 39
+            },
+            {
+                "id": 7274,
+                "violationName": "Avoid GOTO jumps out of PERFORM range",
+                "violationCount": 3
+            },
+            {
+                "id": 7290,
+                "violationName": "Avoid unreferenced Sections and Paragraphs",
+                "violationCount": 2
+            },
+            {
+                "id": 7304,
+                "violationName": "IF statements must be closed by END-IF",
+                "violationCount": 13
+            },
+            {
+                "id": 7558,
+                "violationName": "Avoid accessing data by using the position and length",
+                "violationCount": 29
+            },
+            {
+                "id": 7696,
+                "violationName": "A copybook should not includes other copybooks",
+                "violationCount": 2
+            },
+            {
+                "id": 7754,
+                "violationName": "Avoid using COMPUTE statement for elementary arithmetic operation",
+                "violationCount": 13
+            },
+            {
+                "id": 7766,
+                "violationName": "Avoid Artifacts with High Cyclomatic Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7772,
+                "violationName": "Avoid Artifacts with High Essential Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7778,
+                "violationName": "Avoid Artifacts with High Fan-Out",
+                "violationCount": 1
+            }
+        ]
+    },
+    {
+        "id": 60012,
+        "category": "Changeability",
+        "totalViolations": 184,
+        "listOfRules": [
+            {
+                "id": 5062,
+                "violationName": "Avoid using ALTER",
+                "violationCount": 1
+            },
+            {
+                "id": 5068,
+                "violationName": "Avoid STOP RUN (use GOBACK instead)",
+                "violationCount": 3
+            },
+            {
+                "id": 5080,
+                "violationName": "Avoid Procedure Paragraphs that contains no statements",
+                "violationCount": 1
+            },
+            {
+                "id": 5110,
+                "violationName": "Avoid Programs with a very low comment/code ratio",
+                "violationCount": 12
+            },
+            {
+                "id": 5114,
+                "violationName": "Avoid undocumented Programs",
+                "violationCount": 9
+            },
+            {
+                "id": 5116,
+                "violationName": "Avoid undocumented Paragraphs",
+                "violationCount": 90
+            },
+            {
+                "id": 5144,
+                "violationName": "Avoid using GOTO statement",
+                "violationCount": 5
+            },
+            {
+                "id": 7274,
+                "violationName": "Avoid GOTO jumps out of PERFORM range",
+                "violationCount": 3
+            },
+            {
+                "id": 7290,
+                "violationName": "Avoid unreferenced Sections and Paragraphs",
+                "violationCount": 2
+            },
+            {
+                "id": 7304,
+                "violationName": "IF statements must be closed by END-IF",
+                "violationCount": 13
+            },
+            {
+                "id": 7558,
+                "violationName": "Avoid accessing data by using the position and length",
+                "violationCount": 29
+            },
+            {
+                "id": 7754,
+                "violationName": "Avoid using COMPUTE statement for elementary arithmetic operation",
+                "violationCount": 13
+            },
+            {
+                "id": 7766,
+                "violationName": "Avoid Artifacts with High Cyclomatic Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7772,
+                "violationName": "Avoid Artifacts with High Essential Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7778,
+                "violationName": "Avoid Artifacts with High Fan-Out",
+                "violationCount": 1
+            }
+        ]
+    },
+    {
+        "id": 60013,
+        "category": "Robustness",
+        "totalViolations": 211,
+        "listOfRules": [
+            {
+                "id": 5062,
+                "violationName": "Avoid using ALTER",
+                "violationCount": 1
+            },
+            {
+                "id": 5068,
+                "violationName": "Avoid STOP RUN (use GOBACK instead)",
+                "violationCount": 3
+            },
+            {
+                "id": 5092,
+                "violationName": "Include a WHEN OTHER clause when using EVALUATE",
+                "violationCount": 4
+            },
+            {
+                "id": 5144,
+                "violationName": "Avoid using GOTO statement",
+                "violationCount": 5
+            },
+            {
+                "id": 7274,
+                "violationName": "Avoid GOTO jumps out of PERFORM range",
+                "violationCount": 3
+            },
+            {
+                "id": 7290,
+                "violationName": "Avoid unreferenced Sections and Paragraphs",
+                "violationCount": 2
+            },
+            {
+                "id": 7304,
+                "violationName": "IF statements must be closed by END-IF",
+                "violationCount": 13
+            },
+            {
+                "id": 7548,
+                "violationName": "Never use incompatible statements with the CICS environment",
+                "violationCount": 7
+            },
+            {
+                "id": 7558,
+                "violationName": "Avoid accessing data by using the position and length",
+                "violationCount": 29
+            },
+            {
+                "id": 7688,
+                "violationName": "Never truncate data in MOVE statements",
+                "violationCount": 11
+            },
+            {
+                "id": 7754,
+                "violationName": "Avoid using COMPUTE statement for elementary arithmetic operation",
+                "violationCount": 13
+            },
+            {
+                "id": 7756,
+                "violationName": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                "violationCount": 15
+            },
+            {
+                "id": 7766,
+                "violationName": "Avoid Artifacts with High Cyclomatic Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7772,
+                "violationName": "Avoid Artifacts with High Essential Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7778,
+                "violationName": "Avoid Artifacts with High Fan-Out",
+                "violationCount": 1
+            },
+            {
+                "id": 8034,
+                "violationName": "Working-Storage variables must be initialized before being read",
+                "violationCount": 37
+            },
+            {
+                "id": 8144,
+                "violationName": "Avoid using INITIALIZE statement on data structures",
+                "violationCount": 7
+            },
+            {
+                "id": 8162,
+                "violationName": "CICS return code should be checked",
+                "violationCount": 33
+            },
+            {
+                "id": 8478,
+                "violationName": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                "violationCount": 25
+            }
+        ]
+    },
+    {
+        "id": 60014,
+        "category": "Performance",
+        "totalViolations": 145,
+        "listOfRules": [
+            {
+                "id": 7366,
+                "violationName": "File descriptor block must be defined with 0 record",
+                "violationCount": 16
+            },
+            {
+                "id": 7368,
+                "violationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+                "violationCount": 88
+            },
+            {
+                "id": 7644,
+                "violationName": "Avoid executing multiple OPEN statements",
+                "violationCount": 27
+            },
+            {
+                "id": 8140,
+                "violationName": "Subscripts and iterators must be defined with BINARY usage",
+                "violationCount": 4
+            },
+            {
+                "id": 8142,
+                "violationName": "Prefer using indexes instead of subscripts",
+                "violationCount": 3
+            },
+            {
+                "id": 8146,
+                "violationName": "Avoid calling programs statically",
+                "violationCount": 2
+            },
+            {
+                "id": 8470,
+                "violationName": "Avoid using STRING without overflow check",
+                "violationCount": 3
+            },
+            {
+                "id": 8472,
+                "violationName": "Avoid using \"ORDER BY\" in SELECT Statement",
+                "violationCount": 1
+            },
+            {
+                "id": 1101090,
+                "violationName": "Avoid Tables without a clustered Index (SQL)",
+                "violationCount": 1
+            }
+        ]
+    },
+    {
+        "id": 60016,
+        "category": "Security",
+        "totalViolations": 232,
+        "listOfRules": [
+            {
+                "id": 5092,
+                "violationName": "Include a WHEN OTHER clause when using EVALUATE",
+                "violationCount": 4
+            },
+            {
+                "id": 7368,
+                "violationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+                "violationCount": 88
+            },
+            {
+                "id": 7548,
+                "violationName": "Never use incompatible statements with the CICS environment",
+                "violationCount": 7
+            },
+            {
+                "id": 7688,
+                "violationName": "Never truncate data in MOVE statements",
+                "violationCount": 11
+            },
+            {
+                "id": 7756,
+                "violationName": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                "violationCount": 15
+            },
+            {
+                "id": 8034,
+                "violationName": "Working-Storage variables must be initialized before being read",
+                "violationCount": 37
+            },
+            {
+                "id": 8144,
+                "violationName": "Avoid using INITIALIZE statement on data structures",
+                "violationCount": 7
+            },
+            {
+                "id": 8146,
+                "violationName": "Avoid calling programs statically",
+                "violationCount": 2
+            },
+            {
+                "id": 8162,
+                "violationName": "CICS return code should be checked",
+                "violationCount": 33
+            },
+            {
+                "id": 8470,
+                "violationName": "Avoid using STRING without overflow check",
+                "violationCount": 3
+            },
+            {
+                "id": 8478,
+                "violationName": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                "violationCount": 25
+            }
+        ]
+    },
+    {
+        "id": 60017,
+        "category": "Technical Quality Index",
+        "totalViolations": 509,
+        "listOfRules": [
+            {
+                "id": 5062,
+                "violationName": "Avoid using ALTER",
+                "violationCount": 1
+            },
+            {
+                "id": 5068,
+                "violationName": "Avoid STOP RUN (use GOBACK instead)",
+                "violationCount": 3
+            },
+            {
+                "id": 5080,
+                "violationName": "Avoid Procedure Paragraphs that contains no statements",
+                "violationCount": 1
+            },
+            {
+                "id": 5092,
+                "violationName": "Include a WHEN OTHER clause when using EVALUATE",
+                "violationCount": 4
+            },
+            {
+                "id": 5110,
+                "violationName": "Avoid Programs with a very low comment/code ratio",
+                "violationCount": 12
+            },
+            {
+                "id": 5114,
+                "violationName": "Avoid undocumented Programs",
+                "violationCount": 9
+            },
+            {
+                "id": 5116,
+                "violationName": "Avoid undocumented Paragraphs",
+                "violationCount": 90
+            },
+            {
+                "id": 5144,
+                "violationName": "Avoid using GOTO statement",
+                "violationCount": 5
+            },
+            {
+                "id": 7126,
+                "violationName": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                "violationCount": 39
+            },
+            {
+                "id": 7274,
+                "violationName": "Avoid GOTO jumps out of PERFORM range",
+                "violationCount": 3
+            },
+            {
+                "id": 7290,
+                "violationName": "Avoid unreferenced Sections and Paragraphs",
+                "violationCount": 2
+            },
+            {
+                "id": 7304,
+                "violationName": "IF statements must be closed by END-IF",
+                "violationCount": 13
+            },
+            {
+                "id": 7366,
+                "violationName": "File descriptor block must be defined with 0 record",
+                "violationCount": 16
+            },
+            {
+                "id": 7368,
+                "violationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+                "violationCount": 88
+            },
+            {
+                "id": 7548,
+                "violationName": "Never use incompatible statements with the CICS environment",
+                "violationCount": 7
+            },
+            {
+                "id": 7558,
+                "violationName": "Avoid accessing data by using the position and length",
+                "violationCount": 29
+            },
+            {
+                "id": 7644,
+                "violationName": "Avoid executing multiple OPEN statements",
+                "violationCount": 27
+            },
+            {
+                "id": 7688,
+                "violationName": "Never truncate data in MOVE statements",
+                "violationCount": 11
+            },
+            {
+                "id": 7696,
+                "violationName": "A copybook should not includes other copybooks",
+                "violationCount": 2
+            },
+            {
+                "id": 7754,
+                "violationName": "Avoid using COMPUTE statement for elementary arithmetic operation",
+                "violationCount": 13
+            },
+            {
+                "id": 7756,
+                "violationName": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                "violationCount": 15
+            },
+            {
+                "id": 7766,
+                "violationName": "Avoid Artifacts with High Cyclomatic Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7772,
+                "violationName": "Avoid Artifacts with High Essential Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7778,
+                "violationName": "Avoid Artifacts with High Fan-Out",
+                "violationCount": 1
+            },
+            {
+                "id": 8034,
+                "violationName": "Working-Storage variables must be initialized before being read",
+                "violationCount": 37
+            },
+            {
+                "id": 8140,
+                "violationName": "Subscripts and iterators must be defined with BINARY usage",
+                "violationCount": 4
+            },
+            {
+                "id": 8142,
+                "violationName": "Prefer using indexes instead of subscripts",
+                "violationCount": 3
+            },
+            {
+                "id": 8144,
+                "violationName": "Avoid using INITIALIZE statement on data structures",
+                "violationCount": 7
+            },
+            {
+                "id": 8146,
+                "violationName": "Avoid calling programs statically",
+                "violationCount": 2
+            },
+            {
+                "id": 8162,
+                "violationName": "CICS return code should be checked",
+                "violationCount": 33
+            },
+            {
+                "id": 8470,
+                "violationName": "Avoid using STRING without overflow check",
+                "violationCount": 3
+            },
+            {
+                "id": 8472,
+                "violationName": "Avoid using \"ORDER BY\" in SELECT Statement",
+                "violationCount": 1
+            },
+            {
+                "id": 8478,
+                "violationName": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                "violationCount": 25
+            },
+            {
+                "id": 1101090,
+                "violationName": "Avoid Tables without a clustered Index (SQL)",
+                "violationCount": 1
+            }
+        ]
+    },
+    {
+        "id": 66031,
+        "category": "Programming Practices",
+        "totalViolations": 296,
+        "listOfRules": [
+            {
+                "id": 5062,
+                "violationName": "Avoid using ALTER",
+                "violationCount": 1
+            },
+            {
+                "id": 5068,
+                "violationName": "Avoid STOP RUN (use GOBACK instead)",
+                "violationCount": 3
+            },
+            {
+                "id": 5080,
+                "violationName": "Avoid Procedure Paragraphs that contains no statements",
+                "violationCount": 1
+            },
+            {
+                "id": 5092,
+                "violationName": "Include a WHEN OTHER clause when using EVALUATE",
+                "violationCount": 4
+            },
+            {
+                "id": 5144,
+                "violationName": "Avoid using GOTO statement",
+                "violationCount": 5
+            },
+            {
+                "id": 7274,
+                "violationName": "Avoid GOTO jumps out of PERFORM range",
+                "violationCount": 3
+            },
+            {
+                "id": 7290,
+                "violationName": "Avoid unreferenced Sections and Paragraphs",
+                "violationCount": 2
+            },
+            {
+                "id": 7304,
+                "violationName": "IF statements must be closed by END-IF",
+                "violationCount": 13
+            },
+            {
+                "id": 7366,
+                "violationName": "File descriptor block must be defined with 0 record",
+                "violationCount": 16
+            },
+            {
+                "id": 7368,
+                "violationName": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+                "violationCount": 88
+            },
+            {
+                "id": 7558,
+                "violationName": "Avoid accessing data by using the position and length",
+                "violationCount": 29
+            },
+            {
+                "id": 7644,
+                "violationName": "Avoid executing multiple OPEN statements",
+                "violationCount": 27
+            },
+            {
+                "id": 7696,
+                "violationName": "A copybook should not includes other copybooks",
+                "violationCount": 2
+            },
+            {
+                "id": 7754,
+                "violationName": "Avoid using COMPUTE statement for elementary arithmetic operation",
+                "violationCount": 13
+            },
+            {
+                "id": 7756,
+                "violationName": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                "violationCount": 15
+            },
+            {
+                "id": 7766,
+                "violationName": "Avoid Artifacts with High Cyclomatic Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 7772,
+                "violationName": "Avoid Artifacts with High Essential Complexity",
+                "violationCount": 1
+            },
+            {
+                "id": 8140,
+                "violationName": "Subscripts and iterators must be defined with BINARY usage",
+                "violationCount": 4
+            },
+            {
+                "id": 8142,
+                "violationName": "Prefer using indexes instead of subscripts",
+                "violationCount": 3
+            },
+            {
+                "id": 8146,
+                "violationName": "Avoid calling programs statically",
+                "violationCount": 2
+            },
+            {
+                "id": 8162,
+                "violationName": "CICS return code should be checked",
+                "violationCount": 33
+            },
+            {
+                "id": 8470,
+                "violationName": "Avoid using STRING without overflow check",
+                "violationCount": 3
+            },
+            {
+                "id": 8472,
+                "violationName": "Avoid using \"ORDER BY\" in SELECT Statement",
+                "violationCount": 1
+            },
+            {
+                "id": 8478,
+                "violationName": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                "violationCount": 25
+            },
+            {
+                "id": 1101090,
+                "violationName": "Avoid Tables without a clustered Index (SQL)",
+                "violationCount": 1
+            }
+        ]
+    },
+    {
+        "id": 66032,
+        "category": "Architectural Design",
+        "totalViolations": 1,
+        "listOfRules": [
+            {
+                "id": 7778,
+                "violationName": "Avoid Artifacts with High Fan-Out",
+                "violationCount": 1
+            }
+        ]
+    },
+    {
+        "id": 66033,
+        "category": "Documentation",
+        "totalViolations": 150,
+        "listOfRules": [
+            {
+                "id": 5110,
+                "violationName": "Avoid Programs with a very low comment/code ratio",
+                "violationCount": 12
+            },
+            {
+                "id": 5114,
+                "violationName": "Avoid undocumented Programs",
+                "violationCount": 9
+            },
+            {
+                "id": 5116,
+                "violationName": "Avoid undocumented Paragraphs",
+                "violationCount": 90
+            },
+            {
+                "id": 7126,
+                "violationName": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                "violationCount": 39
+            }
+        ]
+    }
+]

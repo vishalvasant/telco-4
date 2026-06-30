@@ -1,0 +1,25 @@
+{
+    "PropertyName": "CAST_COBOL_Metric_AvoidUsingOrderByInSelectStatement.number",
+    "PropertyId": 141012,
+    "ViolationName": "Avoid using \"ORDER BY\" in SELECT Statement",
+    "ViolationId": 8472,
+    "Violations": [
+        {
+            "violator": 1152,
+            "violatorAipId": 1537,
+            "bookmarks": [
+                {
+                    "ID": 453,
+                    "file": "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                    "fileId": 1152,
+                    "fileAipId": 1537,
+                    "objectAipId": 1537,
+                    "lineStart": 88,
+                    "colStart": 8,
+                    "lineEnd": 97,
+                    "colEnd": 16
+                }
+            ]
+        }
+    ]
+}

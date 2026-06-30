@@ -1,0 +1,7 @@
+# CDRINPUT — raw call detail (maps to TELCO.CDR.INPUT — TELCDR01 STEP)
+# seq|msisdn|type|date|duration_secs|notes
+9001|15551234001|VO|20260603|600|local voice
+9002|15551234001|DA|20260603|0|data session 50MB equiv
+9003|15551234002|VO|20260603|120|local voice
+9004|15551234099|VO|20260603|60|INVALID — unknown subscriber
+9005|15551234003|VO|20260603|300|unlimited plan voice

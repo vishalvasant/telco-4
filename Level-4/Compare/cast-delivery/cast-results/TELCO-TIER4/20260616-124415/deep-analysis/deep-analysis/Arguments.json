@@ -1,0 +1,21 @@
+{
+    "Version": "Carl Engine 3.1.25-funcrel",
+    "sources": [],
+    "excludedSources": [],
+    "outputDir": "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis",
+    "ProfilerPath": "/home/carl/extras/results/TELCO-TIER4/20260616-124415/fastscan/profiler-results.json",
+    "traceDir": "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/Log",
+    "configFiles": [
+        "/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/config.xml"
+    ],
+    "appName": "TELCO-TIER4",
+    "applyFiltering": "",
+    "limitedTechno": [],
+    "LimitedQRList": [
+        "No filtering"
+    ],
+    "metamodelDir": "",
+    "process": 4,
+    "muted": "false",
+    "verbose": "false"
+}

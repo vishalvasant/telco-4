@@ -1,0 +1,112 @@
+         TITLE 'TELBMS02 - PAYMENT ENTRY MAPSET'
+***********************************************************************
+* MAPSET:  TELBMS02                                                   *
+* MAP:     TELPAY                                                     *
+* PURPOSE: PAYMENT ENTRY SCREEN - SCREEN 2 OF 3-SCREEN DIALOG        *
+* USED BY: TELCICS2                                                   *
+***********************************************************************
+TELBMS02 DFHMSD TYPE=&SYSPARM,                                         X
+               LANG=COBOL,                                             X
+               MODE=INOUT,                                             X
+               TERM=3270-2,                                            X
+               CTRL=FREEKB,                                            X
+               STORAGE=AUTO,                                           X
+               TIOAPFX=YES
+*
+TELPAY   DFHMDI SIZE=(24,80),                                          X
+               LINE=1,                                                 X
+               COLUMN=1
+*
+         DFHMDF POS=(1,1),                                             X
+               LENGTH=79,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='TELCO BILLING SYSTEM         PAYMENT ENTRY'
+*
+         DFHMDF POS=(3,1),                                             X
+               LENGTH=15,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='MOBILE NUMBER: '
+*
+MSISDN   DFHMDF POS=(3,17),                                            X
+               LENGTH=15,                                              X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(4,1),                                             X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='SUBSCRIBER: '
+*
+NAME     DFHMDF POS=(4,14),                                            X
+               LENGTH=45,                                              X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(6,1),                                             X
+               LENGTH=8,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='BILL ID:'
+*
+BILLID   DFHMDF POS=(6,10),                                            X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(7,1),                                             X
+               LENGTH=10,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='AMOUNT DUE'
+*
+AMTDUE   DFHMDF POS=(7,12),                                            X
+               LENGTH=14,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               PICOUT='ZZZ,ZZZ.99-'
+*
+         DFHMDF POS=(10,1),                                            X
+               LENGTH=16,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='PAYMENT AMOUNT: '
+*
+PAYAMT   DFHMDF POS=(10,18),                                           X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,UNPROT,NUM,IC),                             X
+               PICIN='ZZZZZZZ.99',                                     X
+               PICOUT='ZZZ,ZZZ.99'
+*
+         DFHMDF POS=(10,31),                                           X
+               LENGTH=1,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL=' '
+*
+         DFHMDF POS=(12,1),                                            X
+               LENGTH=17,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='PAYMENT METHOD:  '
+*
+PAYMETH  DFHMDF POS=(12,19),                                           X
+               LENGTH=2,                                               X
+               ATTRB=(NORM,UNPROT),                                    X
+               INITIAL='CC'
+*
+         DFHMDF POS=(12,22),                                           X
+               LENGTH=30,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='(CC=CREDIT DC=DEBIT AC=ACH)    '
+*
+         DFHMDF POS=(14,1),                                            X
+               LENGTH=11,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='REFERENCE: '
+*
+PAYREF   DFHMDF POS=(14,13),                                           X
+               LENGTH=16,                                              X
+               ATTRB=(NORM,UNPROT)
+*
+MSG      DFHMDF POS=(22,1),                                            X
+               LENGTH=60,                                              X
+               ATTRB=(BRT,PROT)
+*
+         DFHMDF POS=(24,1),                                            X
+               LENGTH=79,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='PF3=CANCEL  ENTER=SUBMIT PAYMENT'
+*
+         DFHMSD TYPE=FINAL
+         END

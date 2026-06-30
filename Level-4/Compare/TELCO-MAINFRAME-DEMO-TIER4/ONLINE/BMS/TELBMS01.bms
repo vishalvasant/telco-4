@@ -1,0 +1,116 @@
+         TITLE 'TELBMS01 - SUBSCRIBER INQUIRY MAPSET'
+***********************************************************************
+* MAPSET:  TELBMS01                                                   *
+* MAP:     TELINQ                                                     *
+* PURPOSE: SUBSCRIBER INQUIRY SCREEN - SCREEN 1 OF 3-SCREEN DIALOG   *
+* USED BY: TELCICS1                                                   *
+***********************************************************************
+TELBMS01 DFHMSD TYPE=&SYSPARM,                                         X
+               LANG=COBOL,                                             X
+               MODE=INOUT,                                             X
+               TERM=3270-2,                                            X
+               CTRL=FREEKB,                                            X
+               STORAGE=AUTO,                                           X
+               TIOAPFX=YES
+*
+TELINQ   DFHMDI SIZE=(24,80),                                          X
+               LINE=1,                                                 X
+               COLUMN=1
+*
+         DFHMDF POS=(1,1),                                             X
+               LENGTH=79,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='TELCO BILLING SYSTEM        SUBSCRIBER INQUIRY'
+*
+         DFHMDF POS=(1,65),                                            X
+               LENGTH=8,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='TINQ    '
+*
+         DFHMDF POS=(3,1),                                             X
+               LENGTH=15,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='MOBILE NUMBER: '
+*
+MSISDN   DFHMDF POS=(3,17),                                            X
+               LENGTH=15,                                              X
+               ATTRB=(NORM,UNPROT,IC),                                 X
+               PICIN='XXXXXXXXXXXXXXX',                                X
+               PICOUT='XXXXXXXXXXXXXXX'
+*
+         DFHMDF POS=(3,33),                                            X
+               LENGTH=1,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL=' '
+*
+         DFHMDF POS=(5,1),                                             X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='SUBSCRIBER: '
+*
+NAME     DFHMDF POS=(5,14),                                            X
+               LENGTH=45,                                              X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(6,1),                                             X
+               LENGTH=6,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='PLAN: '
+*
+PLAN     DFHMDF POS=(6,8),                                             X
+               LENGTH=8,                                               X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(6,20),                                            X
+               LENGTH=8,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='STATUS: '
+*
+STATUS   DFHMDF POS=(6,29),                                            X
+               LENGTH=2,                                               X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(8,1),                                             X
+               LENGTH=20,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='CURRENT BALANCE:    '
+*
+BALANCE  DFHMDF POS=(8,22),                                            X
+               LENGTH=14,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               PICOUT='ZZZ,ZZZ.99-'
+*
+         DFHMDF POS=(10,1),                                            X
+               LENGTH=8,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='BILL ID:'
+*
+BILLID   DFHMDF POS=(10,10),                                           X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(11,1),                                            X
+               LENGTH=10,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='AMOUNT DUE'
+*
+DUEAMT   DFHMDF POS=(11,12),                                           X
+               LENGTH=14,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               PICOUT='ZZZ,ZZZ.99-'
+*
+         DFHMDF POS=(22,1),                                            X
+               LENGTH=60,                                              X
+               ATTRB=(BRT,PROT)
+*
+MSG      DFHMDF POS=(23,1),                                            X
+               LENGTH=60,                                              X
+               ATTRB=(BRT,PROT)
+*
+         DFHMDF POS=(24,1),                                            X
+               LENGTH=79,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='PF1=HELP  PF3=EXIT  PF7=PREV BILL  ENTER=INQ'
+*
+         DFHMSD TYPE=FINAL
+         END

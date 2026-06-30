@@ -1,0 +1,27 @@
+//TELVSM05 JOB (TELCO,VSAM),'DEFINE PLAN VSAM FILE',
+//             CLASS=A,MSGCLASS=X,MSGLEVEL=(1,1)
+//*
+//* JOB:     TELVSM05
+//* PURPOSE: DEFINE RATE PLAN MASTER VSAM (TELCO.PLAN.MASTER.KSDS)
+//*          USED BY TELRAT01 RATE ENGINE
+//*
+//STEP010  EXEC PGM=IDCAMS
+//SYSPRINT DD SYSOUT=*
+//SYSIN    DD *
+  DELETE TELCO.PLAN.MASTER.KSDS CLUSTER PURGE
+  SET MAXCC = 0
+
+  DEFINE CLUSTER -
+    (NAME(TELCO.PLAN.MASTER.KSDS)  -
+     INDEXED                        -
+     KEYS(8 0)                      -
+     RECORDSIZE(200 200)            -
+     CYLINDERS(5 1)                 -
+     FREESPACE(20 5)                -
+     SHAREOPTIONS(3 3)              -
+     OWNER(TELCO)                   -
+     CATALOG(TELCO.UCAT))           -
+   DATA -
+    (NAME(TELCO.PLAN.MASTER.KSDS.DATA)) -
+   INDEX -
+    (NAME(TELCO.PLAN.MASTER.KSDS.INDEX))

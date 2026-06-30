@@ -1,0 +1,945 @@
+2026-06-16 12:47:12,734 INFO  console: logger done
+2026-06-16 12:47:14,871 INFO  console: Command Line version : 5.12.0-RELEASE
+2026-06-16 12:47:14,872 INFO  console: Preparing analysis...
+2026-06-16 12:47:14,883 INFO  console: Preparation stage completed.
+2026-06-16 12:47:14,884 INFO  console: Execution context initial
+2026-06-16 12:47:14,885 INFO  console: =================
+2026-06-16 12:47:14,885 INFO  console: Perl Command:null
+2026-06-16 12:47:14,886 INFO  console: Perl analyzer dir:/home/carl/extras/extensions/com.castsoftware.highlight2mri.1.1.3-funcrel/hl_automation/perl
+2026-06-16 12:47:14,887 INFO  console: Analysing...
+2026-06-16 12:47:14,888 INFO  console: Start discovering
+2026-06-16 12:47:14,907 INFO  highlight: perl/technos/find_technos.pl /home/carl/extras/source --output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --ignorePath= --export=csv --nocrashprevent  
+2026-06-16 12:47:15,473 INFO  perl: out: Openning binary lib csv : /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/BinaryLibraries.csv
+2026-06-16 12:47:15,473 INFO  perl: out: Searching files ...
+2026-06-16 12:47:15,474 INFO  perl: out:   ==> 50% files resolved.
+2026-06-16 12:47:15,474 INFO  perl: out:   ==> 66% files resolved.
+2026-06-16 12:47:15,475 INFO  perl: out:   ==> 75% files resolved.
+2026-06-16 12:47:15,475 INFO  perl: out:   ==> 80% files resolved.
+2026-06-16 12:47:15,475 INFO  perl: out:   ==> 83% files resolved.
+2026-06-16 12:47:15,476 INFO  perl: out:   ==> 85% files resolved.
+2026-06-16 12:47:15,476 INFO  perl: out:   ==> 87% files resolved.
+2026-06-16 12:47:15,476 INFO  perl: out:   ==> 88% files resolved.
+2026-06-16 12:47:15,477 INFO  perl: out:   ==> 90% files resolved.
+2026-06-16 12:47:15,477 INFO  perl: out:   ==> 91% files resolved.
+2026-06-16 12:47:15,477 INFO  perl: out:   ==> 92% files resolved.
+2026-06-16 12:47:15,478 INFO  perl: out:   ==> 93% files resolved.
+2026-06-16 12:47:15,479 INFO  perl: out:   ==> 94% files resolved.
+2026-06-16 12:47:15,479 INFO  perl: out:   ==> 95% files resolved.
+2026-06-16 12:47:15,581 INFO  perl: out:   ==> 92% files resolved.
+2026-06-16 12:47:15,582 INFO  perl: out:   ==> 93% files resolved.
+2026-06-16 12:47:15,583 INFO  perl: out:   ==> 94% files resolved.
+2026-06-16 12:47:15,583 INFO  perl: out:   ==> 74% files resolved.
+2026-06-16 12:47:15,583 INFO  perl: out:   ==> 73% files resolved.
+2026-06-16 12:47:15,583 INFO  perl: out:   ==> 74% files resolved.
+2026-06-16 12:47:15,584 INFO  perl: out:   ==> 75% files resolved.
+2026-06-16 12:47:15,584 INFO  perl: out:   ==> 76% files resolved.
+2026-06-16 12:47:15,584 INFO  perl: out:   ==> 77% files resolved.
+2026-06-16 12:47:15,584 INFO  perl: out: Checking content of file with recognized extensions.
+2026-06-16 12:47:15,584 INFO  perl: out:   ==> 78% files resolved.
+2026-06-16 12:47:15,585 INFO  perl: out: --> 7% files processed
+2026-06-16 12:47:15,585 INFO  perl: out:   ==> 80% files resolved.
+2026-06-16 12:47:15,585 INFO  perl: out: --> 14% files processed
+2026-06-16 12:47:15,586 INFO  perl: out:   ==> 81% files resolved.
+2026-06-16 12:47:15,586 INFO  perl: out: --> 21% files processed
+2026-06-16 12:47:15,586 INFO  perl: out:   ==> 83% files resolved.
+2026-06-16 12:47:15,586 INFO  perl: out: --> 28% files processed
+2026-06-16 12:47:15,586 INFO  perl: out:   ==> 85% files resolved.
+2026-06-16 12:47:15,587 INFO  perl: out: --> 35% files processed
+2026-06-16 12:47:15,587 INFO  perl: out:   ==> 86% files resolved.
+2026-06-16 12:47:15,587 INFO  perl: out: --> 42% files processed
+2026-06-16 12:47:15,587 INFO  perl: out:   ==> 88% files resolved.
+2026-06-16 12:47:15,587 INFO  perl: out: --> 50% files processed
+2026-06-16 12:47:15,588 INFO  perl: out:   ==> 90% files resolved.
+2026-06-16 12:47:15,588 INFO  perl: out: --> 57% files processed
+2026-06-16 12:47:15,588 INFO  perl: out:   ==> 91% files resolved.
+2026-06-16 12:47:15,589 INFO  perl: out: --> 64% files processed
+2026-06-16 12:47:15,589 INFO  perl: out:   ==> 93% files resolved.
+2026-06-16 12:47:15,589 INFO  perl: out: --> 71% files processed
+2026-06-16 12:47:15,589 INFO  perl: out:   ==> 95% files resolved.
+2026-06-16 12:47:15,589 INFO  perl: out: --> 78% files processed
+2026-06-16 12:47:15,589 INFO  perl: out:   ==> 96% files resolved.
+2026-06-16 12:47:15,590 INFO  perl: out: --> 85% files processed
+2026-06-16 12:47:15,590 INFO  perl: out: --> 92% files processed
+2026-06-16 12:47:15,590 INFO  perl: out: --> 59/61 have been resolved.
+2026-06-16 12:47:15,590 INFO  perl: out: Checking content of 1 files with unrecognized extensions.
+2026-06-16 12:47:15,590 INFO  perl: out: --> 100% files processed
+2026-06-16 12:47:15,590 INFO  perl: out: --> 59/61 have been resolved.
+2026-06-16 12:47:15,591 INFO  perl: out: Checking content of file using context.
+2026-06-16 12:47:15,591 INFO  perl: out: --> 59/61 have been resolved.
+2026-06-16 12:47:15,591 INFO  perl: out: - Perl version: 5.042000
+2026-06-16 12:47:15,591 INFO  perl: out: - Perl location: perl
+2026-06-16 12:47:15,592 INFO  perl: out: - current perl script: perl/technos/find_technos.pl
+2026-06-16 12:47:15,592 INFO  perl: out: Running Perl Discoverer
+2026-06-16 12:47:15,592 INFO  perl: out: HIGHLIGHT analyzer version : 5.12.0-RELEASE
+2026-06-16 12:47:15,592 INFO  perl: out: Set option output to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover
+2026-06-16 12:47:15,592 INFO  perl: out: Set option ignore to node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js
+2026-06-16 12:47:15,592 INFO  perl: out: [WARNING] option --ignorePath present on command line, but with missing value
+2026-06-16 12:47:15,593 INFO  perl: out: Set option export to csv
+2026-06-16 12:47:15,593 INFO  perl: out: Set option nocrashprevent to ON
+2026-06-16 12:47:15,593 INFO  perl: out: WARNING : parameter  will be ignored !!
+2026-06-16 12:47:15,593 INFO  perl: out: WARNING : parameter  will be ignored !!
+2026-06-16 12:47:15,608 INFO  console: Start analyzing
+2026-06-16 12:47:15,611 INFO  console: Processing technos: JCL,PL1,Rexx,Cobol,CICS,Assembly
+2026-06-16 12:47:15,618 INFO  highlight: Processing: JCL for 20 files
+2026-06-16 12:47:15,618 INFO  console: Processing: JCL for 20 files
+2026-06-16 12:47:15,624 INFO  highlight: perl/Analyse.pl --dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/JCL-progession --language=JCL --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listJCL.txt --CloudReady --GreenIT --frameworks --o=JCL.csv
+2026-06-16 12:47:16,336 INFO  perl: out: cmd_line:--dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/JCL-progession --language=JCL --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listJCL.txt --CloudReady --GreenIT --frameworks --o=JCL.csv
+2026-06-16 12:47:16,337 INFO  perl: out: Project directory assumed to be : /home/carl/extras/source (from option --dir-source)
+2026-06-16 12:47:16,337 INFO  perl: out: ================================================================================
+2026-06-16 12:47:16,338 INFO  perl: out: FILE ANALYSIS RESULTS
+2026-06-16 12:47:16,338 INFO  perl: out: ================================================================================
+2026-06-16 12:47:16,338 INFO  perl: out: Analyzing JCL/TELPAY01.jcl (1/20)
+2026-06-16 12:47:16,338 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,339 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELPAY01.jcl
+2026-06-16 12:47:16,339 INFO  perl: out: File = JCL/TELPAY01.jcl ; size = 1225
+2026-06-16 12:47:16,340 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,340 INFO  perl: out: Analyzing JCL/TELBIL01.jcl (2/20)
+2026-06-16 12:47:16,340 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,340 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELBIL01.jcl
+2026-06-16 12:47:16,441 INFO  perl: out: File = JCL/TELBIL01.jcl ; size = 1833
+2026-06-16 12:47:16,442 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,443 INFO  perl: out: Analyzing JCL/TELSRT01.jcl (3/20)
+2026-06-16 12:47:16,444 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,445 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELSRT01.jcl
+2026-06-16 12:47:16,445 INFO  perl: out: File = JCL/TELSRT01.jcl ; size = 930
+2026-06-16 12:47:16,446 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,448 INFO  perl: out: Analyzing JCL/TELDAY01.jcl (4/20)
+2026-06-16 12:47:16,449 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,452 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELDAY01.jcl
+2026-06-16 12:47:16,453 INFO  perl: out: File = JCL/TELDAY01.jcl ; size = 3452
+2026-06-16 12:47:16,453 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,454 INFO  perl: out: Analyzing JCL/TELDISP01.jcl (5/20)
+2026-06-16 12:47:16,455 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,455 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELDISP01.jcl
+2026-06-16 12:47:16,456 INFO  perl: out: File = JCL/TELDISP01.jcl ; size = 812
+2026-06-16 12:47:16,457 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,457 INFO  perl: out: Analyzing JCL/TELMTH01.jcl (6/20)
+2026-06-16 12:47:16,458 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,458 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELMTH01.jcl
+2026-06-16 12:47:16,560 INFO  perl: out: File = JCL/TELMTH01.jcl ; size = 3630
+2026-06-16 12:47:16,560 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,560 INFO  perl: out: Analyzing JCL/TELCICS.jcl (7/20)
+2026-06-16 12:47:16,561 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,561 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELCICS.jcl
+2026-06-16 12:47:16,562 INFO  perl: out: File = JCL/TELCICS.jcl ; size = 2234
+2026-06-16 12:47:16,567 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,568 INFO  perl: out: Analyzing JCL/TELRST01.jcl (8/20)
+2026-06-16 12:47:16,568 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,568 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELRST01.jcl
+2026-06-16 12:47:16,670 INFO  perl: out: File = JCL/TELRST01.jcl ; size = 953
+2026-06-16 12:47:16,672 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,673 INFO  perl: out: Analyzing JCL/TELRACF.jcl (9/20)
+2026-06-16 12:47:16,673 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,673 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELRACF.jcl
+2026-06-16 12:47:16,674 INFO  perl: out: File = JCL/TELRACF.jcl ; size = 1651
+2026-06-16 12:47:16,674 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,675 INFO  perl: out: Analyzing JCL/TELRAT01.jcl (10/20)
+2026-06-16 12:47:16,675 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,676 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELRAT01.jcl
+2026-06-16 12:47:16,676 INFO  perl: out: File = JCL/TELRAT01.jcl ; size = 2158
+2026-06-16 12:47:16,677 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,678 INFO  perl: out: Analyzing JCL/TELHLASM.jcl (11/20)
+2026-06-16 12:47:16,680 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,683 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELHLASM.jcl
+2026-06-16 12:47:16,785 INFO  perl: out: File = JCL/TELHLASM.jcl ; size = 923
+2026-06-16 12:47:16,785 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,786 INFO  perl: out: Analyzing JCL/TELGDG01.jcl (12/20)
+2026-06-16 12:47:16,786 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,786 INFO  perl: out: ORIGINAL FILE NAME = JCL/TELGDG01.jcl
+2026-06-16 12:47:16,786 INFO  perl: out: File = JCL/TELGDG01.jcl ; size = 947
+2026-06-16 12:47:16,787 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,787 INFO  perl: out: Analyzing JCL/PROCS/TELRATPR.jcl (13/20)
+2026-06-16 12:47:16,787 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,787 INFO  perl: out: ORIGINAL FILE NAME = JCL/PROCS/TELRATPR.jcl
+2026-06-16 12:47:16,888 INFO  perl: out: File = JCL/PROCS/TELRATPR.jcl ; size = 787
+2026-06-16 12:47:16,889 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,889 INFO  perl: out: Analyzing JCL/PROCS/TELBILPR.jcl (14/20)
+2026-06-16 12:47:16,889 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,889 INFO  perl: out: ORIGINAL FILE NAME = JCL/PROCS/TELBILPR.jcl
+2026-06-16 12:47:16,890 INFO  perl: out: File = JCL/PROCS/TELBILPR.jcl ; size = 879
+2026-06-16 12:47:16,890 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,890 INFO  perl: out: Analyzing VSAM/TELVSM01.jcl (15/20)
+2026-06-16 12:47:16,890 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,890 INFO  perl: out: ORIGINAL FILE NAME = VSAM/TELVSM01.jcl
+2026-06-16 12:47:16,891 INFO  perl: out: File = VSAM/TELVSM01.jcl ; size = 1346
+2026-06-16 12:47:16,891 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,891 INFO  perl: out: Analyzing VSAM/TELVSM03.jcl (16/20)
+2026-06-16 12:47:16,891 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,891 INFO  perl: out: ORIGINAL FILE NAME = VSAM/TELVSM03.jcl
+2026-06-16 12:47:16,891 INFO  perl: out: File = VSAM/TELVSM03.jcl ; size = 1462
+2026-06-16 12:47:16,892 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,892 INFO  perl: out: Analyzing VSAM/TELVSM02.jcl (17/20)
+2026-06-16 12:47:16,892 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,892 INFO  perl: out: ORIGINAL FILE NAME = VSAM/TELVSM02.jcl
+2026-06-16 12:47:16,993 INFO  perl: out: File = VSAM/TELVSM02.jcl ; size = 1868
+2026-06-16 12:47:16,993 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,993 INFO  perl: out: Analyzing VSAM/TELVSM05.jcl (18/20)
+2026-06-16 12:47:16,994 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,994 INFO  perl: out: ORIGINAL FILE NAME = VSAM/TELVSM05.jcl
+2026-06-16 12:47:16,994 INFO  perl: out: File = VSAM/TELVSM05.jcl ; size = 834
+2026-06-16 12:47:16,994 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,995 INFO  perl: out: Analyzing VSAM/TELVSM04.jcl (19/20)
+2026-06-16 12:47:16,995 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,996 INFO  perl: out: ORIGINAL FILE NAME = VSAM/TELVSM04.jcl
+2026-06-16 12:47:16,996 INFO  perl: out: File = VSAM/TELVSM04.jcl ; size = 1646
+2026-06-16 12:47:16,996 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:16,996 INFO  perl: out: Analyzing DB2/TELBND01.jcl (20/20)
+2026-06-16 12:47:16,997 INFO  perl: out: Analyzer: JCL -> AnaJCL
+2026-06-16 12:47:16,998 INFO  perl: out: ORIGINAL FILE NAME = DB2/TELBND01.jcl
+2026-06-16 12:47:16,999 INFO  perl: out: File = DB2/TELBND01.jcl ; size = 2429
+2026-06-16 12:47:16,999 INFO  perl: out: Launching analyzer AnaJCL
+2026-06-16 12:47:17,000 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,000 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,000 INFO  perl: out: FINAL SUMMARY AND TIMING STATISTICS
+2026-06-16 12:47:17,000 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,001 INFO  perl: out: *********** BEGIN environment data detection in directories : /home/carl/extras/source
+2026-06-16 12:47:17,001 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.013262 s
+2026-06-16 12:47:17,001 INFO  perl: out: *********** END environment data detection ***************
+2026-06-16 12:47:17,002 INFO  perl: out: *********** BEGIN post analysis with 3 triggers in directories /home/carl/extras/source
+2026-06-16 12:47:17,103 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.012234 s
+2026-06-16 12:47:17,104 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 186 files = 0.0231440000000001 s
+2026-06-16 12:47:17,104 INFO  perl: out: *********** END post analysis ***************
+2026-06-16 12:47:17,106 INFO  perl: out:   ** Time statistics about stages involved in source file scanning **
+2026-06-16 12:47:17,107 INFO  perl: out:       established for 20 files, totalizing 890 lines
+2026-06-16 12:47:17,107 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:17,108 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:17,108 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:17,108 INFO  perl: out: | strip                   |  0.068626 s |  0.003431 s |  0.011798 s | JCL/TELCICS.jcl                        |
+2026-06-16 12:47:17,109 INFO  perl: out: | parse                   |           - |           - |           - | -                                      |
+2026-06-16 12:47:17,109 INFO  perl: out: | counters (3 callbacks)  |  0.008299 s |  0.000415 s |  0.003282 s | JCL/TELCICS.jcl                        |
+2026-06-16 12:47:17,109 INFO  perl: out: | cloudready              |           - |           - |           - | -                                      |
+2026-06-16 12:47:17,109 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:17,110 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:17,110 INFO  perl: out: | analyze                 |  0.094143 s |  0.004707 s |  0.015958 s | JCL/TELCICS.jcl                        |
+2026-06-16 12:47:17,110 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:17,111 INFO  perl: out: COUNTERS DURATION (3 callbacks): total = 8.299000 ms, average = 2.766333 ms/callback, max = 4.839000 ms, min = 1.048000 ms
+2026-06-16 12:47:17,111 INFO  perl: out:   ** Time statistics about stages involved in project files scanning **
+2026-06-16 12:47:17,111 INFO  perl: out:       established for 122 files
+2026-06-16 12:47:17,112 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:17,112 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:17,113 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:17,113 INFO  perl: out: | checkFramework          |  0.001232 s |  0.000010 s |  0.000157 s |.rl/extras/source/COPYBOOKS/COMMAREA.cpy|
+2026-06-16 12:47:17,114 INFO  perl: out: | frameworks              |  0.000251 s |  0.000004 s |  0.000013 s |.ome/carl/extras/source/JCL/TELPAY01.jcl|
+2026-06-16 12:47:17,115 INFO  perl: out: | cloudready              |  0.000397 s |  0.000007 s |  0.000018 s |./carl/extras/source/ONLINE/TELCICS1.cbl|
+2026-06-16 12:47:17,116 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:17,117 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:17,118 INFO  perl: out: | analyze                 |  0.001880 s |  0.000015 s |  0.000157 s |.rl/extras/source/COPYBOOKS/COMMAREA.cpy|
+2026-06-16 12:47:17,118 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:17,118 INFO  perl: out:   ** Chronology of the analysis **
+2026-06-16 12:47:17,118 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:17,119 INFO  perl: out: |          milestone           |   timestamp   |    elapsed    |
+2026-06-16 12:47:17,119 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:17,119 INFO  perl: out: | start                        |      0.0000 s |      0.0000 s |
+2026-06-16 12:47:17,120 INFO  perl: out: | start processing files       |      0.0194 s |      0.0194 s |
+2026-06-16 12:47:17,120 INFO  perl: out: | start analyse sources files  |      0.0267 s |      0.0073 s |
+2026-06-16 12:47:17,120 INFO  perl: out: | end   analyse sources files  |      0.7058 s |      0.6791 s |
+2026-06-16 12:47:17,121 INFO  perl: out: | start env data detection     |      0.7059 s |      0.0001 s |
+2026-06-16 12:47:17,121 INFO  perl: out: | end   env data detection     |      0.7192 s |      0.0133 s |
+2026-06-16 12:47:17,121 INFO  perl: out: | start project files analysis |      0.7192 s |      0.0000 s |
+2026-06-16 12:47:17,122 INFO  perl: out: | end   project files analysis |      0.7432 s |      0.0239 s |
+2026-06-16 12:47:17,122 INFO  perl: out: | start keywords scan          |      0.7432 s |      0.0000 s |
+2026-06-16 12:47:17,122 INFO  perl: out: | end   keywords scan          |      0.7432 s |      0.0000 s |
+2026-06-16 12:47:17,123 INFO  perl: out: | end   processing files       |      0.7442 s |      0.0011 s |
+2026-06-16 12:47:17,123 INFO  perl: out: | end                          |      0.7558 s |      0.0115 s |
+2026-06-16 12:47:17,123 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:17,124 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,124 INFO  perl: out:     STATUS: analysis completed SUCCESSFULLY.
+2026-06-16 12:47:17,124 INFO  perl: out: - Perl version: 5.042000
+2026-06-16 12:47:17,125 INFO  perl: out: - Perl location: perl
+2026-06-16 12:47:17,125 INFO  perl: out: - current perl script: perl/Analyse.pl
+2026-06-16 12:47:17,125 INFO  perl: out: Running Perl Analyzer
+2026-06-16 12:47:17,126 INFO  perl: out: [framework] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//JCL-20260616_1247.framework.csv.
+2026-06-16 12:47:17,126 INFO  perl: out: [CloudReady] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//JCL-20260616_1247.CloudReady.csv.
+2026-06-16 12:47:17,126 INFO  perl: out: [GreenIT] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//JCL-20260616_1247.GreenIT.csv.
+2026-06-16 12:47:17,127 INFO  perl: out: HIGHLIGHT analyzer version : 5.12.0-RELEASE
+2026-06-16 12:47:17,127 INFO  perl: out: ***** FrameWorkDetection *****
+2026-06-16 12:47:17,128 INFO  perl: out: [framework] external framework detection patterns loaded.
+2026-06-16 12:47:17,128 INFO  perl: out: [CommonOutput::detection] INFO: no new ENV DATA...
+2026-06-16 12:47:17,130 INFO  highlight: Processing: PL1 for 1 files
+2026-06-16 12:47:17,130 INFO  console: Processing: PL1 for 1 files
+2026-06-16 12:47:17,132 INFO  highlight: perl/Analyse.pl --dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/PL1-progession --language=PL1 --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listPL1.txt --CloudReady --GreenIT --frameworks --o=PL1.csv
+2026-06-16 12:47:17,844 INFO  perl: out: cmd_line:--dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/PL1-progession --language=PL1 --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listPL1.txt --CloudReady --GreenIT --frameworks --o=PL1.csv
+2026-06-16 12:47:17,844 INFO  perl: out: Project directory assumed to be : /home/carl/extras/source (from option --dir-source)
+2026-06-16 12:47:17,845 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,845 INFO  perl: out: FILE ANALYSIS RESULTS
+2026-06-16 12:47:17,845 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,845 INFO  perl: out: Analyzer: PL1 -> AnaPL1
+2026-06-16 12:47:17,845 INFO  perl: out: ORIGINAL FILE NAME = PLI/TELPLI01.pli
+2026-06-16 12:47:17,846 INFO  perl: out: File = PLI/TELPLI01.pli ; size = 2703
+2026-06-16 12:47:17,846 INFO  perl: out: Subroutine GetChildren redefined at perl/PL1/PL1Node.pm line 92.
+2026-06-16 12:47:17,846 INFO  perl: out: Launching analyzer AnaPL1
+2026-06-16 12:47:17,948 INFO  perl: out: Number of perl warnings: 1
+2026-06-16 12:47:17,949 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,950 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,950 INFO  perl: out: FINAL SUMMARY AND TIMING STATISTICS
+2026-06-16 12:47:17,951 INFO  perl: out: ================================================================================
+2026-06-16 12:47:17,951 INFO  perl: out: *********** BEGIN environment data detection in directories : /home/carl/extras/source
+2026-06-16 12:47:17,951 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.009584 s
+2026-06-16 12:47:17,951 INFO  perl: out: *********** END environment data detection ***************
+2026-06-16 12:47:17,952 INFO  perl: out: *********** BEGIN post analysis with 3 triggers in directories /home/carl/extras/source
+2026-06-16 12:47:18,054 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.013605 s
+2026-06-16 12:47:18,055 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 186 files = 0.025632 s
+2026-06-16 12:47:18,055 INFO  perl: out: *********** END post analysis ***************
+2026-06-16 12:47:18,055 INFO  perl: out:   ** Time statistics about stages involved in source file scanning **
+2026-06-16 12:47:18,056 INFO  perl: out:       established for 1 files, totalizing 67 lines
+2026-06-16 12:47:18,057 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,057 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:18,057 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,058 INFO  perl: out: | strip                   |  0.007249 s |  0.007249 s |  0.007249 s | PLI/TELPLI01.pli                       |
+2026-06-16 12:47:18,058 INFO  perl: out: | parse                   |  0.001602 s |  0.001602 s |  0.001602 s | PLI/TELPLI01.pli                       |
+2026-06-16 12:47:18,058 INFO  perl: out: | counters (26 callbacks) |  0.004198 s |  0.004198 s |  0.004198 s | PLI/TELPLI01.pli                       |
+2026-06-16 12:47:18,059 INFO  perl: out: | cloudready              |           - |           - |           - | -                                      |
+2026-06-16 12:47:18,059 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:18,059 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,060 INFO  perl: out: | analyze                 |  0.099079 s |  0.099079 s |  0.099079 s | PLI/TELPLI01.pli                       |
+2026-06-16 12:47:18,060 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,060 INFO  perl: out: COUNTERS DURATION (26 callbacks): total = 4.198000 ms, average = 0.161462 ms/callback, max = 0.743000 ms, min = 0.013000 ms
+2026-06-16 12:47:18,060 INFO  perl: out:   ** Time statistics about stages involved in project files scanning **
+2026-06-16 12:47:18,061 INFO  perl: out:       established for 122 files
+2026-06-16 12:47:18,061 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,061 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:18,062 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,062 INFO  perl: out: | checkFramework          |  0.001020 s |  0.000008 s |  0.000043 s |.rl/extras/source/JCL/PROCS/TELRATPR.jcl|
+2026-06-16 12:47:18,062 INFO  perl: out: | frameworks              |  0.000271 s |  0.000004 s |  0.000015 s |.rl/extras/source/COPYBOOKS/ERRCODES.cpy|
+2026-06-16 12:47:18,063 INFO  perl: out: | cloudready              |  0.000568 s |  0.000009 s |  0.000101 s |.me/carl/extras/source/VSAM/TELVSM04.jcl|
+2026-06-16 12:47:18,065 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:18,066 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,067 INFO  perl: out: | analyze                 |  0.001859 s |  0.000015 s |  0.000111 s |.me/carl/extras/source/VSAM/TELVSM04.jcl|
+2026-06-16 12:47:18,067 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,067 INFO  perl: out:   ** Chronology of the analysis **
+2026-06-16 12:47:18,068 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:18,068 INFO  perl: out: |          milestone           |   timestamp   |    elapsed    |
+2026-06-16 12:47:18,068 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:18,069 INFO  perl: out: | start                        |      0.0000 s |      0.0000 s |
+2026-06-16 12:47:18,069 INFO  perl: out: | start processing files       |      0.0180 s |      0.0180 s |
+2026-06-16 12:47:18,069 INFO  perl: out: | start analyse sources files  |      0.0252 s |      0.0072 s |
+2026-06-16 12:47:18,070 INFO  perl: out: | end   analyse sources files  |      0.1735 s |      0.1484 s |
+2026-06-16 12:47:18,070 INFO  perl: out: | start env data detection     |      0.1736 s |      0.0001 s |
+2026-06-16 12:47:18,070 INFO  perl: out: | end   env data detection     |      0.1833 s |      0.0097 s |
+2026-06-16 12:47:18,070 INFO  perl: out: | start project files analysis |      0.1833 s |      0.0000 s |
+2026-06-16 12:47:18,071 INFO  perl: out: | end   project files analysis |      0.2095 s |      0.0262 s |
+2026-06-16 12:47:18,071 INFO  perl: out: | start keywords scan          |      0.2095 s |      0.0000 s |
+2026-06-16 12:47:18,071 INFO  perl: out: | end   keywords scan          |      0.2095 s |      0.0000 s |
+2026-06-16 12:47:18,072 INFO  perl: out: | end   processing files       |      0.2103 s |      0.0007 s |
+2026-06-16 12:47:18,072 INFO  perl: out: | end                          |      0.2179 s |      0.0076 s |
+2026-06-16 12:47:18,072 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:18,072 INFO  perl: out: ================================================================================
+2026-06-16 12:47:18,073 INFO  perl: out:     STATUS: analysis completed SUCCESSFULLY.
+2026-06-16 12:47:18,073 INFO  perl: out: - Perl version: 5.042000
+2026-06-16 12:47:18,073 INFO  perl: out: - Perl location: perl
+2026-06-16 12:47:18,073 INFO  perl: out: - current perl script: perl/Analyse.pl
+2026-06-16 12:47:18,074 INFO  perl: out: Running Perl Analyzer
+2026-06-16 12:47:18,074 INFO  perl: out: [framework] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//PL1-20260616_1247.framework.csv.
+2026-06-16 12:47:18,074 INFO  perl: out: [CloudReady] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//PL1-20260616_1247.CloudReady.csv.
+2026-06-16 12:47:18,074 INFO  perl: out: [GreenIT] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//PL1-20260616_1247.GreenIT.csv.
+2026-06-16 12:47:18,075 INFO  perl: out: HIGHLIGHT analyzer version : 5.12.0-RELEASE
+2026-06-16 12:47:18,075 INFO  perl: out: ***** FrameWorkDetection *****
+2026-06-16 12:47:18,075 INFO  perl: out: [framework] external framework detection patterns loaded.
+2026-06-16 12:47:18,076 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,076 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,076 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,076 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,077 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,077 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,077 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,077 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,077 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,078 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,078 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,078 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,079 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,079 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,080 INFO  perl: out: STRIP WARNING : found closure of non-opened comment
+2026-06-16 12:47:18,080 INFO  perl: out: [CommonOutput::detection] INFO: no new ENV DATA...
+2026-06-16 12:47:18,084 INFO  highlight: Processing: Rexx for 3 files
+2026-06-16 12:47:18,085 INFO  console: Processing: Rexx for 3 files
+2026-06-16 12:47:18,085 INFO  highlight: perl/Analyse.pl --dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/Rexx-progession --language=Rexx --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listRexx.txt --CloudReady --GreenIT --frameworks --o=Rexx.csv
+2026-06-16 12:47:18,796 INFO  perl: out: cmd_line:--dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/Rexx-progession --language=Rexx --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listRexx.txt --CloudReady --GreenIT --frameworks --o=Rexx.csv
+2026-06-16 12:47:18,797 INFO  perl: out: Project directory assumed to be : /home/carl/extras/source (from option --dir-source)
+2026-06-16 12:47:18,798 INFO  perl: out: ================================================================================
+2026-06-16 12:47:18,799 INFO  perl: out: FILE ANALYSIS RESULTS
+2026-06-16 12:47:18,799 INFO  perl: out: ================================================================================
+2026-06-16 12:47:18,800 INFO  perl: out: Analyzing REXX/TELEXEIO.rexx (1/3)
+2026-06-16 12:47:18,800 INFO  perl: out: Analyzer: Rexx -> AnaRexx
+2026-06-16 12:47:18,800 INFO  perl: out: ORIGINAL FILE NAME = REXX/TELEXEIO.rexx
+2026-06-16 12:47:18,800 INFO  perl: out: File = REXX/TELEXEIO.rexx ; size = 1276
+2026-06-16 12:47:18,801 INFO  perl: out: Launching analyzer AnaRexx
+2026-06-16 12:47:18,801 INFO  perl: out: Analyzing REXX/TELAUTOM.rexx (2/3)
+2026-06-16 12:47:18,802 INFO  perl: out: Analyzer: Rexx -> AnaRexx
+2026-06-16 12:47:18,802 INFO  perl: out: ORIGINAL FILE NAME = REXX/TELAUTOM.rexx
+2026-06-16 12:47:18,903 INFO  perl: out: File = REXX/TELAUTOM.rexx ; size = 1786
+2026-06-16 12:47:18,904 INFO  perl: out: Launching analyzer AnaRexx
+2026-06-16 12:47:18,904 INFO  perl: out: Analyzing REXX/TELJCGEN.rexx (3/3)
+2026-06-16 12:47:18,905 INFO  perl: out: Analyzer: Rexx -> AnaRexx
+2026-06-16 12:47:18,905 INFO  perl: out: ORIGINAL FILE NAME = REXX/TELJCGEN.rexx
+2026-06-16 12:47:18,905 INFO  perl: out: File = REXX/TELJCGEN.rexx ; size = 2341
+2026-06-16 12:47:18,906 INFO  perl: out: Launching analyzer AnaRexx
+2026-06-16 12:47:18,906 INFO  perl: out: Unterminated comment !!!
+2026-06-16 12:47:18,906 INFO  perl: out: Abort : SyntaxError: Fatal error when separating code/comments/strings
+2026-06-16 12:47:18,906 INFO  perl: out: REXX/TELJCGEN.rexx : Pre-processing failed
+2026-06-16 12:47:18,907 INFO  perl: out:     STATUS: ANALYSIS INTERRUPTED.
+2026-06-16 12:47:18,907 INFO  perl: out: ================================================================================
+2026-06-16 12:47:18,907 INFO  perl: out: ================================================================================
+2026-06-16 12:47:18,908 INFO  perl: out: FINAL SUMMARY AND TIMING STATISTICS
+2026-06-16 12:47:18,908 INFO  perl: out: ================================================================================
+2026-06-16 12:47:18,908 INFO  perl: out: *********** BEGIN environment data detection in directories : /home/carl/extras/source
+2026-06-16 12:47:18,909 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.012437 s
+2026-06-16 12:47:18,909 INFO  perl: out: *********** END environment data detection ***************
+2026-06-16 12:47:18,910 INFO  perl: out: *********** BEGIN post analysis with 3 triggers in directories /home/carl/extras/source
+2026-06-16 12:47:18,910 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.014908 s
+2026-06-16 12:47:18,910 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 186 files = 0.02919 s
+2026-06-16 12:47:18,911 INFO  perl: out: *********** END post analysis ***************
+2026-06-16 12:47:18,911 INFO  perl: out:   ** Time statistics about stages involved in source file scanning **
+2026-06-16 12:47:18,912 INFO  perl: out:       established for 3 files, totalizing 179 lines
+2026-06-16 12:47:18,912 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,912 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:18,913 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,913 INFO  perl: out: | strip                   |  0.007217 s |  0.002406 s |  0.003223 s | REXX/TELJCGEN.rexx                     |
+2026-06-16 12:47:18,913 INFO  perl: out: | parse                   |           - |           - |           - | -                                      |
+2026-06-16 12:47:18,914 INFO  perl: out: | counters (3 callbacks)  |  0.000346 s |  0.000173 s |  0.000187 s | REXX/TELAUTOM.rexx                     |
+2026-06-16 12:47:18,915 INFO  perl: out: | cloudready              |           - |           - |           - | -                                      |
+2026-06-16 12:47:18,916 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:18,916 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,916 INFO  perl: out: | analyze                 |  0.015309 s |  0.005103 s |  0.009210 s | REXX/TELEXEIO.rexx                     |
+2026-06-16 12:47:18,917 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,917 INFO  perl: out: COUNTERS DURATION (3 callbacks): total = 0.346000 ms, average = 0.115333 ms/callback, max = 0.141000 ms, min = 0.096000 ms
+2026-06-16 12:47:18,917 INFO  perl: out:   ** Time statistics about stages involved in project files scanning **
+2026-06-16 12:47:18,917 INFO  perl: out:       established for 122 files
+2026-06-16 12:47:18,918 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,918 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:18,918 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,918 INFO  perl: out: | checkFramework          |  0.001260 s |  0.000010 s |  0.000107 s |./carl/extras/source/BATCH/TELDISP01.cbl|
+2026-06-16 12:47:18,919 INFO  perl: out: | frameworks              |  0.000305 s |  0.000005 s |  0.000014 s |.ome/carl/extras/source/JCL/TELPAY01.jcl|
+2026-06-16 12:47:18,919 INFO  perl: out: | cloudready              |  0.000521 s |  0.000009 s |  0.000032 s |.e/carl/extras/source/BATCH/TELJUL01.cbl|
+2026-06-16 12:47:18,919 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:18,919 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,920 INFO  perl: out: | analyze                 |  0.002086 s |  0.000017 s |  0.000125 s |./carl/extras/source/BATCH/TELDISP01.cbl|
+2026-06-16 12:47:18,920 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:18,920 INFO  perl: out:   ** Chronology of the analysis **
+2026-06-16 12:47:18,920 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:18,920 INFO  perl: out: |          milestone           |   timestamp   |    elapsed    |
+2026-06-16 12:47:18,921 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:18,921 INFO  perl: out: | start                        |      0.0000 s |      0.0000 s |
+2026-06-16 12:47:18,921 INFO  perl: out: | start processing files       |      0.0174 s |      0.0174 s |
+2026-06-16 12:47:18,921 INFO  perl: out: | start analyse sources files  |      0.0230 s |      0.0056 s |
+2026-06-16 12:47:18,921 INFO  perl: out: | end   analyse sources files  |      0.1108 s |      0.0878 s |
+2026-06-16 12:47:18,922 INFO  perl: out: | start env data detection     |      0.1109 s |      0.0001 s |
+2026-06-16 12:47:18,922 INFO  perl: out: | end   env data detection     |      0.1234 s |      0.0125 s |
+2026-06-16 12:47:18,922 INFO  perl: out: | start project files analysis |      0.1234 s |      0.0000 s |
+2026-06-16 12:47:18,922 INFO  perl: out: | end   project files analysis |      0.1535 s |      0.0301 s |
+2026-06-16 12:47:18,922 INFO  perl: out: | start keywords scan          |      0.1535 s |      0.0000 s |
+2026-06-16 12:47:18,923 INFO  perl: out: | end   keywords scan          |      0.1535 s |      0.0000 s |
+2026-06-16 12:47:18,923 INFO  perl: out: | end   processing files       |      0.1546 s |      0.0011 s |
+2026-06-16 12:47:18,923 INFO  perl: out: | end                          |      0.1677 s |      0.0131 s |
+2026-06-16 12:47:18,923 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:18,923 INFO  perl: out: ================================================================================
+2026-06-16 12:47:18,923 INFO  perl: out:     STATUS: analysis completed, but some files present UNSUCCESSFUL OCCURRENCIES:
+2026-06-16 12:47:18,924 INFO  perl: out:     - ANALYSIS INTERRUPTED.
+2026-06-16 12:47:18,924 INFO  perl: out: - Perl version: 5.042000
+2026-06-16 12:47:18,924 INFO  perl: out: - Perl location: perl
+2026-06-16 12:47:18,924 INFO  perl: out: - current perl script: perl/Analyse.pl
+2026-06-16 12:47:18,924 INFO  perl: out: Running Perl Analyzer
+2026-06-16 12:47:18,924 INFO  perl: out: [framework] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Rexx-20260616_1247.framework.csv.
+2026-06-16 12:47:18,925 INFO  perl: out: [CloudReady] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Rexx-20260616_1247.CloudReady.csv.
+2026-06-16 12:47:18,925 INFO  perl: out: [GreenIT] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Rexx-20260616_1247.GreenIT.csv.
+2026-06-16 12:47:18,925 INFO  perl: out: HIGHLIGHT analyzer version : 5.12.0-RELEASE
+2026-06-16 12:47:18,925 INFO  perl: out: ***** FrameWorkDetection *****
+2026-06-16 12:47:18,925 INFO  perl: out: [framework] external framework detection patterns loaded.
+2026-06-16 12:47:18,925 INFO  perl: out: [CommonOutput::detection] INFO: no new ENV DATA...
+2026-06-16 12:47:18,928 INFO  highlight: Processing: Cobol for 30 files
+2026-06-16 12:47:18,928 INFO  console: Processing: Cobol for 30 files
+2026-06-16 12:47:18,928 INFO  highlight: perl/Analyse.pl --dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/Cobol-progession --language=Cobol --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listCobol.txt --CloudReady --GreenIT --frameworks --o=Cobol.csv
+2026-06-16 12:47:19,640 INFO  perl: out: cmd_line:--dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/Cobol-progession --language=Cobol --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listCobol.txt --CloudReady --GreenIT --frameworks --o=Cobol.csv
+2026-06-16 12:47:19,640 INFO  perl: out: Project directory assumed to be : /home/carl/extras/source (from option --dir-source)
+2026-06-16 12:47:19,742 INFO  perl: out: ================================================================================
+2026-06-16 12:47:19,742 INFO  perl: out: FILE ANALYSIS RESULTS
+2026-06-16 12:47:19,742 INFO  perl: out: ================================================================================
+2026-06-16 12:47:19,743 INFO  perl: out: Analyzing BATCH/TELTAX01.cbl (1/30)
+2026-06-16 12:47:19,743 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:19,743 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELTAX01.cbl
+2026-06-16 12:47:19,743 INFO  perl: out: File = BATCH/TELTAX01.cbl ; size = 3130
+2026-06-16 12:47:19,844 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:19,845 INFO  perl: out: Analyzing BATCH/TELGDG01.cbl (2/30)
+2026-06-16 12:47:19,845 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:19,845 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELGDG01.cbl
+2026-06-16 12:47:19,846 INFO  perl: out: File = BATCH/TELGDG01.cbl ; size = 4205
+2026-06-16 12:47:19,846 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:19,846 INFO  perl: out: Analyzing BATCH/TELAGG01.cbl (3/30)
+2026-06-16 12:47:19,847 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:19,847 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELAGG01.cbl
+2026-06-16 12:47:19,949 INFO  perl: out: File = BATCH/TELAGG01.cbl ; size = 7863
+2026-06-16 12:47:19,950 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:19,950 INFO  perl: out: Analyzing BATCH/TELDEAD1.cbl (4/30)
+2026-06-16 12:47:19,950 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:19,951 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELDEAD1.cbl
+2026-06-16 12:47:19,951 INFO  perl: out: File = BATCH/TELDEAD1.cbl ; size = 5662
+2026-06-16 12:47:20,052 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,053 INFO  perl: out: Analyzing BATCH/TELDEAD3.cbl (5/30)
+2026-06-16 12:47:20,053 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,053 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELDEAD3.cbl
+2026-06-16 12:47:20,053 INFO  perl: out: File = BATCH/TELDEAD3.cbl ; size = 5852
+2026-06-16 12:47:20,054 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,155 INFO  perl: out: Analyzing BATCH/TELDEAD2.cbl (6/30)
+2026-06-16 12:47:20,156 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,156 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELDEAD2.cbl
+2026-06-16 12:47:20,156 INFO  perl: out: File = BATCH/TELDEAD2.cbl ; size = 5342
+2026-06-16 12:47:20,156 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,156 INFO  perl: out: Analyzing BATCH/TELCDR01.cbl (7/30)
+2026-06-16 12:47:20,157 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,157 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELCDR01.cbl
+2026-06-16 12:47:20,157 INFO  perl: out: File = BATCH/TELCDR01.cbl ; size = 8140
+2026-06-16 12:47:20,157 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,258 INFO  perl: out: Analyzing BATCH/TELRAT01.cbl (8/30)
+2026-06-16 12:47:20,258 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,258 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELRAT01.cbl
+2026-06-16 12:47:20,259 INFO  perl: out: File = BATCH/TELRAT01.cbl ; size = 8525
+2026-06-16 12:47:20,259 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,360 INFO  perl: out: Analyzing BATCH/TELEXT01.cbl (9/30)
+2026-06-16 12:47:20,360 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,361 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELEXT01.cbl
+2026-06-16 12:47:20,361 INFO  perl: out: File = BATCH/TELEXT01.cbl ; size = 4200
+2026-06-16 12:47:20,361 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,362 INFO  perl: out: Analyzing BATCH/TELDSC01.cbl (10/30)
+2026-06-16 12:47:20,362 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,362 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELDSC01.cbl
+2026-06-16 12:47:20,466 INFO  perl: out: File = BATCH/TELDSC01.cbl ; size = 4584
+2026-06-16 12:47:20,466 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,467 INFO  perl: out: Analyzing BATCH/TELBIL01.cbl (11/30)
+2026-06-16 12:47:20,468 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,468 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELBIL01.cbl
+2026-06-16 12:47:20,468 INFO  perl: out: File = BATCH/TELBIL01.cbl ; size = 8607
+2026-06-16 12:47:20,469 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,570 INFO  perl: out: Analyzing BATCH/TELPAY01.cbl (12/30)
+2026-06-16 12:47:20,571 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,571 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELPAY01.cbl
+2026-06-16 12:47:20,673 INFO  perl: out: File = BATCH/TELPAY01.cbl ; size = 6363
+2026-06-16 12:47:20,674 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,674 INFO  perl: out: Analyzing BATCH/TELMTH01.cbl (13/30)
+2026-06-16 12:47:20,675 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,675 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELMTH01.cbl
+2026-06-16 12:47:20,777 INFO  perl: out: File = BATCH/TELMTH01.cbl ; size = 2959
+2026-06-16 12:47:20,777 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,778 INFO  perl: out: Analyzing BATCH/TELJUL01.cbl (14/30)
+2026-06-16 12:47:20,778 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,778 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELJUL01.cbl
+2026-06-16 12:47:20,778 INFO  perl: out: File = BATCH/TELJUL01.cbl ; size = 4390
+2026-06-16 12:47:20,779 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,880 INFO  perl: out: Analyzing BATCH/TELDISP01.cbl (15/30)
+2026-06-16 12:47:20,883 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,883 INFO  perl: out: ORIGINAL FILE NAME = BATCH/TELDISP01.cbl
+2026-06-16 12:47:20,883 INFO  perl: out: File = BATCH/TELDISP01.cbl ; size = 6284
+2026-06-16 12:47:20,884 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,985 INFO  perl: out: Analyzing ONLINE/TELCICS1.cbl (16/30)
+2026-06-16 12:47:20,985 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,985 INFO  perl: out: ORIGINAL FILE NAME = ONLINE/TELCICS1.cbl
+2026-06-16 12:47:20,986 INFO  perl: out: File = ONLINE/TELCICS1.cbl ; size = 7690
+2026-06-16 12:47:20,986 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:20,986 INFO  perl: out: Analyzing ONLINE/TELCICS3.cbl (17/30)
+2026-06-16 12:47:20,986 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:20,986 INFO  perl: out: ORIGINAL FILE NAME = ONLINE/TELCICS3.cbl
+2026-06-16 12:47:21,088 INFO  perl: out: File = ONLINE/TELCICS3.cbl ; size = 2788
+2026-06-16 12:47:21,088 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,088 INFO  perl: out: Analyzing ONLINE/TELCICS2.cbl (18/30)
+2026-06-16 12:47:21,089 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,089 INFO  perl: out: ORIGINAL FILE NAME = ONLINE/TELCICS2.cbl
+2026-06-16 12:47:21,089 INFO  perl: out: File = ONLINE/TELCICS2.cbl ; size = 6474
+2026-06-16 12:47:21,089 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,191 INFO  perl: out: Analyzing ONLINE/TELCMEN.cbl (19/30)
+2026-06-16 12:47:21,191 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,192 INFO  perl: out: ORIGINAL FILE NAME = ONLINE/TELCMEN.cbl
+2026-06-16 12:47:21,192 INFO  perl: out: File = ONLINE/TELCMEN.cbl ; size = 3223
+2026-06-16 12:47:21,192 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,192 INFO  perl: out: Analyzing COPYBOOKS/ERRCODES.cpy (20/30)
+2026-06-16 12:47:21,193 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,193 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/ERRCODES.cpy
+2026-06-16 12:47:21,193 INFO  perl: out: File = COPYBOOKS/ERRCODES.cpy ; size = 1705
+2026-06-16 12:47:21,193 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,193 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,294 INFO  perl: out: Analyzing COPYBOOKS/PLANREC.cpy (21/30)
+2026-06-16 12:47:21,294 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,295 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/PLANREC.cpy
+2026-06-16 12:47:21,295 INFO  perl: out: File = COPYBOOKS/PLANREC.cpy ; size = 1992
+2026-06-16 12:47:21,295 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,296 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,296 INFO  perl: out: Analyzing COPYBOOKS/CDRRECRD.cpy (22/30)
+2026-06-16 12:47:21,296 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,296 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/CDRRECRD.cpy
+2026-06-16 12:47:21,297 INFO  perl: out: File = COPYBOOKS/CDRRECRD.cpy ; size = 3609
+2026-06-16 12:47:21,297 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,298 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,299 INFO  perl: out: Analyzing COPYBOOKS/COMMAREA.cpy (23/30)
+2026-06-16 12:47:21,299 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,299 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/COMMAREA.cpy
+2026-06-16 12:47:21,488 INFO  perl: out: File = COPYBOOKS/COMMAREA.cpy ; size = 3027
+2026-06-16 12:47:21,499 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,501 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,502 INFO  perl: out: Analyzing COPYBOOKS/DCLBILLS.cpy (24/30)
+2026-06-16 12:47:21,503 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,505 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/DCLBILLS.cpy
+2026-06-16 12:47:21,607 INFO  perl: out: File = COPYBOOKS/DCLBILLS.cpy ; size = 2260
+2026-06-16 12:47:21,607 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,608 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,608 INFO  perl: out: Analyzing COPYBOOKS/DCLRATES.cpy (25/30)
+2026-06-16 12:47:21,608 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,609 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/DCLRATES.cpy
+2026-06-16 12:47:21,710 INFO  perl: out: File = COPYBOOKS/DCLRATES.cpy ; size = 1918
+2026-06-16 12:47:21,711 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,712 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,713 INFO  perl: out: Analyzing COPYBOOKS/DCLPAYS.cpy (26/30)
+2026-06-16 12:47:21,714 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,714 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/DCLPAYS.cpy
+2026-06-16 12:47:21,715 INFO  perl: out: File = COPYBOOKS/DCLPAYS.cpy ; size = 1495
+2026-06-16 12:47:21,716 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,717 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,717 INFO  perl: out: Analyzing COPYBOOKS/BILLREC.cpy (27/30)
+2026-06-16 12:47:21,717 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,718 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/BILLREC.cpy
+2026-06-16 12:47:21,819 INFO  perl: out: File = COPYBOOKS/BILLREC.cpy ; size = 2805
+2026-06-16 12:47:21,820 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,820 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,820 INFO  perl: out: Analyzing COPYBOOKS/SUBRECRD.cpy (28/30)
+2026-06-16 12:47:21,821 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,821 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/SUBRECRD.cpy
+2026-06-16 12:47:21,822 INFO  perl: out: File = COPYBOOKS/SUBRECRD.cpy ; size = 2857
+2026-06-16 12:47:21,822 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,822 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:21,929 INFO  perl: out: Analyzing COPYBOOKS/DCLSUBS.cpy (29/30)
+2026-06-16 12:47:21,938 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:21,939 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/DCLSUBS.cpy
+2026-06-16 12:47:21,939 INFO  perl: out: File = COPYBOOKS/DCLSUBS.cpy ; size = 3411
+2026-06-16 12:47:21,940 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:21,940 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:22,041 INFO  perl: out: Analyzing COPYBOOKS/WRKSTORE.cpy (30/30)
+2026-06-16 12:47:22,041 INFO  perl: out: Analyzer: Cobol -> AnaCobol
+2026-06-16 12:47:22,042 INFO  perl: out: ORIGINAL FILE NAME = COPYBOOKS/WRKSTORE.cpy
+2026-06-16 12:47:22,042 INFO  perl: out: File = COPYBOOKS/WRKSTORE.cpy ; size = 2455
+2026-06-16 12:47:22,042 INFO  perl: out: Launching analyzer AnaCobol
+2026-06-16 12:47:22,043 INFO  perl: out: PARSE warning : no paragraph found !
+2026-06-16 12:47:22,043 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,043 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,044 INFO  perl: out: FINAL SUMMARY AND TIMING STATISTICS
+2026-06-16 12:47:22,044 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,044 INFO  perl: out: *********** BEGIN environment data detection in directories : /home/carl/extras/source
+2026-06-16 12:47:22,044 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.015965 s
+2026-06-16 12:47:22,045 INFO  perl: out: *********** END environment data detection ***************
+2026-06-16 12:47:22,045 INFO  perl: out: *********** BEGIN post analysis with 3 triggers in directories /home/carl/extras/source
+2026-06-16 12:47:22,045 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.017737 s
+2026-06-16 12:47:22,148 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 186 files = 0.039244 s
+2026-06-16 12:47:22,148 INFO  perl: out: *********** END post analysis ***************
+2026-06-16 12:47:22,149 INFO  perl: out:   ** Time statistics about stages involved in source file scanning **
+2026-06-16 12:47:22,149 INFO  perl: out:       established for 30 files, totalizing 3099 lines
+2026-06-16 12:47:22,149 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:22,150 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:22,150 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:22,151 INFO  perl: out: | strip                   |  0.093212 s |  0.003107 s |  0.008601 s | BATCH/TELPAY01.cbl                     |
+2026-06-16 12:47:22,151 INFO  perl: out: | parse                   |           - |           - |           - | -                                      |
+2026-06-16 12:47:22,151 INFO  perl: out: | counters (3 callbacks)  |  0.704104 s |  0.023470 s |  0.049726 s | BATCH/TELBIL01.cbl                     |
+2026-06-16 12:47:22,152 INFO  perl: out: | cloudready              |  0.439896 s |  0.014663 s |  0.034185 s | BATCH/TELBIL01.cbl                     |
+2026-06-16 12:47:22,152 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:22,152 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:22,152 INFO  perl: out: | analyze                 |  1.287725 s |  0.042924 s |  0.091703 s | BATCH/TELBIL01.cbl                     |
+2026-06-16 12:47:22,153 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:22,153 INFO  perl: out: COUNTERS DURATION (3 callbacks): total = 704.104000 ms, average = 234.701333 ms/callback, max = 630.542000 ms, min = 3.512000 ms
+2026-06-16 12:47:22,154 INFO  perl: out:   ** Time statistics about stages involved in project files scanning **
+2026-06-16 12:47:22,154 INFO  perl: out:       established for 122 files
+2026-06-16 12:47:22,155 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:22,156 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:22,156 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:22,157 INFO  perl: out: | checkFramework          |  0.001730 s |  0.000014 s |  0.000117 s |.ome/carl/extras/source/JCL/TELMTH01.jcl|
+2026-06-16 12:47:22,157 INFO  perl: out: | frameworks              |  0.000437 s |  0.000007 s |  0.000021 s |.ome/carl/extras/source/PLI/TELPLI01.pli|
+2026-06-16 12:47:22,157 INFO  perl: out: | cloudready              |  0.002737 s |  0.000045 s |  0.000127 s |.ome/carl/extras/source/JCL/TELGDG01.jcl|
+2026-06-16 12:47:22,157 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:22,157 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:22,158 INFO  perl: out: | analyze                 |  0.004904 s |  0.000040 s |  0.000167 s |.ome/carl/extras/source/JCL/TELMTH01.jcl|
+2026-06-16 12:47:22,158 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:22,158 INFO  perl: out:   ** Chronology of the analysis **
+2026-06-16 12:47:22,158 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:22,158 INFO  perl: out: |          milestone           |   timestamp   |    elapsed    |
+2026-06-16 12:47:22,159 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:22,159 INFO  perl: out: | start                        |      0.0000 s |      0.0000 s |
+2026-06-16 12:47:22,159 INFO  perl: out: | start processing files       |      0.0175 s |      0.0175 s |
+2026-06-16 12:47:22,159 INFO  perl: out: | start analyse sources files  |      0.0230 s |      0.0056 s |
+2026-06-16 12:47:22,161 INFO  perl: out: | end   analyse sources files  |      2.3836 s |      2.3605 s |
+2026-06-16 12:47:22,161 INFO  perl: out: | start env data detection     |      2.3837 s |      0.0001 s |
+2026-06-16 12:47:22,161 INFO  perl: out: | end   env data detection     |      2.3997 s |      0.0161 s |
+2026-06-16 12:47:22,162 INFO  perl: out: | start project files analysis |      2.3998 s |      0.0000 s |
+2026-06-16 12:47:22,162 INFO  perl: out: | end   project files analysis |      2.4397 s |      0.0399 s |
+2026-06-16 12:47:22,162 INFO  perl: out: | start keywords scan          |      2.4397 s |      0.0000 s |
+2026-06-16 12:47:22,162 INFO  perl: out: | end   keywords scan          |      2.4397 s |      0.0000 s |
+2026-06-16 12:47:22,163 INFO  perl: out: | end   processing files       |      2.4405 s |      0.0008 s |
+2026-06-16 12:47:22,163 INFO  perl: out: | end                          |      2.4974 s |      0.0569 s |
+2026-06-16 12:47:22,163 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:22,164 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,164 INFO  perl: out:     STATUS: analysis completed SUCCESSFULLY.
+2026-06-16 12:47:22,164 INFO  perl: out: - Perl version: 5.042000
+2026-06-16 12:47:22,165 INFO  perl: out: - Perl location: perl
+2026-06-16 12:47:22,165 INFO  perl: out: - current perl script: perl/Analyse.pl
+2026-06-16 12:47:22,165 INFO  perl: out: Running Perl Analyzer
+2026-06-16 12:47:22,166 INFO  perl: out: [framework] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Cobol-20260616_1247.framework.csv.
+2026-06-16 12:47:22,166 INFO  perl: out: [CloudReady] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Cobol-20260616_1247.CloudReady.csv.
+2026-06-16 12:47:22,167 INFO  perl: out: [GreenIT] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Cobol-20260616_1247.GreenIT.csv.
+2026-06-16 12:47:22,167 INFO  perl: out: HIGHLIGHT analyzer version : 5.12.0-RELEASE
+2026-06-16 12:47:22,167 INFO  perl: out: ***** FrameWorkDetection *****
+2026-06-16 12:47:22,168 INFO  perl: out: [framework] external framework detection patterns loaded.
+2026-06-16 12:47:22,168 INFO  perl: out: NOT USED 88 : WS-SKIP-SETTLEMENT
+2026-06-16 12:47:22,168 INFO  perl: out: NOT USED 88 : WS-PREMIUM-OFF
+2026-06-16 12:47:22,169 INFO  perl: out: NOT USED 88 : WS-PROMO-ACTIVE
+2026-06-16 12:47:22,169 INFO  perl: out: NOT USED 88 : LS-TO-JULIAN
+2026-06-16 12:47:22,169 INFO  perl: out: NOT USED 88 : LS-TO-GREGORIAN
+2026-06-16 12:47:22,170 INFO  perl: out: NOT USED 88 : WS-LEAP-YEAR
+2026-06-16 12:47:22,171 INFO  perl: out: NOT USED 88 : DI-REASON-OVERBILL
+2026-06-16 12:47:22,171 INFO  perl: out: NOT USED 88 : DI-REASON-FRAUD
+2026-06-16 12:47:22,171 INFO  perl: out: NOT USED 88 : DI-REASON-GOODWILL
+2026-06-16 12:47:22,171 INFO  perl: out: NOT USED 88 : DI-REASON-SVC-ERR
+2026-06-16 12:47:22,172 INFO  perl: out: NOT USED 88 : WS-SEL-ADMIN
+2026-06-16 12:47:22,172 INFO  perl: out: [CommonOutput::detection] INFO: no new ENV DATA...
+2026-06-16 12:47:22,174 INFO  highlight: Processing: CICS for 4 files
+2026-06-16 12:47:22,174 INFO  console: Processing: CICS for 4 files
+2026-06-16 12:47:22,174 INFO  highlight: perl/Analyse.pl --dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/CICS-progession --language=CICS --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listCICS.txt --CloudReady --GreenIT --frameworks --o=CICS.csv
+2026-06-16 12:47:22,886 INFO  perl: out: cmd_line:--dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/CICS-progession --language=CICS --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listCICS.txt --CloudReady --GreenIT --frameworks --o=CICS.csv
+2026-06-16 12:47:22,887 INFO  perl: out: Project directory assumed to be : /home/carl/extras/source (from option --dir-source)
+2026-06-16 12:47:22,887 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,887 INFO  perl: out: FILE ANALYSIS RESULTS
+2026-06-16 12:47:22,887 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,887 INFO  perl: out: Analyzing ONLINE/BMS/TELBMS04.bms (1/4)
+2026-06-16 12:47:22,887 INFO  perl: out: Analyzer: CICS -> AnaCICS
+2026-06-16 12:47:22,888 INFO  perl: out: ORIGINAL FILE NAME = ONLINE/BMS/TELBMS04.bms
+2026-06-16 12:47:22,888 INFO  perl: out: File = ONLINE/BMS/TELBMS04.bms ; size = 3726
+2026-06-16 12:47:22,888 INFO  perl: out: Launching analyzer AnaCICS
+2026-06-16 12:47:22,888 INFO  perl: out: Analyzing ONLINE/BMS/TELBMS02.bms (2/4)
+2026-06-16 12:47:22,888 INFO  perl: out: Analyzer: CICS -> AnaCICS
+2026-06-16 12:47:22,889 INFO  perl: out: ORIGINAL FILE NAME = ONLINE/BMS/TELBMS02.bms
+2026-06-16 12:47:22,990 INFO  perl: out: File = ONLINE/BMS/TELBMS02.bms ; size = 5812
+2026-06-16 12:47:22,990 INFO  perl: out: Launching analyzer AnaCICS
+2026-06-16 12:47:22,990 INFO  perl: out: Analyzing ONLINE/BMS/TELBMS03.bms (3/4)
+2026-06-16 12:47:22,991 INFO  perl: out: Analyzer: CICS -> AnaCICS
+2026-06-16 12:47:22,991 INFO  perl: out: ORIGINAL FILE NAME = ONLINE/BMS/TELBMS03.bms
+2026-06-16 12:47:22,991 INFO  perl: out: File = ONLINE/BMS/TELBMS03.bms ; size = 5427
+2026-06-16 12:47:22,991 INFO  perl: out: Launching analyzer AnaCICS
+2026-06-16 12:47:22,991 INFO  perl: out: Analyzing ONLINE/BMS/TELBMS01.bms (4/4)
+2026-06-16 12:47:22,992 INFO  perl: out: Analyzer: CICS -> AnaCICS
+2026-06-16 12:47:22,992 INFO  perl: out: ORIGINAL FILE NAME = ONLINE/BMS/TELBMS01.bms
+2026-06-16 12:47:22,992 INFO  perl: out: File = ONLINE/BMS/TELBMS01.bms ; size = 5991
+2026-06-16 12:47:22,992 INFO  perl: out: Launching analyzer AnaCICS
+2026-06-16 12:47:22,992 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,992 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,993 INFO  perl: out: FINAL SUMMARY AND TIMING STATISTICS
+2026-06-16 12:47:22,993 INFO  perl: out: ================================================================================
+2026-06-16 12:47:22,993 INFO  perl: out: *********** BEGIN environment data detection in directories : /home/carl/extras/source
+2026-06-16 12:47:22,993 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.010188 s
+2026-06-16 12:47:22,993 INFO  perl: out: *********** END environment data detection ***************
+2026-06-16 12:47:22,993 INFO  perl: out: *********** BEGIN post analysis with 3 triggers in directories /home/carl/extras/source
+2026-06-16 12:47:22,994 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.010631 s
+2026-06-16 12:47:23,095 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 186 files = 0.024965 s
+2026-06-16 12:47:23,096 INFO  perl: out: *********** END post analysis ***************
+2026-06-16 12:47:23,096 INFO  perl: out:   ** Time statistics about stages involved in source file scanning **
+2026-06-16 12:47:23,097 INFO  perl: out:       established for 4 files, totalizing 402 lines
+2026-06-16 12:47:23,097 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,099 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:23,099 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,100 INFO  perl: out: | strip                   |  0.028142 s |  0.007036 s |  0.008626 s | ONLINE/BMS/TELBMS02.bms                |
+2026-06-16 12:47:23,100 INFO  perl: out: | parse                   |           - |           - |           - | -                                      |
+2026-06-16 12:47:23,100 INFO  perl: out: | counters (3 callbacks)  |  0.001217 s |  0.000304 s |  0.000387 s | ONLINE/BMS/TELBMS02.bms                |
+2026-06-16 12:47:23,101 INFO  perl: out: | cloudready              |           - |           - |           - | -                                      |
+2026-06-16 12:47:23,101 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:23,101 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,102 INFO  perl: out: | analyze                 |  0.038348 s |  0.009587 s |  0.012555 s | ONLINE/BMS/TELBMS04.bms                |
+2026-06-16 12:47:23,102 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,102 INFO  perl: out: COUNTERS DURATION (3 callbacks): total = 1.217000 ms, average = 0.405667 ms/callback, max = 0.563000 ms, min = 0.282000 ms
+2026-06-16 12:47:23,102 INFO  perl: out:   ** Time statistics about stages involved in project files scanning **
+2026-06-16 12:47:23,103 INFO  perl: out:       established for 122 files
+2026-06-16 12:47:23,103 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,103 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:23,103 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,104 INFO  perl: out: | checkFramework          |  0.001046 s |  0.000009 s |  0.000062 s | /home/carl/extras/source/README.md     |
+2026-06-16 12:47:23,104 INFO  perl: out: | frameworks              |  0.000402 s |  0.000007 s |  0.000062 s |.e/carl/extras/source/BATCH/TELDEAD3.cbl|
+2026-06-16 12:47:23,104 INFO  perl: out: | cloudready              |  0.000678 s |  0.000011 s |  0.000085 s |.e/carl/extras/source/BATCH/TELJUL01.cbl|
+2026-06-16 12:47:23,104 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:23,105 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,105 INFO  perl: out: | analyze                 |  0.002126 s |  0.000017 s |  0.000124 s |.e/carl/extras/source/BATCH/TELJUL01.cbl|
+2026-06-16 12:47:23,105 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,105 INFO  perl: out:   ** Chronology of the analysis **
+2026-06-16 12:47:23,105 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:23,105 INFO  perl: out: |          milestone           |   timestamp   |    elapsed    |
+2026-06-16 12:47:23,106 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:23,106 INFO  perl: out: | start                        |      0.0000 s |      0.0000 s |
+2026-06-16 12:47:23,106 INFO  perl: out: | start processing files       |      0.0159 s |      0.0159 s |
+2026-06-16 12:47:23,106 INFO  perl: out: | start analyse sources files  |      0.0207 s |      0.0048 s |
+2026-06-16 12:47:23,106 INFO  perl: out: | end   analyse sources files  |      0.1607 s |      0.1400 s |
+2026-06-16 12:47:23,107 INFO  perl: out: | start env data detection     |      0.1610 s |      0.0002 s |
+2026-06-16 12:47:23,107 INFO  perl: out: | end   env data detection     |      0.1712 s |      0.0103 s |
+2026-06-16 12:47:23,107 INFO  perl: out: | start project files analysis |      0.1712 s |      0.0000 s |
+2026-06-16 12:47:23,107 INFO  perl: out: | end   project files analysis |      0.1968 s |      0.0255 s |
+2026-06-16 12:47:23,107 INFO  perl: out: | start keywords scan          |      0.1968 s |      0.0000 s |
+2026-06-16 12:47:23,108 INFO  perl: out: | end   keywords scan          |      0.1969 s |      0.0001 s |
+2026-06-16 12:47:23,108 INFO  perl: out: | end   processing files       |      0.1976 s |      0.0007 s |
+2026-06-16 12:47:23,108 INFO  perl: out: | end                          |      0.2154 s |      0.0178 s |
+2026-06-16 12:47:23,108 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:23,108 INFO  perl: out: ================================================================================
+2026-06-16 12:47:23,108 INFO  perl: out:     STATUS: analysis completed SUCCESSFULLY.
+2026-06-16 12:47:23,109 INFO  perl: out: - Perl version: 5.042000
+2026-06-16 12:47:23,110 INFO  perl: out: - Perl location: perl
+2026-06-16 12:47:23,110 INFO  perl: out: - current perl script: perl/Analyse.pl
+2026-06-16 12:47:23,111 INFO  perl: out: Running Perl Analyzer
+2026-06-16 12:47:23,111 INFO  perl: out: [framework] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//CICS-20260616_1247.framework.csv.
+2026-06-16 12:47:23,112 INFO  perl: out: [CloudReady] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//CICS-20260616_1247.CloudReady.csv.
+2026-06-16 12:47:23,112 INFO  perl: out: [GreenIT] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//CICS-20260616_1247.GreenIT.csv.
+2026-06-16 12:47:23,112 INFO  perl: out: HIGHLIGHT analyzer version : 5.12.0-RELEASE
+2026-06-16 12:47:23,112 INFO  perl: out: ***** FrameWorkDetection *****
+2026-06-16 12:47:23,112 INFO  perl: out: [framework] external framework detection patterns loaded.
+2026-06-16 12:47:23,113 INFO  perl: out: [CommonOutput::detection] INFO: no new ENV DATA...
+2026-06-16 12:47:23,114 INFO  highlight: Processing: Assembly for 1 files
+2026-06-16 12:47:23,115 INFO  console: Processing: Assembly for 1 files
+2026-06-16 12:47:23,115 INFO  highlight: perl/Analyse.pl --dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/Assembly-progession --language=Assembly --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listAssembly.txt --CloudReady --GreenIT --frameworks --o=Assembly.csv
+2026-06-16 12:47:23,726 INFO  perl: out: cmd_line:--dir-source=/home/carl/extras/source --nocrashprevent --app_type=exhaustive --dir-debug=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/debug --dir-output=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --ignore=node_modules,nugetPck,mavenHttpPck,.git,vendor,min,.idea,.*\.min\.js --dir=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis --dbgMatchPatternDetail --dir-dialog=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis/Assembly-progession --language=Assembly --file-list=/home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/listAssembly.txt --CloudReady --GreenIT --frameworks --o=Assembly.csv
+2026-06-16 12:47:23,827 INFO  perl: out: Project directory assumed to be : /home/carl/extras/source (from option --dir-source)
+2026-06-16 12:47:23,827 INFO  perl: out: ================================================================================
+2026-06-16 12:47:23,827 INFO  perl: out: FILE ANALYSIS RESULTS
+2026-06-16 12:47:23,828 INFO  perl: out: ================================================================================
+2026-06-16 12:47:23,828 INFO  perl: out: Analyzer: Assembly -> AnaAssembly
+2026-06-16 12:47:23,828 INFO  perl: out: ORIGINAL FILE NAME = HLASM/TELPKDEC.asm
+2026-06-16 12:47:23,828 INFO  perl: out: File = HLASM/TELPKDEC.asm ; size = 3101
+2026-06-16 12:47:23,828 INFO  perl: out: Launching analyzer AnaAssembly
+2026-06-16 12:47:23,828 INFO  perl: out: ================================================================================
+2026-06-16 12:47:23,829 INFO  perl: out: ================================================================================
+2026-06-16 12:47:23,829 INFO  perl: out: FINAL SUMMARY AND TIMING STATISTICS
+2026-06-16 12:47:23,829 INFO  perl: out: ================================================================================
+2026-06-16 12:47:23,829 INFO  perl: out: *********** BEGIN environment data detection in directories : /home/carl/extras/source
+2026-06-16 12:47:23,829 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.011563 s
+2026-06-16 12:47:23,829 INFO  perl: out: *********** END environment data detection ***************
+2026-06-16 12:47:23,830 INFO  perl: out: *********** BEGIN post analysis with 3 triggers in directories /home/carl/extras/source
+2026-06-16 12:47:23,830 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 96 files = 0.009809 s
+2026-06-16 12:47:23,830 INFO  perl: out: [Lib::Sources::findFiles] TOTAL DURATION for 186 files = 0.021928 s
+2026-06-16 12:47:23,831 INFO  perl: out: *********** END post analysis ***************
+2026-06-16 12:47:23,932 INFO  perl: out:   ** Time statistics about stages involved in source file scanning **
+2026-06-16 12:47:23,933 INFO  perl: out:       established for 1 files, totalizing 84 lines
+2026-06-16 12:47:23,933 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,934 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:23,935 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,935 INFO  perl: out: | strip                   |  0.002861 s |  0.002861 s |  0.002861 s | HLASM/TELPKDEC.asm                     |
+2026-06-16 12:47:23,936 INFO  perl: out: | parse                   |           - |           - |           - | -                                      |
+2026-06-16 12:47:23,936 INFO  perl: out: | counters (3 callbacks)  |  0.000222 s |  0.000222 s |  0.000222 s | HLASM/TELPKDEC.asm                     |
+2026-06-16 12:47:23,937 INFO  perl: out: | cloudready              |           - |           - |           - | -                                      |
+2026-06-16 12:47:23,937 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:23,937 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,937 INFO  perl: out: | analyze                 |  0.012610 s |  0.012610 s |  0.012610 s | HLASM/TELPKDEC.asm                     |
+2026-06-16 12:47:23,938 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,938 INFO  perl: out: COUNTERS DURATION (3 callbacks): total = 0.222000 ms, average = 0.074000 ms/callback, max = 0.080000 ms, min = 0.069000 ms
+2026-06-16 12:47:23,938 INFO  perl: out:   ** Time statistics about stages involved in project files scanning **
+2026-06-16 12:47:23,939 INFO  perl: out:       established for 122 files
+2026-06-16 12:47:23,939 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,939 INFO  perl: out: |          stage          |  duration   |   average   |     max     |               worst file               |
+2026-06-16 12:47:23,939 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,940 INFO  perl: out: | checkFramework          |  0.000952 s |  0.000008 s |  0.000054 s |.rl/extras/source/JCL/PROCS/TELRATPR.jcl|
+2026-06-16 12:47:23,940 INFO  perl: out: | frameworks              |  0.000299 s |  0.000005 s |  0.000034 s |.ome/carl/extras/source/JCL/TELMTH01.jcl|
+2026-06-16 12:47:23,940 INFO  perl: out: | cloudready              |  0.000559 s |  0.000009 s |  0.000087 s |.ome/carl/extras/source/JCL/TELHLASM.jcl|
+2026-06-16 12:47:23,940 INFO  perl: out: | keywords                |           - |           - |           - | -                                      |
+2026-06-16 12:47:23,940 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,941 INFO  perl: out: | analyze                 |  0.001810 s |  0.000015 s |  0.000111 s |.ome/carl/extras/source/JCL/TELHLASM.jcl|
+2026-06-16 12:47:23,941 INFO  perl: out: |-------------------------|-------------|-------------|-------------|----------------------------------------|
+2026-06-16 12:47:23,941 INFO  perl: out:   ** Chronology of the analysis **
+2026-06-16 12:47:23,941 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:23,941 INFO  perl: out: |          milestone           |   timestamp   |    elapsed    |
+2026-06-16 12:47:23,942 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:23,942 INFO  perl: out: | start                        |      0.0000 s |      0.0000 s |
+2026-06-16 12:47:23,942 INFO  perl: out: | start processing files       |      0.0193 s |      0.0193 s |
+2026-06-16 12:47:23,942 INFO  perl: out: | start analyse sources files  |      0.0265 s |      0.0073 s |
+2026-06-16 12:47:23,942 INFO  perl: out: | end   analyse sources files  |      0.0679 s |      0.0414 s |
+2026-06-16 12:47:23,942 INFO  perl: out: | start env data detection     |      0.0680 s |      0.0001 s |
+2026-06-16 12:47:23,943 INFO  perl: out: | end   env data detection     |      0.0796 s |      0.0116 s |
+2026-06-16 12:47:23,943 INFO  perl: out: | start project files analysis |      0.0796 s |      0.0000 s |
+2026-06-16 12:47:23,943 INFO  perl: out: | end   project files analysis |      0.1022 s |      0.0226 s |
+2026-06-16 12:47:23,943 INFO  perl: out: | start keywords scan          |      0.1022 s |      0.0000 s |
+2026-06-16 12:47:23,943 INFO  perl: out: | end   keywords scan          |      0.1022 s |      0.0000 s |
+2026-06-16 12:47:23,944 INFO  perl: out: | end   processing files       |      0.1030 s |      0.0008 s |
+2026-06-16 12:47:23,944 INFO  perl: out: | end                          |      0.1123 s |      0.0093 s |
+2026-06-16 12:47:23,944 INFO  perl: out: ----------------------------------------------------------------
+2026-06-16 12:47:23,944 INFO  perl: out: ================================================================================
+2026-06-16 12:47:23,944 INFO  perl: out:     STATUS: analysis completed SUCCESSFULLY.
+2026-06-16 12:47:23,945 INFO  perl: out: - Perl version: 5.042000
+2026-06-16 12:47:23,945 INFO  perl: out: - Perl location: perl
+2026-06-16 12:47:23,945 INFO  perl: out: - current perl script: perl/Analyse.pl
+2026-06-16 12:47:23,945 INFO  perl: out: Running Perl Analyzer
+2026-06-16 12:47:23,945 INFO  perl: out: [framework] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Assembly-20260616_1247.framework.csv.
+2026-06-16 12:47:23,945 INFO  perl: out: [CloudReady] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Assembly-20260616_1247.CloudReady.csv.
+2026-06-16 12:47:23,946 INFO  perl: out: [GreenIT] output file set to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis//Assembly-20260616_1247.GreenIT.csv.
+2026-06-16 12:47:23,946 INFO  perl: out: HIGHLIGHT analyzer version : 5.12.0-RELEASE
+2026-06-16 12:47:23,946 INFO  perl: out: ***** FrameWorkDetection *****
+2026-06-16 12:47:23,946 INFO  perl: out: [framework] external framework detection patterns loaded.
+2026-06-16 12:47:23,946 INFO  perl: out: [CommonOutput::detection] INFO: no new ENV DATA...
+2026-06-16 12:47:24,016 INFO  highlight: Copy /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/discover/BinaryLibraries.csv to /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysisBinaryLibraries.csv
+2026-06-16 12:47:24,025 INFO  highlight: End analysis process : CSV results in /home/carl/extras/results/TELCO-TIER4/20260616-124415/deep-analysis/deep-analysis/WorkFolders/LISA/com.castsoftware.highlight2mri/HL/TELCO-TIER4/HLTemporary/analysis
+2026-06-16 12:47:24,025 INFO  console: Analysis stage completed.
+2026-06-16 12:47:24,026 INFO  console: Uploading...
+2026-06-16 12:47:24,033 INFO  highlight: Upload start
+2026-06-16 12:47:25,121 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:25 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:25 GMT
+2026-06-16 12:47:25,833 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:25 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:25 GMT
+2026-06-16 12:47:26,644 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:26 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:26 GMT
+2026-06-16 12:47:26,990 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:27 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:27 GMT
+2026-06-16 12:47:27,013 INFO  console: Upload fileAssembly-20260616_1247.csv size: 650
+2026-06-16 12:47:27,412 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:27 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:27 GMT
+2026-06-16 12:47:27,420 INFO  console: Uploading file 'Assembly-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:47:32,421 INFO  console: Upload fileRexx-progession size: 96
+2026-06-16 12:47:32,422 INFO  highlight: Rexx-progession is not sent 
+2026-06-16 12:47:32,422 INFO  console: Upload fileCICS-progession size: 96
+2026-06-16 12:47:32,422 INFO  highlight: CICS-progession is not sent 
+2026-06-16 12:47:32,423 INFO  console: Upload fileJCL-20260616_1247.ThirdParties.csv size: 152
+2026-06-16 12:47:33,172 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:33 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:33 GMT
+2026-06-16 12:47:33,173 INFO  console: Uploading file 'JCL-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:47:38,174 INFO  console: Upload filePL1-20260616_1247.ThirdParties.csv size: 152
+2026-06-16 12:47:38,925 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:38 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:38 GMT
+2026-06-16 12:47:38,927 INFO  console: Uploading file 'PL1-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:47:43,929 INFO  console: Upload filePL1-20260616_1247.csv size: 1074
+2026-06-16 12:47:44,270 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:44 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:44 GMT
+2026-06-16 12:47:44,271 INFO  console: Uploading file 'PL1-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:47:49,271 INFO  console: Upload fileAssembly-20260616_1247.ThirdParties.csv size: 152
+2026-06-16 12:47:50,081 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:50 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:50 GMT
+2026-06-16 12:47:50,081 INFO  console: Uploading file 'Assembly-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:47:55,084 INFO  console: Upload fileBinaryLibraries.csv size: 87
+2026-06-16 12:47:55,834 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:47:55 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:47:55 GMT
+2026-06-16 12:47:55,834 INFO  console: Uploading file 'BinaryLibraries.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:00,836 INFO  console: Upload fileRexx-20260616_1247.csv size: 959
+2026-06-16 12:48:01,575 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:01 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:01 GMT
+2026-06-16 12:48:01,576 INFO  console: Uploading file 'Rexx-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:06,578 INFO  console: Upload fileCICS-20260616_1247.csv size: 1127
+2026-06-16 12:48:07,339 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:07 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:07 GMT
+2026-06-16 12:48:07,340 INFO  console: Uploading file 'CICS-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:12,343 INFO  console: Upload fileCobol-progession size: 96
+2026-06-16 12:48:12,344 INFO  highlight: Cobol-progession is not sent 
+2026-06-16 12:48:12,344 INFO  console: Upload fileCICS-20260616_1247.ThirdParties.csv size: 152
+2026-06-16 12:48:13,114 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:13 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:13 GMT
+2026-06-16 12:48:13,121 INFO  console: Uploading file 'CICS-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:18,122 INFO  console: Upload filePL1-progession size: 96
+2026-06-16 12:48:18,123 INFO  highlight: PL1-progession is not sent 
+2026-06-16 12:48:18,123 INFO  console: Upload fileRexx-20260616_1247.ThirdParties.csv size: 152
+2026-06-16 12:48:18,857 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:18 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:18 GMT
+2026-06-16 12:48:18,858 INFO  console: Uploading file 'Rexx-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:23,860 INFO  console: Upload fileJCL-progession size: 96
+2026-06-16 12:48:23,860 INFO  highlight: JCL-progession is not sent 
+2026-06-16 12:48:23,861 INFO  console: Upload fileJCL-20260616_1247.csv size: 3504
+2026-06-16 12:48:24,594 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:24 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:24 GMT
+2026-06-16 12:48:24,594 INFO  console: Uploading file 'JCL-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:29,599 INFO  console: Upload fileframework.validated.csv size: 277
+2026-06-16 12:48:29,932 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:30 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:30 GMT
+2026-06-16 12:48:29,933 INFO  console: Uploading file 'framework.validated.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:34,934 INFO  console: Upload fileAssembly-progession size: 96
+2026-06-16 12:48:34,934 INFO  highlight: Assembly-progession is not sent 
+2026-06-16 12:48:34,939 INFO  console: Upload filedebug size: 96
+2026-06-16 12:48:34,939 INFO  highlight: debug is not sent 
+2026-06-16 12:48:34,940 INFO  console: Upload fileCobol-20260616_1247.ThirdParties.csv size: 152
+2026-06-16 12:48:35,671 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:35 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:35 GMT
+2026-06-16 12:48:35,672 INFO  console: Uploading file 'Cobol-20260616_1247.ThirdParties.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:40,673 INFO  console: Upload fileCobol-20260616_1247.csv size: 11014
+2026-06-16 12:48:41,031 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:41 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:41 GMT
+2026-06-16 12:48:41,032 INFO  console: Uploading file 'Cobol-20260616_1247.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:46,034 INFO  console: Upload fileCobol-20260616_1247.CloudReady.csv size: 3426
+2026-06-16 12:48:46,370 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:46 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:46 GMT
+2026-06-16 12:48:46,370 INFO  console: Uploading file 'Cobol-20260616_1247.CloudReady.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:51,373 INFO  console: Upload fileCobol-20260616_1247.GreenIT.csv size: 1514
+2026-06-16 12:48:52,103 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:52 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:52 GMT
+2026-06-16 12:48:52,103 INFO  console: Uploading file 'Cobol-20260616_1247.GreenIT.csv' to application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:57,812 WARN  ResponseProcessCookies: Invalid cookie header: "set-cookie: SESSION=; Max-Age=0; Expires=Tue, 16 Jun 2026 12:48:57 GMT; Path=/; Secure; HTTPOnly; SameSite=Lax". Invalid 'expires' attribute: Tue, 16 Jun 2026 12:48:57 GMT
+2026-06-16 12:48:57,814 INFO  console: Uploading submission for application result id='2458' with company [name='Imaging',id='2'] and application [name='TELCO-TIER4_CAST Imaging/Console',id=1472]
+2026-06-16 12:48:57,814 INFO  highlight: Upload end
+2026-06-16 12:48:57,815 INFO  console: Upload stage completed.
+2026-06-16 12:48:57,815 INFO  console: Highlight automation completed successfully!

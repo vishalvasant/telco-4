@@ -1,0 +1,7 @@
+.env
+.active-project
+data/tk5/dasd/**
+data/tk5/log/**
+data/tk5/printers/**
+data/tk5/punchcards/**
+!data/tk5/punchcards/.gitkeep

@@ -1,0 +1,355 @@
+{
+    "rexx": [
+        {
+            "id": "rexx",
+            "extensionuid": "com.castsoftware.labs.rexx",
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "cobol": [
+        {
+            "id": "cobol",
+            "extensionuid": "com.castsoftware.aip",
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        },
+        {
+            "id": "cobol",
+            "extensionuid": "com.castsoftware.mainframe",
+            "minversion": "1.0.0",
+            "aip": "8.4.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "2.2.9-funcrel",
+            "available": true,
+            "supported": true
+        }
+    ],
+    "sql": [
+        {
+            "id": "sql",
+            "extensionuid": "com.castsoftware.sqlanalyzer",
+            "minversion": "1.0.0",
+            "aip": "8.0.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "3.8.0-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "sql",
+            "extensionuid": "com.castsoftware.aip",
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "ibm z/os jcl": [
+        {
+            "id": "ibm z/os jcl",
+            "extensionuid": "com.castsoftware.mainframe",
+            "minversion": "1.0.0",
+            "aip": "8.4.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "2.2.9-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "ibm z/os jcl",
+            "extensionuid": "com.castsoftware.aip",
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "ibm pl/1": [
+        {
+            "id": "ibm pl/1",
+            "extensionuid": "com.castsoftware.pl1",
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "jee": [
+        {
+            "id": "jee",
+            "extensionuid": "com.castsoftware.jee",
+            "minversion": "1.0.0",
+            "aip": "8.4.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "2.0.17-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "jee",
+            "extensionuid": "com.castsoftware.dmtjeefilediscoverer",
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "markdown": [
+        {
+            "id": "markdown",
+            "extensionuid": null,
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "ibm cics (bms)": [
+        {
+            "id": "ibm cics (bms)",
+            "extensionuid": "com.castsoftware.aip",
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        },
+        {
+            "id": "ibm cics (bms)",
+            "extensionuid": "com.castsoftware.mainframe",
+            "minversion": "1.0.0",
+            "aip": "8.4.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "2.2.9-funcrel",
+            "available": true,
+            "supported": true
+        }
+    ],
+    "cobol copybook": [
+        {
+            "id": "cobol copybook",
+            "extensionuid": "com.castsoftware.mainframe",
+            "minversion": "1.0.0",
+            "aip": "8.4.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "2.2.9-funcrel",
+            "available": true,
+            "supported": true
+        }
+    ],
+    "assembler mainframe": [
+        {
+            "id": "assembler mainframe",
+            "extensionuid": "com.castsoftware.uc.asmzos",
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "cobol missing table": [
+        {
+            "id": "cobol missing table",
+            "extensionuid": "com.castsoftware.mainframe.missingtable",
+            "minversion": "1.0.0",
+            "aip": "8.3.12",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "1.0.4-funcrel",
+            "available": true,
+            "supported": true
+        }
+    ],
+    "ddl": [
+        {
+            "id": "ddl",
+            "extensionuid": null,
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "embedded sql(cobol)": [
+        {
+            "id": "embedded sql(cobol)",
+            "extensionuid": null,
+            "minversion": null,
+            "aip": null,
+            "type": [],
+            "technology": [],
+            "recommendedversion": null,
+            "available": false,
+            "supported": false,
+            "errormessage": "Technology not supported"
+        }
+    ],
+    "jcl missing table": [
+        {
+            "id": "jcl missing table",
+            "extensionuid": "com.castsoftware.mainframe.missingtable",
+            "minversion": "1.0.0",
+            "aip": "8.3.12",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "1.0.4-funcrel",
+            "available": true,
+            "supported": true
+        }
+    ],
+    "security": [
+        {
+            "id": "security",
+            "extensionuid": "com.castsoftware.qualitystandards",
+            "minversion": "20240304.0.0-funcrel",
+            "aip": "8.3.3",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "20260615.0.0-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "security",
+            "extensionuid": "com.castsoftware.securityanalyzer",
+            "minversion": "1.0.12-funcrel",
+            "aip": "8.3.44",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "1.2.0-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "security",
+            "extensionuid": "com.castsoftware.jeerules",
+            "minversion": "1.5.0-funcrel",
+            "aip": "8.0.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "2.1.6-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "security",
+            "extensionuid": "com.castsoftware.automaticlinksvalidator",
+            "minversion": "1.0.12-funcrel",
+            "aip": "8.0.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "1.0.19-funcrel",
+            "available": true,
+            "supported": true
+        }
+    ],
+    "software_composition": [
+        {
+            "id": "software_composition",
+            "extensionuid": "com.castsoftware.highlight2mri",
+            "minversion": "1.0.10-funcrel",
+            "aip": "8.3.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "1.1.3-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "software_composition",
+            "extensionuid": "com.castsoftware.automaticlinksvalidator",
+            "minversion": "1.0.12-funcrel",
+            "aip": "8.0.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "1.0.19-funcrel",
+            "available": true,
+            "supported": true
+        }
+    ],
+    "data_safety": [
+        {
+            "id": "data_safety",
+            "extensionuid": "com.castsoftware.datacolumnaccess",
+            "minversion": "2.2.2-funcrel",
+            "aip": "8.0.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "2.2.4-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "data_safety",
+            "extensionuid": "com.castsoftware.mainframe.sensitivedata",
+            "minversion": "1.0.0-funcrel",
+            "aip": "8.0.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "1.0.0-funcrel",
+            "available": true,
+            "supported": true
+        },
+        {
+            "id": "data_safety",
+            "extensionuid": "com.castsoftware.automaticlinksvalidator",
+            "minversion": "1.0.12-funcrel",
+            "aip": "8.0.0",
+            "type": [],
+            "technology": [],
+            "recommendedversion": "1.0.19-funcrel",
+            "available": true,
+            "supported": true
+        }
+    ]
+}

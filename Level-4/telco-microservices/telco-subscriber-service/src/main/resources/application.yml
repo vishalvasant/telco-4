@@ -1,0 +1,18 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: telco-subscriber-service
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:telco}
+    username: ${DB_USER:telco}
+    password: ${DB_PASSWORD:telco}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

@@ -1,0 +1,105 @@
+         TITLE 'TELBMS03 - PAYMENT CONFIRMATION MAPSET'
+***********************************************************************
+* MAPSET:  TELBMS03                                                   *
+* MAP:     TELCNF                                                     *
+* PURPOSE: PAYMENT CONFIRMATION SCREEN - SCREEN 3 OF 3               *
+* USED BY: TELCICS3                                                   *
+***********************************************************************
+TELBMS03 DFHMSD TYPE=&SYSPARM,                                         X
+               LANG=COBOL,                                             X
+               MODE=INOUT,                                             X
+               TERM=3270-2,                                            X
+               CTRL=FREEKB,                                            X
+               STORAGE=AUTO,                                           X
+               TIOAPFX=YES
+*
+TELCNF   DFHMDI SIZE=(24,80),                                          X
+               LINE=1,                                                 X
+               COLUMN=1
+*
+         DFHMDF POS=(1,1),                                             X
+               LENGTH=79,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='TELCO BILLING SYSTEM       PAYMENT CONFIRMATION'
+*
+         DFHMDF POS=(3,25),                                            X
+               LENGTH=30,                                              X
+               ATTRB=(BRT,PROT),                                       X
+               INITIAL='*** PAYMENT ACCEPTED ***      '
+*
+         DFHMDF POS=(5,1),                                             X
+               LENGTH=15,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='MOBILE NUMBER: '
+*
+MSISDN   DFHMDF POS=(5,17),                                            X
+               LENGTH=15,                                              X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(6,1),                                             X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='SUBSCRIBER: '
+*
+NAME     DFHMDF POS=(6,14),                                            X
+               LENGTH=45,                                              X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(8,1),                                             X
+               LENGTH=8,                                               X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='BILL ID:'
+*
+BILLID   DFHMDF POS=(8,10),                                            X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,PROT)
+*
+         DFHMDF POS=(9,1),                                             X
+               LENGTH=12,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='AMOUNT PAID:'
+*
+AMTPAID  DFHMDF POS=(9,14),                                            X
+               LENGTH=14,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               PICOUT='ZZZ,ZZZ.99-'
+*
+         DFHMDF POS=(10,1),                                            X
+               LENGTH=13,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='REMAINING BAL'
+*
+REMAING  DFHMDF POS=(10,15),                                           X
+               LENGTH=14,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               PICOUT='ZZZ,ZZZ.99-'
+*
+         DFHMDF POS=(12,1),                                            X
+               LENGTH=14,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='AUTH CODE:    '
+*
+AUTHCODE DFHMDF POS=(12,16),                                           X
+               LENGTH=8,                                               X
+               ATTRB=(BRT,PROT)
+*
+         DFHMDF POS=(13,1),                                            X
+               LENGTH=11,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='PROCESSED: '
+*
+PROCTIME DFHMDF POS=(13,13),                                           X
+               LENGTH=20,                                              X
+               ATTRB=(NORM,PROT)
+*
+MSG      DFHMDF POS=(22,1),                                            X
+               LENGTH=60,                                              X
+               ATTRB=(BRT,PROT)
+*
+         DFHMDF POS=(24,1),                                            X
+               LENGTH=79,                                              X
+               ATTRB=(NORM,PROT),                                      X
+               INITIAL='PF3=MAIN MENU  PF12=NEW INQUIRY'
+*
+         DFHMSD TYPE=FINAL
+         END

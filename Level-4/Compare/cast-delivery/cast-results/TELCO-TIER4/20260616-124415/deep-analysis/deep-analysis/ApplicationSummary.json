@@ -1,0 +1,3507 @@
+{
+    "Application Name": "TELCO-TIER4",
+    "Application Root Path": "/home/carl/extras/source",
+    "Analysis date": "Tue Jun 16 12:47:00 2026",
+    "Total number of rules": 37,
+    "Count of affected Files": 49,
+    "Count of affected Rules": 34,
+    "Total count of Files": 53,
+    "Total number of issues": 509,
+    "Critical Violation": {
+        "Number of violation": 63,
+        "Details": [
+            {
+                "Violation Id": 5062,
+                "Violation Name": "Avoid using ALTER",
+                "Number of violation": 1
+            },
+            {
+                "Violation Id": 7366,
+                "Violation Name": "File descriptor block must be defined with 0 record",
+                "Number of violation": 16
+            },
+            {
+                "Violation Id": 7548,
+                "Violation Name": "Never use incompatible statements with the CICS environment",
+                "Number of violation": 7
+            },
+            {
+                "Violation Id": 7688,
+                "Violation Name": "Never truncate data in MOVE statements",
+                "Number of violation": 11
+            },
+            {
+                "Violation Id": 8470,
+                "Violation Name": "Avoid using STRING without overflow check",
+                "Number of violation": 3
+            },
+            {
+                "Violation Id": 8478,
+                "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                "Number of violation": 25
+            }
+        ]
+    },
+    "Top Priority Violation": {
+        "Number of violation": 63,
+        "Details": [
+            {
+                "Violation Id": 5062,
+                "Violation Name": "Avoid using ALTER",
+                "Number of violation": 1
+            },
+            {
+                "Violation Id": 7366,
+                "Violation Name": "File descriptor block must be defined with 0 record",
+                "Number of violation": 16
+            },
+            {
+                "Violation Id": 7548,
+                "Violation Name": "Never use incompatible statements with the CICS environment",
+                "Number of violation": 7
+            },
+            {
+                "Violation Id": 7688,
+                "Violation Name": "Never truncate data in MOVE statements",
+                "Number of violation": 11
+            },
+            {
+                "Violation Id": 8470,
+                "Violation Name": "Avoid using STRING without overflow check",
+                "Number of violation": 3
+            },
+            {
+                "Violation Id": 8478,
+                "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                "Number of violation": 25
+            }
+        ]
+    },
+    "Classify by tag": [
+        {
+            "Tag Name": "A10-2025",
+            "Number of violation": 52,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-CORE-RULE",
+            "Number of violation": 508,
+            "Details": [
+                {
+                    "Violation Id": 5062,
+                    "Violation Name": "Avoid using ALTER",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 5068,
+                    "Violation Name": "Avoid STOP RUN (use GOBACK instead)",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 5080,
+                    "Violation Name": "Avoid Procedure Paragraphs that contains no statements",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5110,
+                    "Violation Name": "Avoid Programs with a very low comment/code ratio",
+                    "Number of violation": 12
+                },
+                {
+                    "Violation Id": 5114,
+                    "Violation Name": "Avoid undocumented Programs",
+                    "Number of violation": 9
+                },
+                {
+                    "Violation Id": 5116,
+                    "Violation Name": "Avoid undocumented Paragraphs",
+                    "Number of violation": 90
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7304,
+                    "Violation Name": "IF statements must be closed by END-IF",
+                    "Number of violation": 13
+                },
+                {
+                    "Violation Id": 7366,
+                    "Violation Name": "File descriptor block must be defined with 0 record",
+                    "Number of violation": 16
+                },
+                {
+                    "Violation Id": 7368,
+                    "Violation Name": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+                    "Number of violation": 88
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7558,
+                    "Violation Name": "Avoid accessing data by using the position and length",
+                    "Number of violation": 29
+                },
+                {
+                    "Violation Id": 7644,
+                    "Violation Name": "Avoid executing multiple OPEN statements",
+                    "Number of violation": 27
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7696,
+                    "Violation Name": "A copybook should not includes other copybooks",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7754,
+                    "Violation Name": "Avoid using COMPUTE statement for elementary arithmetic operation",
+                    "Number of violation": 13
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7772,
+                    "Violation Name": "Avoid Artifacts with High Essential Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8140,
+                    "Violation Name": "Subscripts and iterators must be defined with BINARY usage",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 8142,
+                    "Violation Name": "Prefer using indexes instead of subscripts",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8144,
+                    "Violation Name": "Avoid using INITIALIZE statement on data structures",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 8146,
+                    "Violation Name": "Avoid calling programs statically",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                },
+                {
+                    "Violation Id": 1101090,
+                    "Violation Name": "Avoid Tables without a clustered Index (SQL)",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-CR-EFFICIENCY",
+            "Number of violation": 43,
+            "Details": [
+                {
+                    "Violation Id": 7366,
+                    "Violation Name": "File descriptor block must be defined with 0 record",
+                    "Number of violation": 16
+                },
+                {
+                    "Violation Id": 7644,
+                    "Violation Name": "Avoid executing multiple OPEN statements",
+                    "Number of violation": 27
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-CWE-120",
+            "Number of violation": 25,
+            "Details": [
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-CloudReady",
+            "Number of violation": 43,
+            "Details": [
+                {
+                    "Violation Id": 7366,
+                    "Violation Name": "File descriptor block must be defined with 0 record",
+                    "Number of violation": 16
+                },
+                {
+                    "Violation Id": 7644,
+                    "Violation Name": "Avoid executing multiple OPEN statements",
+                    "Number of violation": 27
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-Features",
+            "Number of violation": 508,
+            "Details": [
+                {
+                    "Violation Id": 5062,
+                    "Violation Name": "Avoid using ALTER",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 5068,
+                    "Violation Name": "Avoid STOP RUN (use GOBACK instead)",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 5080,
+                    "Violation Name": "Avoid Procedure Paragraphs that contains no statements",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5110,
+                    "Violation Name": "Avoid Programs with a very low comment/code ratio",
+                    "Number of violation": 12
+                },
+                {
+                    "Violation Id": 5114,
+                    "Violation Name": "Avoid undocumented Programs",
+                    "Number of violation": 9
+                },
+                {
+                    "Violation Id": 5116,
+                    "Violation Name": "Avoid undocumented Paragraphs",
+                    "Number of violation": 90
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7304,
+                    "Violation Name": "IF statements must be closed by END-IF",
+                    "Number of violation": 13
+                },
+                {
+                    "Violation Id": 7366,
+                    "Violation Name": "File descriptor block must be defined with 0 record",
+                    "Number of violation": 16
+                },
+                {
+                    "Violation Id": 7368,
+                    "Violation Name": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+                    "Number of violation": 88
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7558,
+                    "Violation Name": "Avoid accessing data by using the position and length",
+                    "Number of violation": 29
+                },
+                {
+                    "Violation Id": 7644,
+                    "Violation Name": "Avoid executing multiple OPEN statements",
+                    "Number of violation": 27
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7696,
+                    "Violation Name": "A copybook should not includes other copybooks",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7754,
+                    "Violation Name": "Avoid using COMPUTE statement for elementary arithmetic operation",
+                    "Number of violation": 13
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7772,
+                    "Violation Name": "Avoid Artifacts with High Essential Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8140,
+                    "Violation Name": "Subscripts and iterators must be defined with BINARY usage",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 8142,
+                    "Violation Name": "Prefer using indexes instead of subscripts",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8144,
+                    "Violation Name": "Avoid using INITIALIZE statement on data structures",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 8146,
+                    "Violation Name": "Avoid calling programs statically",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                },
+                {
+                    "Violation Id": 1101090,
+                    "Violation Name": "Avoid Tables without a clustered Index (SQL)",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-HA-FAILURES",
+            "Number of violation": 52,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-HA-INTERNAL",
+            "Number of violation": 59,
+            "Details": [
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-HA-WORKLOAD",
+            "Number of violation": 43,
+            "Details": [
+                {
+                    "Violation Id": 7366,
+                    "Violation Name": "File descriptor block must be defined with 0 record",
+                    "Number of violation": 16
+                },
+                {
+                    "Violation Id": 7644,
+                    "Violation Name": "Avoid executing multiple OPEN statements",
+                    "Number of violation": 27
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-High-Availability",
+            "Number of violation": 154,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7366,
+                    "Violation Name": "File descriptor block must be defined with 0 record",
+                    "Number of violation": 16
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7644,
+                    "Violation Name": "Avoid executing multiple OPEN statements",
+                    "Number of violation": 27
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-M2C-Syntax",
+            "Number of violation": 6,
+            "Details": [
+                {
+                    "Violation Id": 5062,
+                    "Violation Name": "Avoid using ALTER",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-MIPS-ALGORITHMIC-COST",
+            "Number of violation": 90,
+            "Details": [
+                {
+                    "Violation Id": 7368,
+                    "Violation Name": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+                    "Number of violation": 88
+                },
+                {
+                    "Violation Id": 8146,
+                    "Violation Name": "Avoid calling programs statically",
+                    "Number of violation": 2
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-MIPS-DATA-ACCESS",
+            "Number of violation": 51,
+            "Details": [
+                {
+                    "Violation Id": 7366,
+                    "Violation Name": "File descriptor block must be defined with 0 record",
+                    "Number of violation": 16
+                },
+                {
+                    "Violation Id": 7644,
+                    "Violation Name": "Avoid executing multiple OPEN statements",
+                    "Number of violation": 27
+                },
+                {
+                    "Violation Id": 8140,
+                    "Violation Name": "Subscripts and iterators must be defined with BINARY usage",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 8142,
+                    "Violation Name": "Prefer using indexes instead of subscripts",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 1101090,
+                    "Violation Name": "Avoid Tables without a clustered Index (SQL)",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-MIPS-Reduction",
+            "Number of violation": 215,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7366,
+                    "Violation Name": "File descriptor block must be defined with 0 record",
+                    "Number of violation": 16
+                },
+                {
+                    "Violation Id": 7368,
+                    "Violation Name": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+                    "Number of violation": 88
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7644,
+                    "Violation Name": "Avoid executing multiple OPEN statements",
+                    "Number of violation": 27
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8140,
+                    "Violation Name": "Subscripts and iterators must be defined with BINARY usage",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 8142,
+                    "Violation Name": "Prefer using indexes instead of subscripts",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8146,
+                    "Violation Name": "Avoid calling programs statically",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 1101090,
+                    "Violation Name": "Avoid Tables without a clustered Index (SQL)",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-MIPS-TRANSACTIONS-FAILURE",
+            "Number of violation": 74,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-Move-To-Cloud",
+            "Number of violation": 6,
+            "Details": [
+                {
+                    "Violation Id": 5062,
+                    "Violation Name": "Avoid using ALTER",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-STRUCTURAL-FLAW",
+            "Number of violation": 25,
+            "Details": [
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "AIP-STRUCTURAL-SECURITY",
+            "Number of violation": 25,
+            "Details": [
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCMM-MNT-1",
+            "Number of violation": 8,
+            "Details": [
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCMM-MNT-11",
+            "Number of violation": 1,
+            "Details": [
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCMM-MNT-20",
+            "Number of violation": 2,
+            "Details": [
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCMM-MNT-4",
+            "Number of violation": 1,
+            "Details": [
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCMM-MNT-6",
+            "Number of violation": 39,
+            "Details": [
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCRM-CWE-120",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCRM-CWE-456",
+            "Number of violation": 37,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCRM-CWE-704",
+            "Number of violation": 11,
+            "Details": [
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCSM-CWE-120",
+            "Number of violation": 25,
+            "Details": [
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "ASCSM-CWE-456",
+            "Number of violation": 37,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "CISQ",
+            "Number of violation": 127,
+            "Details": [
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CISQ-Maintainability",
+            "Number of violation": 51,
+            "Details": [
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "CISQ-Reliability",
+            "Number of violation": 76,
+            "Details": [
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CISQ-Security",
+            "Number of violation": 62,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE",
+            "Number of violation": 278,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5114,
+                    "Violation Name": "Avoid undocumented Programs",
+                    "Number of violation": 9
+                },
+                {
+                    "Violation Id": 5116,
+                    "Violation Name": "Avoid undocumented Paragraphs",
+                    "Number of violation": 90
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1023",
+            "Number of violation": 4,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1048",
+            "Number of violation": 1,
+            "Details": [
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1053",
+            "Number of violation": 99,
+            "Details": [
+                {
+                    "Violation Id": 5114,
+                    "Violation Name": "Avoid undocumented Programs",
+                    "Number of violation": 9
+                },
+                {
+                    "Violation Id": 5116,
+                    "Violation Name": "Avoid undocumented Paragraphs",
+                    "Number of violation": 90
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1059",
+            "Number of violation": 99,
+            "Details": [
+                {
+                    "Violation Id": 5114,
+                    "Violation Name": "Avoid undocumented Programs",
+                    "Number of violation": 9
+                },
+                {
+                    "Violation Id": 5116,
+                    "Violation Name": "Avoid undocumented Paragraphs",
+                    "Number of violation": 90
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1075",
+            "Number of violation": 8,
+            "Details": [
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1076",
+            "Number of violation": 39,
+            "Details": [
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1078",
+            "Number of violation": 39,
+            "Details": [
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1085",
+            "Number of violation": 39,
+            "Details": [
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1120",
+            "Number of violation": 9,
+            "Details": [
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1121",
+            "Number of violation": 1,
+            "Details": [
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-1164",
+            "Number of violation": 2,
+            "Details": [
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-118",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-119",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-120",
+            "Number of violation": 25,
+            "Details": [
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-2011-Top25",
+            "Number of violation": 25,
+            "Details": [
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-2019-Top25",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-2020-Top25",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-2021-Top25",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-2022-Top25",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-2023-Top25",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-2024-Top25",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-2025-Top25",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-3.1",
+            "Number of violation": 278,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5114,
+                    "Violation Name": "Avoid undocumented Programs",
+                    "Number of violation": 9
+                },
+                {
+                    "Violation Id": 5116,
+                    "Violation Name": "Avoid undocumented Paragraphs",
+                    "Number of violation": 90
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-391",
+            "Number of violation": 48,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-456",
+            "Number of violation": 37,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-457",
+            "Number of violation": 37,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-478",
+            "Number of violation": 4,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-561",
+            "Number of violation": 2,
+            "Details": [
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-664",
+            "Number of violation": 76,
+            "Details": [
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-665",
+            "Number of violation": 37,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-697",
+            "Number of violation": 4,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-703",
+            "Number of violation": 48,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-704",
+            "Number of violation": 11,
+            "Details": [
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-710",
+            "Number of violation": 150,
+            "Details": [
+                {
+                    "Violation Id": 5114,
+                    "Violation Name": "Avoid undocumented Programs",
+                    "Number of violation": 9
+                },
+                {
+                    "Violation Id": 5116,
+                    "Violation Name": "Avoid undocumented Paragraphs",
+                    "Number of violation": 90
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-754",
+            "Number of violation": 48,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-787",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-908",
+            "Number of violation": 37,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-909",
+            "Number of violation": 37,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "CWE-LATEST-VERSION",
+            "Number of violation": 278,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5114,
+                    "Violation Name": "Avoid undocumented Programs",
+                    "Number of violation": 9
+                },
+                {
+                    "Violation Id": 5116,
+                    "Violation Name": "Avoid undocumented Paragraphs",
+                    "Number of violation": 90
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "ISO-5055",
+            "Number of violation": 179,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "ISO-5055-Maintainability",
+            "Number of violation": 55,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "ISO-5055-Reliability",
+            "Number of violation": 124,
+            "Details": [
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "ISO-5055-Security",
+            "Number of violation": 65,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "M7-2016",
+            "Number of violation": 39,
+            "Details": [
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7772,
+                    "Violation Name": "Avoid Artifacts with High Essential Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "NIST-SI-11",
+            "Number of violation": 52,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "NIST-SI-16",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "NIST-SP-800-53",
+            "Number of violation": 80,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "NIST-SP-800-53-SI",
+            "Number of violation": 80,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "NIST-SP-800-53R4",
+            "Number of violation": 80,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "NIST-SP-800-53R4-SI",
+            "Number of violation": 80,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "OMG-ASCQM",
+            "Number of violation": 178,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "OMG-ASCQM-Maintainability",
+            "Number of violation": 54,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 5144,
+                    "Violation Name": "Avoid using GOTO statement",
+                    "Number of violation": 5
+                },
+                {
+                    "Violation Id": 7126,
+                    "Violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+                    "Number of violation": 39
+                },
+                {
+                    "Violation Id": 7274,
+                    "Violation Name": "Avoid GOTO jumps out of PERFORM range",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 7290,
+                    "Violation Name": "Avoid unreferenced Sections and Paragraphs",
+                    "Number of violation": 2
+                },
+                {
+                    "Violation Id": 7778,
+                    "Violation Name": "Avoid Artifacts with High Fan-Out",
+                    "Number of violation": 1
+                }
+            ]
+        },
+        {
+            "Tag Name": "OMG-ASCQM-Reliability",
+            "Number of violation": 124,
+            "Details": [
+                {
+                    "Violation Id": 7688,
+                    "Violation Name": "Never truncate data in MOVE statements",
+                    "Number of violation": 11
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "OMG-ASCQM-Security",
+            "Number of violation": 65,
+            "Details": [
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "OWASP",
+            "Number of violation": 91,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7772,
+                    "Violation Name": "Avoid Artifacts with High Essential Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "OWASP-2025",
+            "Number of violation": 52,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "OWASP-Mobile-2016",
+            "Number of violation": 39,
+            "Details": [
+                {
+                    "Violation Id": 7766,
+                    "Violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 7772,
+                    "Violation Name": "Avoid Artifacts with High Essential Complexity",
+                    "Number of violation": 1
+                },
+                {
+                    "Violation Id": 8034,
+                    "Violation Name": "Working-Storage variables must be initialized before being read",
+                    "Number of violation": 37
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-DSS-Req-6",
+            "Number of violation": 87,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-DSS-V3.1",
+            "Number of violation": 87,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-DSS-V3.1-Req-6",
+            "Number of violation": 87,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-DSS-V3.2.1",
+            "Number of violation": 87,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-DSS-V4",
+            "Number of violation": 87,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-DSS4-Requirement-6",
+            "Number of violation": 87,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-DSS4-Requirement-6.2.4",
+            "Number of violation": 87,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-Requirement-6.5.2",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-Requirement-6.5.5",
+            "Number of violation": 52,
+            "Details": [
+                {
+                    "Violation Id": 5092,
+                    "Violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+                    "Number of violation": 4
+                },
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "PCI-Requirement-6.5.6",
+            "Number of violation": 7,
+            "Details": [
+                {
+                    "Violation Id": 7548,
+                    "Violation Name": "Never use incompatible statements with the CICS environment",
+                    "Number of violation": 7
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V-222612",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V-222656",
+            "Number of violation": 48,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V-70277",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V-70391",
+            "Number of violation": 48,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V4R8",
+            "Number of violation": 76,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V4R8-CAT1",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V4R8-CAT2",
+            "Number of violation": 48,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V5",
+            "Number of violation": 76,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V5-CAT1",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V5-CAT2",
+            "Number of violation": 48,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V6",
+            "Number of violation": 76,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                },
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V6-CAT1",
+            "Number of violation": 28,
+            "Details": [
+                {
+                    "Violation Id": 8470,
+                    "Violation Name": "Avoid using STRING without overflow check",
+                    "Number of violation": 3
+                },
+                {
+                    "Violation Id": 8478,
+                    "Violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+                    "Number of violation": 25
+                }
+            ]
+        },
+        {
+            "Tag Name": "STIG-V6-CAT2",
+            "Number of violation": 48,
+            "Details": [
+                {
+                    "Violation Id": 7756,
+                    "Violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+                    "Number of violation": 15
+                },
+                {
+                    "Violation Id": 8162,
+                    "Violation Name": "CICS return code should be checked",
+                    "Number of violation": 33
+                }
+            ]
+        }
+    ],
+    "Technology Loc": [],
+    "Inventories": [
+        {
+            "Name": "Inventory Methods",
+            "Number": 0
+        },
+        {
+            "Name": "Inventory Functions",
+            "Number": 0
+        },
+        {
+            "Name": "Inventory Triggers",
+            "Number": 0
+        },
+        {
+            "Name": "Inventory Events",
+            "Number": 0
+        },
+        {
+            "Name": "Inventory Macros",
+            "Number": 0
+        },
+        {
+            "Name": "Inventory Functions and Procedures",
+            "Number": 0
+        },
+        {
+            "Name": "Inventory Modules",
+            "Number": 0
+        },
+        {
+            "Name": "Inventory Files",
+            "Number": 65
+        },
+        {
+            "Name": "Inventory Programs",
+            "Number": 31
+        },
+        {
+            "Name": "Inventory Includes",
+            "Number": 0
+        },
+        {
+            "Name": "Inventory Packages",
+            "Number": 0
+        }
+    ],
+    "Number of issues/violations": [
+        {
+            "violation Name": "Avoid using ALTER",
+            "Number of issues": 1
+        },
+        {
+            "violation Name": "Avoid STOP RUN (use GOBACK instead)",
+            "Number of issues": 3
+        },
+        {
+            "violation Name": "Avoid Procedure Paragraphs that contains no statements",
+            "Number of issues": 1
+        },
+        {
+            "violation Name": "Include a WHEN OTHER clause when using EVALUATE",
+            "Number of issues": 4
+        },
+        {
+            "violation Name": "Avoid Programs with a very low comment/code ratio",
+            "Number of issues": 12
+        },
+        {
+            "violation Name": "Avoid undocumented Programs",
+            "Number of issues": 9
+        },
+        {
+            "violation Name": "Avoid undocumented Paragraphs",
+            "Number of issues": 90
+        },
+        {
+            "violation Name": "Avoid using GOTO statement",
+            "Number of issues": 5
+        },
+        {
+            "violation Name": "Avoid Artifact with high Commented-out Code Lines/Code Lines ratio",
+            "Number of issues": 39
+        },
+        {
+            "violation Name": "Avoid GOTO jumps out of PERFORM range",
+            "Number of issues": 3
+        },
+        {
+            "violation Name": "Avoid unreferenced Sections and Paragraphs",
+            "Number of issues": 2
+        },
+        {
+            "violation Name": "IF statements must be closed by END-IF",
+            "Number of issues": 13
+        },
+        {
+            "violation Name": "File descriptor block must be defined with 0 record",
+            "Number of issues": 16
+        },
+        {
+            "violation Name": "When using binary data items (COMP), then use the SYNCHRONIZED clause",
+            "Number of issues": 88
+        },
+        {
+            "violation Name": "Never use incompatible statements with the CICS environment",
+            "Number of issues": 7
+        },
+        {
+            "violation Name": "Avoid accessing data by using the position and length",
+            "Number of issues": 29
+        },
+        {
+            "violation Name": "Avoid executing multiple OPEN statements",
+            "Number of issues": 27
+        },
+        {
+            "violation Name": "Never truncate data in MOVE statements",
+            "Number of issues": 11
+        },
+        {
+            "violation Name": "A copybook should not includes other copybooks",
+            "Number of issues": 2
+        },
+        {
+            "violation Name": "Avoid using COMPUTE statement for elementary arithmetic operation",
+            "Number of issues": 13
+        },
+        {
+            "violation Name": "Avoid using READ statement without AT END clause or INVALID KEY clause",
+            "Number of issues": 15
+        },
+        {
+            "violation Name": "Avoid Artifacts with High Cyclomatic Complexity",
+            "Number of issues": 1
+        },
+        {
+            "violation Name": "Avoid Artifacts with High Essential Complexity",
+            "Number of issues": 1
+        },
+        {
+            "violation Name": "Avoid Artifacts with High Fan-Out",
+            "Number of issues": 1
+        },
+        {
+            "violation Name": "Working-Storage variables must be initialized before being read",
+            "Number of issues": 37
+        },
+        {
+            "violation Name": "Subscripts and iterators must be defined with BINARY usage",
+            "Number of issues": 4
+        },
+        {
+            "violation Name": "Prefer using indexes instead of subscripts",
+            "Number of issues": 3
+        },
+        {
+            "violation Name": "Avoid using INITIALIZE statement on data structures",
+            "Number of issues": 7
+        },
+        {
+            "violation Name": "Avoid calling programs statically",
+            "Number of issues": 2
+        },
+        {
+            "violation Name": "CICS return code should be checked",
+            "Number of issues": 33
+        },
+        {
+            "violation Name": "Avoid using STRING without overflow check",
+            "Number of issues": 3
+        },
+        {
+            "violation Name": "Avoid using \"ORDER BY\" in SELECT Statement",
+            "Number of issues": 1
+        },
+        {
+            "violation Name": "Avoid Buffer Overruns when using ADD, SUBTRACT, MULTIPLY, DIVIDE & COMPUTE statement inside a loop",
+            "Number of issues": 25
+        },
+        {
+            "violation Name": "Avoid Tables without a clustered Index (SQL)",
+            "Number of issues": 1
+        }
+    ],
+    "StatByObjectType": [
+        {
+            "TypeId": 543,
+            "TypeName": "COBOL_PROJECT",
+            "Number": 1
+        },
+        {
+            "TypeId": 544,
+            "TypeName": "CAST_COBOL_Copybook",
+            "Number": 10
+        },
+        {
+            "TypeId": 545,
+            "TypeName": "CAST_COBOL_SavedProgram",
+            "Number": 19
+        },
+        {
+            "TypeId": 548,
+            "TypeName": "CAST_COBOL_SavedSection",
+            "Number": 1
+        },
+        {
+            "TypeId": 549,
+            "TypeName": "CAST_COBOL_Directory",
+            "Number": 7
+        },
+        {
+            "TypeId": 550,
+            "TypeName": "COBOL_ROOTDIRECTORY",
+            "Number": 2
+        },
+        {
+            "TypeId": 570,
+            "TypeName": "CAST_JCL_Project",
+            "Number": 1
+        },
+        {
+            "TypeId": 571,
+            "TypeName": "CAST_JCL_CatalogedJob",
+            "Number": 19
+        },
+        {
+            "TypeId": 572,
+            "TypeName": "CAST_JCL_CatalogedProcedure",
+            "Number": 2
+        },
+        {
+            "TypeId": 575,
+            "TypeName": "CAST_JCL_Step",
+            "Number": 39
+        },
+        {
+            "TypeId": 576,
+            "TypeName": "CAST_JCL_Directory",
+            "Number": 6
+        },
+        {
+            "TypeId": 577,
+            "TypeName": "CAST_JCL_RootDirectory",
+            "Number": 4
+        },
+        {
+            "TypeId": 606,
+            "TypeName": "CAST_COBOL_SavedParagraph",
+            "Number": 110
+        },
+        {
+            "TypeId": 617,
+            "TypeName": "CAST_JCL_Index",
+            "Number": 41
+        },
+        {
+            "TypeId": 619,
+            "TypeName": "CAST_COBOL_SavedFileDescription",
+            "Number": 29
+        },
+        {
+            "TypeId": 114004,
+            "TypeName": "CICS_PROJECT",
+            "Number": 1
+        },
+        {
+            "TypeId": 114005,
+            "TypeName": "CICS_FOLDER",
+            "Number": 1
+        },
+        {
+            "TypeId": 114006,
+            "TypeName": "CICS_BMS",
+            "Number": 4
+        },
+        {
+            "TypeId": 114014,
+            "TypeName": "CICS_MAPSET",
+            "Number": 4
+        },
+        {
+            "TypeId": 114015,
+            "TypeName": "CICS_MAP",
+            "Number": 4
+        },
+        {
+            "TypeId": 114018,
+            "TypeName": "CAST_CICS_TransactionPrototype",
+            "Number": 3
+        },
+        {
+            "TypeId": 139088,
+            "TypeName": "CAST_COBOL_ProgramPrototype",
+            "Number": 6
+        },
+        {
+            "TypeId": 139145,
+            "TypeName": "CAST_COBOL_UtilityProgram",
+            "Number": 6
+        },
+        {
+            "TypeId": 140667,
+            "TypeName": "CAST_CICS_TDQueuePrototype",
+            "Number": 1
+        },
+        {
+            "TypeId": 141021,
+            "TypeName": "CAST_CICS_DatasetPrototype",
+            "Number": 3
+        },
+        {
+            "TypeId": 141813,
+            "TypeName": "CAST_PluginProject",
+            "Number": 1
+        },
+        {
+            "TypeId": 142417,
+            "TypeName": "CAST_JCL_SQLQuery",
+            "Number": 3
+        },
+        {
+            "TypeId": 142634,
+            "TypeName": "CAST_JCL_ResolvedDataset",
+            "Number": 35
+        },
+        {
+            "TypeId": 142842,
+            "TypeName": "CAST_Cobol_SQLQuery",
+            "Number": 7
+        },
+        {
+            "TypeId": 143226,
+            "TypeName": "CAST_JCL_CTLCodePrototype",
+            "Number": 2
+        },
+        {
+            "TypeId": 1000001,
+            "TypeName": "universalProject",
+            "Number": 1
+        },
+        {
+            "TypeId": 1000003,
+            "TypeName": "universalDirectory",
+            "Number": 2
+        },
+        {
+            "TypeId": 1000007,
+            "TypeName": "sourceFile",
+            "Number": 1
+        },
+        {
+            "TypeId": 1101005,
+            "TypeName": "SQLScriptProject",
+            "Number": 1
+        },
+        {
+            "TypeId": 1101006,
+            "TypeName": "SQLScriptTable",
+            "Number": 3
+        },
+        {
+            "TypeId": 1101007,
+            "TypeName": "SQLScriptTableColumn",
+            "Number": 51
+        },
+        {
+            "TypeId": 1101008,
+            "TypeName": "SQLScriptIndex",
+            "Number": 4
+        },
+        {
+            "TypeId": 1101011,
+            "TypeName": "SQLScriptSchema",
+            "Number": 1
+        },
+        {
+            "TypeId": 1101016,
+            "TypeName": "SQLScriptForeignKey",
+            "Number": 1
+        },
+        {
+            "TypeId": 1101020,
+            "TypeName": "SQLScriptUniqueConstraint",
+            "Number": 3
+        },
+        {
+            "TypeId": 1101061,
+            "TypeName": "SQLScriptDatabase",
+            "Number": 1
+        }
+    ],
+    "statOnFilesAnalyzed": [
+        {
+            "fileExtension": ".cbl",
+            "language": "Cobol",
+            "extension": "com.castsoftware.mainframe",
+            "analyzedCount": 19,
+            "totalCount": 19,
+            "fileAnalyzed": [
+                "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+                "/home/carl/extras/source/BATCH/TELBIL01.cbl",
+                "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                "/home/carl/extras/source/BATCH/TELDEAD1.cbl",
+                "/home/carl/extras/source/BATCH/TELDEAD2.cbl",
+                "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+                "/home/carl/extras/source/BATCH/TELDISP01.cbl",
+                "/home/carl/extras/source/BATCH/TELDSC01.cbl",
+                "/home/carl/extras/source/BATCH/TELEXT01.cbl",
+                "/home/carl/extras/source/BATCH/TELGDG01.cbl",
+                "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+                "/home/carl/extras/source/BATCH/TELMTH01.cbl",
+                "/home/carl/extras/source/BATCH/TELPAY01.cbl",
+                "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+                "/home/carl/extras/source/BATCH/TELTAX01.cbl",
+                "/home/carl/extras/source/ONLINE/TELCICS1.cbl",
+                "/home/carl/extras/source/ONLINE/TELCICS2.cbl",
+                "/home/carl/extras/source/ONLINE/TELCICS3.cbl",
+                "/home/carl/extras/source/ONLINE/TELCMEN.cbl"
+            ],
+            "fileNotAnalyzed": []
+        },
+        {
+            "fileExtension": ".jcl",
+            "language": "IBM z/OS JCL",
+            "extension": "com.castsoftware.mainframe",
+            "analyzedCount": 20,
+            "totalCount": 20,
+            "fileAnalyzed": [
+                "/home/carl/extras/source/DB2/TELBND01.jcl",
+                "/home/carl/extras/source/JCL/PROCS/TELBILPR.jcl",
+                "/home/carl/extras/source/JCL/PROCS/TELRATPR.jcl",
+                "/home/carl/extras/source/JCL/TELBIL01.jcl",
+                "/home/carl/extras/source/JCL/TELCICS.jcl",
+                "/home/carl/extras/source/JCL/TELDAY01.jcl",
+                "/home/carl/extras/source/JCL/TELDISP01.jcl",
+                "/home/carl/extras/source/JCL/TELGDG01.jcl",
+                "/home/carl/extras/source/JCL/TELHLASM.jcl",
+                "/home/carl/extras/source/JCL/TELMTH01.jcl",
+                "/home/carl/extras/source/JCL/TELPAY01.jcl",
+                "/home/carl/extras/source/JCL/TELRACF.jcl",
+                "/home/carl/extras/source/JCL/TELRAT01.jcl",
+                "/home/carl/extras/source/JCL/TELRST01.jcl",
+                "/home/carl/extras/source/JCL/TELSRT01.jcl",
+                "/home/carl/extras/source/VSAM/TELVSM01.jcl",
+                "/home/carl/extras/source/VSAM/TELVSM02.jcl",
+                "/home/carl/extras/source/VSAM/TELVSM03.jcl",
+                "/home/carl/extras/source/VSAM/TELVSM04.jcl",
+                "/home/carl/extras/source/VSAM/TELVSM05.jcl"
+            ],
+            "fileNotAnalyzed": []
+        },
+        {
+            "fileExtension": ".cpy",
+            "language": "Cobol Copybook",
+            "extension": "com.castsoftware.mainframe",
+            "analyzedCount": 9,
+            "totalCount": 11,
+            "fileAnalyzed": [
+                "/home/carl/extras/source/COPYBOOKS/BILLREC.cpy",
+                "/home/carl/extras/source/COPYBOOKS/CDRRECRD.cpy",
+                "/home/carl/extras/source/COPYBOOKS/COMMAREA.cpy",
+                "/home/carl/extras/source/COPYBOOKS/DCLBILLS.cpy",
+                "/home/carl/extras/source/COPYBOOKS/DCLSUBS.cpy",
+                "/home/carl/extras/source/COPYBOOKS/ERRCODES.cpy",
+                "/home/carl/extras/source/COPYBOOKS/PLANREC.cpy",
+                "/home/carl/extras/source/COPYBOOKS/SUBRECRD.cpy",
+                "/home/carl/extras/source/COPYBOOKS/WRKSTORE.cpy"
+            ],
+            "fileNotAnalyzed": [
+                "/home/carl/extras/source/COPYBOOKS/DCLPAYS.cpy",
+                "/home/carl/extras/source/COPYBOOKS/DCLRATES.cpy"
+            ]
+        },
+        {
+            "fileExtension": ".bms",
+            "language": "IBM CICS (BMS)",
+            "extension": "com.castsoftware.mainframe",
+            "analyzedCount": 4,
+            "totalCount": 4,
+            "fileAnalyzed": [
+                "/home/carl/extras/source/ONLINE/BMS/TELBMS01.bms",
+                "/home/carl/extras/source/ONLINE/BMS/TELBMS02.bms",
+                "/home/carl/extras/source/ONLINE/BMS/TELBMS03.bms",
+                "/home/carl/extras/source/ONLINE/BMS/TELBMS04.bms"
+            ],
+            "fileNotAnalyzed": []
+        },
+        {
+            "fileExtension": ".sql",
+            "language": "SQL",
+            "extension": "com.castsoftware.sqlanalyzer",
+            "analyzedCount": 1,
+            "totalCount": 1,
+            "fileAnalyzed": [
+                "/home/carl/extras/source/DB2/TELDDL01.sql"
+            ],
+            "fileNotAnalyzed": []
+        },
+        {
+            "fileExtension": ".rexx",
+            "language": "REXX",
+            "extension": "",
+            "analyzedCount": 0,
+            "totalCount": 3,
+            "fileAnalyzed": [],
+            "fileNotAnalyzed": []
+        },
+        {
+            "fileExtension": ".asm",
+            "language": "Assembler Mainframe",
+            "extension": "",
+            "analyzedCount": 0,
+            "totalCount": 1,
+            "fileAnalyzed": [],
+            "fileNotAnalyzed": []
+        },
+        {
+            "fileExtension": ".pli",
+            "language": "IBM PL/1",
+            "extension": "",
+            "analyzedCount": 0,
+            "totalCount": 1,
+            "fileAnalyzed": [],
+            "fileNotAnalyzed": []
+        }
+    ]
+}

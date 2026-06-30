@@ -1,0 +1,93 @@
+{
+    "PropertyName": "CAST_MetricAssistant_numberOfGoto.numberOfGoto",
+    "PropertyId": 138900,
+    "ViolationName": "Avoid using GOTO statement",
+    "ViolationId": 5144,
+    "Violations": [
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 41,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1536,
+                    "lineStart": 152,
+                    "colStart": 16,
+                    "lineEnd": 152,
+                    "colEnd": 33
+                }
+            ]
+        },
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 42,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1536,
+                    "lineStart": 146,
+                    "colStart": 16,
+                    "lineEnd": 146,
+                    "colEnd": 33
+                }
+            ]
+        },
+        {
+            "violator": 1148,
+            "violatorAipId": 1536,
+            "bookmarks": [
+                {
+                    "ID": 43,
+                    "file": "/home/carl/extras/source/BATCH/TELCDR01.cbl",
+                    "fileId": 1148,
+                    "fileAipId": 1536,
+                    "objectAipId": 1536,
+                    "lineStart": 136,
+                    "colStart": 16,
+                    "lineEnd": 136,
+                    "colEnd": 33
+                }
+            ]
+        },
+        {
+            "violator": 1104,
+            "violatorAipId": 1525,
+            "bookmarks": [
+                {
+                    "ID": 44,
+                    "file": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+                    "fileId": 1104,
+                    "fileAipId": 1525,
+                    "objectAipId": 1525,
+                    "lineStart": 174,
+                    "colStart": 12,
+                    "lineEnd": 174,
+                    "colEnd": 34
+                }
+            ]
+        },
+        {
+            "violator": 1104,
+            "violatorAipId": 1525,
+            "bookmarks": [
+                {
+                    "ID": 45,
+                    "file": "/home/carl/extras/source/BATCH/TELRAT01.cbl",
+                    "fileId": 1104,
+                    "fileAipId": 1525,
+                    "objectAipId": 1525,
+                    "lineStart": 151,
+                    "colStart": 12,
+                    "lineEnd": 151,
+                    "colEnd": 36
+                }
+            ]
+        }
+    ]
+}

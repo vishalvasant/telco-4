@@ -1,0 +1,274 @@
+{
+    "Objects": [
+        {
+            "id": 3,
+            "name": "SUPGROUP",
+            "fullName": "TELDB.TELDB.SUPGROUP",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.SUPGROUP",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 4,
+            "name": "UACC",
+            "fullName": "TELDB.TELDB.UACC",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.UACC",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 5,
+            "name": "OWNER",
+            "fullName": "TELDB.TELDB.OWNER",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.OWNER",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 6,
+            "name": "ID",
+            "fullName": "TELDB.TELDB.ID",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.ID",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 7,
+            "name": "ACCESS",
+            "fullName": "TELDB.TELDB.ACCESS",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.ACCESS",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 8,
+            "name": "CLASS",
+            "fullName": "TELDB.TELDB.CLASS",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.CLASS",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 9,
+            "name": "RACLIST",
+            "fullName": "TELDB.TELDB.RACLIST",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.RACLIST",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 10,
+            "name": "TRANSACTION",
+            "fullName": "TELDB.TELDB.TRANSACTION",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.TRANSACTION",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 11,
+            "name": "PROGRAM",
+            "fullName": "TELDB.TELDB.PROGRAM",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.PROGRAM",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 12,
+            "name": "TWASIZE",
+            "fullName": "TELDB.TELDB.TWASIZE",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.TWASIZE",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 13,
+            "name": "TASKDATALOC",
+            "fullName": "TELDB.TELDB.TASKDATALOC",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.TASKDATALOC",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 14,
+            "name": "DESCRIPTION",
+            "fullName": "TELDB.TELDB.DESCRIPTION",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.DESCRIPTION",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 15,
+            "name": "LANGUAGE",
+            "fullName": "TELDB.TELDB.LANGUAGE",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.LANGUAGE",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 16,
+            "name": "RELOAD",
+            "fullName": "TELDB.TELDB.RELOAD",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.RELOAD",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 17,
+            "name": "FILES",
+            "fullName": "TELDB.TELDB.FILES",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.FILES",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 18,
+            "name": "FILE",
+            "fullName": "TELDB.TELDB.FILE",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.FILE",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 19,
+            "name": "DSNAME",
+            "fullName": "TELDB.TELDB.DSNAME",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.DSNAME",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 20,
+            "name": "RLSACCESS",
+            "fullName": "TELDB.TELDB.RLSACCESS",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.RLSACCESS",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 21,
+            "name": "READINTEG",
+            "fullName": "TELDB.TELDB.READINTEG",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.READINTEG",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 22,
+            "name": "ADD",
+            "fullName": "TELDB.TELDB.ADD",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.ADD",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 23,
+            "name": "BROWSE",
+            "fullName": "TELDB.TELDB.BROWSE",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.BROWSE",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 24,
+            "name": "STRINGS",
+            "fullName": "TELDB.TELDB.STRINGS",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.STRINGS",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 25,
+            "name": "LSRPOOLID",
+            "fullName": "TELDB.TELDB.LSRPOOLID",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.LSRPOOLID",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 26,
+            "name": "TDQUEUE",
+            "fullName": "TELDB.TELDB.TDQUEUE",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.TDQUEUE",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 27,
+            "name": "DDNAME",
+            "fullName": "TELDB.TELDB.DDNAME",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.DDNAME",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 28,
+            "name": "OPENTIME",
+            "fullName": "TELDB.TELDB.OPENTIME",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.OPENTIME",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        },
+        {
+            "id": 29,
+            "name": "DISPOSITION",
+            "fullName": "TELDB.TELDB.DISPOSITION",
+            "guid": "SQLScript_Missing_Procedure?TELDB.TELDB.DISPOSITION",
+            "type": 1101119,
+            "parentId": 7,
+            "ancestorId": 7,
+            "isExternal": 0
+        }
+    ]
+}

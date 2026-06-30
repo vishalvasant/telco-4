@@ -1,0 +1,5 @@
+//TELAUTOM JOB (ACCT),'REXX LAB TK5',CLASS=A,MSGCLASS=X,
+//             NOTIFY=HERC01
+//* TK5 LAB — Playbook step 9 (maps to REXX/TELAUTOM.rexx SDSF automation)
+//STEP010  EXEC PGM=IEFBR14
+//SYSOUT   DD SYSOUT=*

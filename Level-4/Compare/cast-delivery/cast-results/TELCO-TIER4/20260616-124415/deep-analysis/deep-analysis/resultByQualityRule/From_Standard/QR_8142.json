@@ -1,0 +1,59 @@
+{
+    "PropertyName": "AST_Metric_UseIndexInsteadSubscriptsToAccessTable.number",
+    "PropertyId": 140650,
+    "ViolationName": "Prefer using indexes instead of subscripts",
+    "ViolationId": 8142,
+    "Violations": [
+        {
+            "violator": 1136,
+            "violatorAipId": 1533,
+            "bookmarks": [
+                {
+                    "ID": 393,
+                    "file": "/home/carl/extras/source/BATCH/TELDEAD3.cbl",
+                    "fileId": 1136,
+                    "fileAipId": 1533,
+                    "objectAipId": 1533,
+                    "lineStart": 119,
+                    "colStart": 25,
+                    "lineEnd": 119,
+                    "colEnd": 52
+                }
+            ]
+        },
+        {
+            "violator": 1116,
+            "violatorAipId": 1528,
+            "bookmarks": [
+                {
+                    "ID": 394,
+                    "file": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+                    "fileId": 1116,
+                    "fileAipId": 1528,
+                    "objectAipId": 1528,
+                    "lineStart": 101,
+                    "colStart": 31,
+                    "lineEnd": 101,
+                    "colEnd": 47
+                }
+            ]
+        },
+        {
+            "violator": 1116,
+            "violatorAipId": 1528,
+            "bookmarks": [
+                {
+                    "ID": 395,
+                    "file": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+                    "fileId": 1116,
+                    "fileAipId": 1528,
+                    "objectAipId": 1528,
+                    "lineStart": 99,
+                    "colStart": 31,
+                    "lineEnd": 99,
+                    "colEnd": 47
+                }
+            ]
+        }
+    ]
+}

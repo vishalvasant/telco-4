@@ -1,0 +1,16 @@
+#Info 
+# app_type;exhaustive
+# version_count;unspecified ( perl 5.42.0 x86_64-linux-thread-multi )
+# app_version;undefined
+# csv_base_filename;CICS
+# uuid;c96e183e-8649-401d-863e-cc2e0f68d081
+# version_highlight;5.12.0-RELEASE
+# base_name;CICS
+# start_date;20260616_1247
+# guid;undefined
+section=CICS
+Dat_FileName;Dat_Language;Dat_CRC;Dat_SHA256;Dat_AnalysisDate;Dat_AnalysisStatus;Dat_AbortCause;Dat_AnaModel;Dat_Lines;Nbr_Lines;Dat_ContextType;Id_037;Id_251;Id_271;Id_335;Id_371;
+ONLINE/BMS/TELBMS04.bms;CICS;329142239;64f30cb5881aae78ddfbb5d7d8a611a1b4d1a49a35338f340c3c911024e411b1;20260616124722;0;None;unspecified;69;69;;13;4;18;51;0;
+ONLINE/BMS/TELBMS02.bms;CICS;2410852958;ccb06fc1e654f0505211c01e31fe89204baf9017af94125688412d2284f93de4;20260616124722;0;None;unspecified;112;112;;22;4;27;85;0;
+ONLINE/BMS/TELBMS03.bms;CICS;2232866839;166c1b120a923693c11fdad1d4bc98a39196006add33a66150338d5fca072de2;20260616124722;0;None;unspecified;105;105;;21;4;26;79;0;
+ONLINE/BMS/TELBMS01.bms;CICS;3715423336;82da24b34056b244604868abd05ee320b189b39aca498963f0284a74a0b9e633;20260616124722;0;None;unspecified;116;116;;23;4;28;88;0;

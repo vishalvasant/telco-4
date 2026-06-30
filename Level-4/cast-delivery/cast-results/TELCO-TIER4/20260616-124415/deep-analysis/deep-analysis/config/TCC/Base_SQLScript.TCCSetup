@@ -1,0 +1,568 @@
+<setup version="1.0.0.0" encoding="UTF-8">
+<associations package="Base_SQLScript" version="1.0.0.33" encoding="UTF-8" date="Mon Jan 07 14:37:37 EDT 2019" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="CAST-Sets.xsd">
+<association>
+ <set name="Standard Exclusion - SQL Script - System Tables" type="Excluded items">
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "name" operator = "eq" >
+    <value>PLAN_TABLE</value>
+    <value>ALL_ARGUMENTS</value>
+    <value>ALL_CATALOG</value>
+    <value>ALL_COL_COMMENTS</value>
+    <value>ALL_CONSTRAINTS</value>
+    <value>ALL_CONS_COLUMNS</value>
+    <value>ALL_DB_LINKS</value>
+    <value>ALL_ERRORS</value>
+    <value>ALL_INDEXES</value>
+    <value>ALL_IND_COLUMNS</value>
+    <value>ALL_LOBS</value>
+    <value>ALL_OBJECTS</value>
+    <value>ALL_OBJECT_TABLES</value>
+    <value>ALL_SEQUENCES</value>
+    <value>ALL_SNAPSHOTS</value>
+    <value>ALL_SOURCE</value>
+    <value>ALL_SYNONYMS</value>
+    <value>ALL_TABLES</value>
+    <value>ALL_TAB_COLUMNS</value>
+    <value>ALL_TAB_COL_STATISTICS</value>
+    <value>ALL_TAB_COMMENTS</value>
+    <value>ALL_TRIGGERS</value>
+    <value>ALL_TRIGGER_COLS</value>
+    <value>ALL_TYPES</value>
+    <value>ALL_UPDATABLE_COLUMNS</value>
+    <value>ALL_USERS</value>
+    <value>ALL_VIEWS</value>
+    <value>DATABASE_COMPATIBLE_LEVEL</value>
+    <value>DBA_DB_LINKS</value>
+    <value>DBA_ERRORS</value>
+    <value>DBA_OBJECTS</value>
+    <value>DBA_ROLES</value>
+    <value>DBA_ROLE_PRIVS</value>
+    <value>DBA_SOURCE</value>
+    <value>DBA_TABLESPACES</value>
+    <value>DBA_TAB_PRIVS</value>
+    <value>DBA_TRIGGERS</value>
+    <value>DBA_TS_QUOTAS</value>
+    <value>DBA_USERS</value>
+    <value>DBA_VIEWS</value>
+    <value>DICTIONARY</value>
+    <value>DICT_COLUMNS</value>
+    <value>GLOBAL_NAME</value>
+    <value>NLS_DATABASE_PARAMETERS</value>
+    <value>NLS_INSTANCE_PARAMETERS</value>
+    <value>NLS_SESSION_PARAMETERS</value>
+    <value>PRODUCT_COMPONENT_VERSION</value>
+    <value>ROLE_TAB_PRIVS</value>
+    <value>SESSION_PRIVS</value>
+    <value>SESSION_ROLES</value>
+    <value>SYSTEM_PRIVILEGE_MAP</value>
+    <value>TABLE_PRIVILEGES</value>
+    <value>TABLE_PRIVILEGE_MAP</value>
+   </property>
+   <property name = "type" operator = "eq" >
+    <value>SQLScriptTable</value>
+   </property>
+  </selection-criteria>
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "name" operator = "like" >
+    <value>%RPUD$%</value>
+    <value>%MLOG$%</value>
+    <value>FREFFIL%</value>
+   </property>
+   <property name = "type" operator = "eq" >
+    <value>SQLScriptTable</value>
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+<association>
+ <set name = "Standard Exclusion - SQL Script - Quest Tables" type = "Excluded items">
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "name" operator = "eq" >
+    <value>TOAD_PLAN_TABLE</value>
+   </property>
+   <property name = "type" operator = "eq" >
+    <value>SQLScriptTable</value>
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+<association>
+ <set name = "Standard Exclusion - SQL Script - Excluded Items DB400 Tables (Technical)" type = "Excluded items">
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+    <value>SQLScriptTable</value>
+   </property>
+   <property name = "name" operator = "like" >
+    <value>ERR%</value>
+    <value>DBIOLOG</value>
+    <value>DBIOPGM</value>
+    <value>DBIOREF</value>
+    <value>IOVFILEP</value>
+    <value>INDFILEP</value>
+    <value>INDXFILP</value>
+    <value>TIMEOUT</value>
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+<association>
+ <set name = "Standard Exclusion - SQL Script - Temporary Types" type = "Excluded items">
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+    <value>SQLScriptTableSynonym</value>
+    <value>SQLScriptViewSynonym</value>
+    <value>SQLScriptFunctionSynonym</value>
+    <value>SQLScriptProcedureSynonym</value>
+    <value>SQLScriptPackageSynonym</value>
+    <value>SQLScriptTypeSynonym</value>
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+
+<association>
+ <set name = "All Objects - SQL Script Objects Which Could Be Aliased (GS)" type = "Generic sets">
+  <selection-criteria subobjects="no" externalobjects="yes">
+  
+    <property name = "type" operator = "eq" >
+      <value>SQLScriptTable</value>
+      <value>SQLScriptView</value>
+      <value>SQLScriptProcedure</value>
+      <value>SQLScriptFunction</value>
+      <value>SQLScriptPackage</value>
+      <value>SQLScriptType</value>
+      <value>SQLScriptSynonym</value>
+    </property>
+    
+  </selection-criteria>
+ </set>
+</association>
+
+<association>
+  <set name = "Standard End Point - SQL Script Resolved Synonyms (GS)" type = "Generic sets">
+  <selection-criteria subobjects="no" externalobjects="yes">
+ 
+    <property name = "type" operator = "eq" >
+      <value>SQLScriptSynonym</value>
+    </property>
+     
+    <caller-of>
+      <link-type>RelyOn</link-type>
+      <member-of set ="All Objects - SQL Script Objects Which Could Be Aliased (GS)"/>
+    </caller-of>
+    
+  </selection-criteria>
+  </set>
+</association>
+
+<association>
+ <set name = "All Objects - SQL Script (GS)" type = "Generic sets">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "name" operator = "notlike" >              <!-- this is a workaround to define any object -->
+    <value>Everybody can be great</value>                      <!-- assuming no object has as name Everybody can be great -->
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+
+<association>
+  <set name = "Standard End Point - SQL Script Called Synonyms (GS)" type = "Generic sets">
+  <selection-criteria subobjects="no" externalobjects="yes">
+ 
+    <property name = "type" operator = "eq" >
+      <value>SQLScriptSynonym</value>
+    </property>
+     
+    <caller-of>
+      <link-type>Call</link-type>
+      <member-of set ="All Objects - SQL Script (GS)"/>
+    </caller-of>
+    
+  </selection-criteria>
+  </set>
+</association>
+
+<association>
+  <set name = "Standard End Point - SQL Script Synonyms" type = "Transaction end points">
+  <selection-criteria subobjects="no" externalobjects="yes">
+ 
+    <property name = "type" operator = "eq" >
+      <value>SQLScriptSynonym</value>
+    </property>
+    
+    <excluded-from set ="Standard End Point - SQL Script Resolved Synonyms (GS)"/>
+    <excluded-from set ="Standard End Point - SQL Script Called Synonyms (GS)"/>
+    
+  </selection-criteria>
+  </set>
+ <attribute name="Contribute">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name = "Standard Exclusion - SQL Missing Table - System Tables" type = "Excluded items">
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "name" operator = "eq" >
+    <value>PLAN_TABLE</value>
+    <value>ALL_ARGUMENTS</value>
+    <value>ALL_CATALOG</value>
+    <value>ALL_COL_COMMENTS</value>
+    <value>ALL_CONSTRAINTS</value>
+    <value>ALL_CONS_COLUMNS</value>
+    <value>ALL_DB_LINKS</value>
+    <value>ALL_ERRORS</value>
+    <value>ALL_INDEXES</value>
+    <value>ALL_IND_COLUMNS</value>
+    <value>ALL_LOBS</value>
+    <value>ALL_OBJECTS</value>
+    <value>ALL_OBJECT_TABLES</value>
+    <value>ALL_SEQUENCES</value>
+    <value>ALL_SNAPSHOTS</value>
+    <value>ALL_SOURCE</value>
+    <value>ALL_SYNONYMS</value>
+    <value>ALL_TABLES</value>
+    <value>ALL_TAB_COLUMNS</value>
+    <value>ALL_TAB_COL_STATISTICS</value>
+    <value>ALL_TAB_COMMENTS</value>
+    <value>ALL_TRIGGERS</value>
+    <value>ALL_TRIGGER_COLS</value>
+    <value>ALL_TYPES</value>
+    <value>ALL_UPDATABLE_COLUMNS</value>
+    <value>ALL_USERS</value>
+    <value>ALL_VIEWS</value>
+    <value>DATABASE_COMPATIBLE_LEVEL</value>
+    <value>DBA_DB_LINKS</value>
+    <value>DBA_ERRORS</value>
+    <value>DBA_OBJECTS</value>
+    <value>DBA_ROLES</value>
+    <value>DBA_ROLE_PRIVS</value>
+    <value>DBA_SOURCE</value>
+    <value>DBA_TABLESPACES</value>
+    <value>DBA_TAB_PRIVS</value>
+    <value>DBA_TRIGGERS</value>
+    <value>DBA_TS_QUOTAS</value>
+    <value>DBA_USERS</value>
+    <value>DBA_VIEWS</value>
+    <value>DICTIONARY</value>
+    <value>DICT_COLUMNS</value>
+    <value>GLOBAL_NAME</value>
+    <value>NLS_DATABASE_PARAMETERS</value>
+    <value>NLS_INSTANCE_PARAMETERS</value>
+    <value>NLS_SESSION_PARAMETERS</value>
+    <value>PRODUCT_COMPONENT_VERSION</value>
+    <value>ROLE_TAB_PRIVS</value>
+    <value>SESSION_PRIVS</value>
+    <value>SESSION_ROLES</value>
+    <value>SYSTEM_PRIVILEGE_MAP</value>
+    <value>TABLE_PRIVILEGES</value>
+    <value>TABLE_PRIVILEGE_MAP</value>
+   </property>
+   <property name = "category" operator = "eq" >
+    <value>CAST_SQLScript_MissingTable_Table</value>
+    <value>CAST_SQLScript_EmbeddedTable_Table</value>
+   </property>
+  </selection-criteria>
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "name" operator = "like" >
+    <value>%RPUD$%</value>
+    <value>%MLOG$%</value>
+    <value>FREFFIL%</value>
+   </property>
+   <property name = "category" operator = "eq" >
+    <value>CAST_SQLScript_MissingTable_Table</value>
+    <value>CAST_SQLScript_EmbeddedTable_Table</value>
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+<association>
+ <set name = "Standard Exclusion - SQL Missing Table - Quest Tables" type = "Excluded items">
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "name" operator = "eq" >
+    <value>TOAD_PLAN_TABLE</value>
+   </property>
+   <property name = "category" operator = "eq" >
+    <value>CAST_SQLScript_MissingTable_Table</value>
+    <value>CAST_SQLScript_EmbeddedTable_Table</value>
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+<association>
+ <set name = "Standard Exclusion - SQL Missing Table - Excluded Items DB400 Tables (Technical)" type = "Excluded items">
+  <selection-criteria subobjects="yes" externalobjects="yes">
+   <property name = "category" operator = "eq" >
+    <value>CAST_SQLScript_MissingTable_Table</value>
+    <value>CAST_SQLScript_EmbeddedTable_Table</value>
+   </property>
+   <property name = "name" operator = "like" >
+    <value>ERR%</value>
+    <value>DBIOLOG</value>
+    <value>DBIOPGM</value>
+    <value>DBIOREF</value>
+    <value>IOVFILEP</value>
+    <value>INDFILEP</value>
+    <value>INDXFILP</value>
+    <value>TIMEOUT</value>
+   </property>
+  </selection-criteria>
+ </set>
+</association>
+
+<association>
+  <set name = "Standard Data Entity - SQL Script Synonyms" type = "Data functions">
+  <selection-criteria subobjects="no" externalobjects="yes">
+ 
+    <property name = "type" operator = "eq" >
+      <value>SQLScriptSynonym</value>
+    </property>
+    
+    <excluded-from set ="Standard End Point - SQL Script Resolved Synonyms (GS)"/>
+    <excluded-from set ="Standard End Point - SQL Script Called Synonyms (GS)"/>
+    
+  </selection-criteria>
+  </set>
+ <attribute name="RET">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+  <set name = "Standard End Point - SQL Script with Code Use Link (GS)" type = "Generic sets">
+  <selection-criteria subobjects="no" externalobjects="yes">
+ 
+    <property name = "type" operator = "eq" >
+      <value>SQLScriptView</value>
+      <value>SQLScriptProcedure</value>
+      <value>SQLScriptFunction</value>
+      <value>SQLScriptDML</value>
+    </property>
+     
+    <caller-of>
+      <link-type>Use</link-type>
+      <member-of set ="All Objects - SQL Script (GS)"/>
+    </caller-of>
+    
+  </selection-criteria>
+  </set>
+</association>
+<association>
+ <set name = "Standard End Point - SQL with Code" type = "Transaction end points">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+      <value>SQLScriptView</value>
+      <value>SQLScriptProcedure</value>
+      <value>SQLScriptFunction</value>
+      <value>SQLScriptDML</value>
+   </property>
+
+    <excluded-from set ="Standard End Point - SQL Script with Code Use Link (GS)"/>
+  </selection-criteria>
+ </set>
+ <attribute name="Contribute">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name = "Standard Data Entity - SQL with Code" type = "Data functions">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+      <value>SQLScriptView</value>
+      <value>SQLScriptProcedure</value>
+      <value>SQLScriptFunction</value>
+      <value>SQLScriptDML</value>
+   </property>
+
+    <excluded-from set ="Standard End Point - SQL Script with Code Use Link (GS)"/>
+  </selection-criteria>
+ </set>
+ <attribute name="Contribute">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name = "Standard End Point - SQL Missing Table" type = "Transaction end points">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "category" operator = "eq" >
+    <!-- Common category for the endpoint -->
+    <value>CAST_SQLScript_MissingTable_Table</value>
+   </property>
+  </selection-criteria>
+ </set>
+ <attribute name="Contribute">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name = "Standard Data Entity - Missing Tables" type = "Data functions">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "category" operator = "eq" >
+   <!-- Common category for data functions -->
+    <value>CAST_SQLScript_MissingTable_Table</value>
+   </property>
+  </selection-criteria>
+ </set>
+ <attribute name="RET">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name = "Standard End Point - SQL Script Missing Procedure" type = "Transaction end points">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "category" operator = "eq" >
+    <!-- Common category for the endpoint -->
+    <value>CAST_SQLScript_MissingProcedure_Procedure</value>
+   </property>
+  </selection-criteria>
+ </set>
+ <attribute name="Contribute">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name = "Standard Data Entity - SQL Script Missing Procedure" type = "Data functions">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "category" operator = "eq" >
+   <!-- Common category for data functions -->
+    <value>CAST_SQLScript_MissingProcedure_Procedure</value>
+   </property>
+  </selection-criteria>
+ </set>
+ <attribute name="RET">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+  <set name = "Standard End Point - Called SQL Script Call To Program (GS)" type = "Generic sets">
+  <selection-criteria subobjects="no" externalobjects="yes">
+
+   <property name = "type" operator = "eq" >
+    <!-- Types for SQL Call to XX for the endpoint -->
+    <value>SQLScript_CallToProgram</value>
+    <value>SQLScript_CallToJavaMethod</value>
+    <value>SQLScript_CallToCFunction</value>
+   </property>
+
+    <caller-of>
+      <link-type>Call</link-type>
+      <member-of set ="All Objects - SQL Script (GS)"/>
+    </caller-of>
+
+  </selection-criteria>
+  </set>
+</association>
+<association>
+ <set name = "Standard End Point - SQL Script Call To Program" type = "Transaction end points">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+    <!-- Types for SQL Call to XX for the endpoint -->
+    <value>SQLScript_CallToProgram</value>
+    <value>SQLScript_CallToJavaMethod</value>
+    <value>SQLScript_CallToCFunction</value>
+   </property>
+
+   <excluded-from set ="Standard End Point - Called SQL Script Call To Program (GS)"/>
+
+  </selection-criteria>
+ </set>
+ <attribute name="Contribute">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name = "Standard Data Entity - SQL Script Call To Program" type = "Data functions">
+  <selection-criteria subobjects="no" externalobjects="yes">
+   <property name = "type" operator = "eq" >
+   <!-- Types for SQL Call to XX for data functions -->
+    <value>SQLScript_CallToProgram</value>
+    <value>SQLScript_CallToJavaMethod</value>
+    <value>SQLScript_CallToCFunction</value>
+   </property>
+
+   <excluded-from set ="Standard End Point - Called SQL Script Call To Program (GS)"/>
+
+  </selection-criteria>
+ </set>
+ <attribute name="RET">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name="Standard End Point - SQL Script Embedded Tables" type="Transaction end points">
+  <selection-criteria externalobjects="yes" subobjects="no">
+ 
+    <property name="category" operator="eq">
+      <value>CAST_SQLScript_EmbeddedTable_Table</value>
+    </property>
+     
+    <callee-of>
+      <link-type>Use</link-type>
+      <member-of set="All Objects - SQL Script (GS)"/>
+    </callee-of>
+    
+  </selection-criteria>
+  </set>
+ <attribute name="Contribute">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+<association>
+ <set name="Standard Data Entity - SQL Script Embedded Tables" type="Data functions">
+  <selection-criteria externalobjects="yes" subobjects="no">
+ 
+    <property name="category" operator="eq">
+      <value>CAST_SQLScript_EmbeddedTable_Table</value>
+    </property>
+     
+    <callee-of>
+      <link-type>Use</link-type>
+      <member-of set="All Objects - SQL Script (GS)"/>
+    </callee-of>
+    
+  </selection-criteria>
+  </set>
+ <attribute name="RET">
+  <value>1</value>
+ </attribute>
+ <attribute name="DET">
+  <value>3</value>
+ </attribute>
+</association>
+</associations>
+<prefixes version="1.0.0.0" encoding="UTF-8">
+</prefixes>
+<ignoredtables version="1.0.0.0" encoding="UTF-8">
+</ignoredtables>
+</setup>

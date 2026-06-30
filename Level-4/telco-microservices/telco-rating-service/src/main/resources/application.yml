@@ -1,0 +1,21 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: telco-rating-service
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:telco}
+    username: ${DB_USER:telco}
+    password: ${DB_PASSWORD:telco}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+telco:
+  cdr-service-url: ${CDR_SERVICE_URL:http://localhost:8082}
+  subscriber-service-url: ${SUBSCRIBER_SERVICE_URL:http://localhost:8081}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

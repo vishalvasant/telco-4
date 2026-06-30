@@ -1,0 +1,76 @@
+{
+    "PropertyName": "CAST_MetricAssistant_numberOfEvaluateWithoutWhenOther.numberOfEvaluateWithoutWhenOther",
+    "PropertyId": 138959,
+    "ViolationName": "Include a WHEN OTHER clause when using EVALUATE",
+    "ViolationId": 5092,
+    "Violations": [
+        {
+            "violator": 1156,
+            "violatorAipId": 1538,
+            "bookmarks": [
+                {
+                    "ID": 133,
+                    "file": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+                    "fileId": 1156,
+                    "fileAipId": 1538,
+                    "objectAipId": 1538,
+                    "lineStart": 159,
+                    "colStart": 16,
+                    "lineEnd": 168,
+                    "colEnd": 28
+                }
+            ]
+        },
+        {
+            "violator": 1156,
+            "violatorAipId": 1538,
+            "bookmarks": [
+                {
+                    "ID": 134,
+                    "file": "/home/carl/extras/source/BATCH/TELAGG01.cbl",
+                    "fileId": 1156,
+                    "fileAipId": 1538,
+                    "objectAipId": 1538,
+                    "lineStart": 124,
+                    "colStart": 12,
+                    "lineEnd": 132,
+                    "colEnd": 24
+                }
+            ]
+        },
+        {
+            "violator": 1120,
+            "violatorAipId": 1529,
+            "bookmarks": [
+                {
+                    "ID": 135,
+                    "file": "/home/carl/extras/source/BATCH/TELGDG01.cbl",
+                    "fileId": 1120,
+                    "fileAipId": 1529,
+                    "objectAipId": 1529,
+                    "lineStart": 84,
+                    "colStart": 16,
+                    "lineEnd": 91,
+                    "colEnd": 28
+                }
+            ]
+        },
+        {
+            "violator": 1116,
+            "violatorAipId": 1528,
+            "bookmarks": [
+                {
+                    "ID": 136,
+                    "file": "/home/carl/extras/source/BATCH/TELJUL01.cbl",
+                    "fileId": 1116,
+                    "fileAipId": 1528,
+                    "objectAipId": 1528,
+                    "lineStart": 54,
+                    "colStart": 12,
+                    "lineEnd": 59,
+                    "colEnd": 24
+                }
+            ]
+        }
+    ]
+}
